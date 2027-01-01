@@ -1,0 +1,60 @@
+# Allowed words. confidence is listed strongest first.
+words:
+  # verified_oem: the maker's own document says it and it was opened. measured: a measurement on record.
+  # cross_ref: a parts supplier's cross-reference. web_research: another page that was opened.
+  # chat_research: from an earlier AI chat, page not opened. unverified: no page behind it.
+  confidence: [verified_oem, measured, cross_ref, web_research, chat_research, unverified]
+  status: [active, disputed, superseded]
+  fit_status: [direct_drop_in, partial, requires_modification, incompatible]
+  source_type: [factory_pdf, web_database, specialist_catalog, bench_measurement, project_doc, chat_research]
+  part_type: [barrel_complete, barrel_arbor, mainspring, crystal, gasket, retaining_ring, stem, balance_staff,
+    balance_complete, crown, bezel, dial_holding_ring, rotating_dial_ring, case_ring, spring, bridge_or_cock,
+    jewel, wheel, rotating_ring, dial_ring, snap_ring, gasket_holding_ring]
+  record_level: [family, calibre, revision]
+  relation: [clone_of, based_on, base_calibre, licensed_from, shares_parts]
+  alias_type: [same calibre, maker alternate marking, short name, listing name, earlier designation, later designation, case-brand label]
+  price_basis: [listing price (NZD), NZ landed estimate]
+  link_status: [not checked, live, gone, search page]
+  state: [open, resolved]
+  topic: [maker, place, years, reason, use, variant]
+
+# Claim fields (facts.field) in the order the built table shows them.
+fields:
+  factory: text
+  diameter_mm: number      # casing diameter as the maker prints it, overall or bare diameter in the note
+  height_mm: number        # total height
+  jewels: number
+  beat_vph: number
+  winding: winding
+  hand_wind: yes_no
+  hacking: yes_no
+  date: yes_no
+  power_reserve_h: number
+  lift_angle_deg: number
+  genuine_status: text
+  clone_of_or_base: text
+  year_from: year
+  year_to: year_or_present
+  country: text
+  construction: text
+  barrels: number
+  escapement: text
+  balance: text
+  hairspring: text
+  shock_protection: text
+  skeleton: yes_no
+  rate_accuracy: text
+  day: yes_no
+  date_position: clock
+  gmt: yes_no
+  chronograph: yes_no
+  diameter_basis: text
+  crown_position: clock
+  stem_type: text
+  stem_height_mm: number   # dial seat to the centre of the stem
+  dial_feet: text          # how many, foot diameter, each position in mm from the dial centre, dial seen from the front
+  hand_hole_sizes: text    # hour/minute/second in mm
+  subdial_positions: text
+  case_compatibility: text
+  maker_marking: text
+  authentication_notes: text

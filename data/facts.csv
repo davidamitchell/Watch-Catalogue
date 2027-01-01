@@ -1,0 +1,850 @@
+movement_id,field,value,source_id,confidence,status,note,batch
+AS-1687,beat_vph,21600,SRC-023,web_research,active,,L-002
+AS-1687,diameter_basis,mounting,SET-C,unverified,active,,L-000
+AS-1687,diameter_mm,25.6,SET-C,unverified,active,mounting diameter,L-000
+AS-1687,height_mm,3.6,SRC-023,web_research,active,,L-003
+AS-1687,jewels,17,SRC-023,web_research,active,,L-002
+AS-1687,stem_height_mm,1.7,SRC-023,web_research,active,,L-003
+AS-1687,winding,manual,SRC-023,web_research,active,,L-002
+AS-1687,year_from,1960,SRC-023,web_research,active,EmmyWatch's 1937 describes a different sized movement; see Conflicts,L-002
+AS-1700,beat_vph,18000,SRC-056,web_research,active,,L-003
+AS-1700,diameter_mm,25.6,SRC-056,web_research,active,casing diameter; 26 overall,L-003
+AS-1700,hand_hole_sizes,1.50/0.90/0.21,SRC-056,web_research,active,,L-003
+AS-1700,height_mm,5.2,SRC-056,web_research,active,,L-003
+AS-1700,jewels,30,SRC-056,web_research,active,"also made with 17, 21 or 25",L-003
+AS-1700,stem_height_mm,2,SRC-056,web_research,active,,L-003
+AS-1700,winding,automatic,SRC-056,web_research,active,,L-003
+AS-1700,year_from,1960,SRC-056,web_research,active,,L-003
+CIT-0200,diameter_basis,mounting,SET-C,unverified,active,,L-000
+CIT-0200,diameter_mm,25.6,SET-C,unverified,active,,L-000
+CIT-0200,year_from,2021,SRC-035,web_research,active,announced 4 March 2021,L-002
+CIT-6501,beat_vph,21600,SET-C,unverified,active,,L-000
+CIT-6501,date,yes,SET-C,unverified,active,,L-000
+CIT-6501,day,yes,SET-C,unverified,active,,L-000
+CIT-6501,jewels,21,SET-C,unverified,active,,L-000
+CIT-7700,beat_vph,21600,SET-C,unverified,active,,L-000
+CIT-7700,jewels,22,SET-C,unverified,active,,L-000
+CIT-81X0,year_from,1972,SET-C,unverified,active,,L-000
+DG-2813,beat_vph,21600,SET-A,web_research,active,,L-000
+DG-2813,clone_of_or_base,Miyota 8215 architecture,SET-A,web_research,active,,L-000
+DG-2813,country,China,SET-A,web_research,active,,L-000
+DG-2813,dial_feet,"2, at 5:30 and 11:00",SRC-095,web_research,active,,L-008
+DG-2813,dial_feet,"often 4, fits DG/Miyota or ETA/Sellita 4-foot layouts",SET-A,web_research,active,,L-000
+DG-2813,diameter_mm,25.8,SRC-095,web_research,active,does not say which diameter,L-008
+DG-2813,genuine_status,clone/homage,SET-A,web_research,active,,L-000
+DG-2813,hacking,yes,SET-A,web_research,active,,L-000
+DG-2813,hand_hole_sizes,1.50/1.00/0.17,SRC-096,web_research,active,Caliber Corner alone gives 1.35/0.85/0.25,L-008
+DG-2813,hand_wind,yes,SET-A,web_research,active,,L-000
+DG-2813,height_mm,5.45,SRC-096,web_research,active,,L-008
+DG-2813,jewels,22,SET-A,web_research,active,,L-000
+DG-2813,maker_marking,"factory logo under balance, varies",SET-A,web_research,active,,L-000
+DG-2813,power_reserve_h,42,SET-A,web_research,active,,L-000
+DG-2813,stem_height_mm,2.3,SRC-097,web_research,active,the page is for 'China 2813' and never prints DG2813,L-008
+DG-2813,stem_type,"SP19, Tap 10",SRC-095,web_research,active,"other suppliers use other stem codes, all Tap 10",L-008
+DG-2813,winding,automatic,SET-A,web_research,active,,L-000
+DG-3804,authentication_notes,24 h hand sets with hour/minute only (not true GMT),SET-A,web_research,active,,L-000
+DG-3804,beat_vph,21600,SET-A,web_research,active,,L-000
+DG-3804,clone_of_or_base,DG2813 with GMT plate,SET-A,web_research,active,,L-000
+DG-3804,country,China,SET-A,web_research,active,,L-000
+DG-3804,diameter_mm,25.6,SRC-109,web_research,active,approximate; does not say which diameter,L-010
+DG-3804,diameter_mm,26,SET-A,web_research,active,,L-000
+DG-3804,genuine_status,clone/homage,SET-A,web_research,active,,L-000
+DG-3804,gmt,yes,SET-A,web_research,active,,L-000
+DG-3804,hacking,yes,SET-A,web_research,active,,L-000
+DG-3804,hand_hole_sizes,100/150/200/17 as listed; GMT 2.00 mm,SET-A,web_research,active,,L-000
+DG-3804,hand_wind,yes,SET-A,web_research,active,,L-000
+DG-3804,height_mm,5.3,SRC-109,web_research,active,approximate,L-010
+DG-3804,height_mm,5.32 to 5.97,SET-A,web_research,active,,L-000
+DG-3804,jewels,22,SET-A,web_research,active,,L-000
+DG-3804,winding,automatic,SET-A,web_research,active,,L-000
+DG-3804B,authentication_notes,Independently set GMT hand; hands not interchangeable with ETA 2893,SET-A,web_research,active,,L-000
+DG-3804B,beat_vph,21600,SET-A,web_research,active,,L-000
+DG-3804B,clone_of_or_base,DG2813 with GMT plate,SET-A,web_research,active,,L-000
+DG-3804B,country,China,SET-A,web_research,active,,L-000
+DG-3804B,diameter_mm,26,SET-A,web_research,active,,L-000
+DG-3804B,diameter_mm,26,SRC-099,web_research,active,given as outside diameter,L-008
+DG-3804B,genuine_status,clone/homage,SET-A,web_research,active,,L-000
+DG-3804B,gmt,yes,SET-A,web_research,active,,L-000
+DG-3804B,hacking,yes,SET-A,web_research,active,,L-000
+DG-3804B,hand_hole_sizes,"1.50/1.00/0.17, 24 hour 2.00",SRC-098,web_research,active,Perrin gives the hour as 1.52,L-008
+DG-3804B,hand_hole_sizes,100/150/200/17 as listed; GMT 2.00 mm,SET-A,web_research,superseded,,L-000
+DG-3804B,hand_wind,yes,SET-A,web_research,active,,L-000
+DG-3804B,height_mm,5.32,SRC-099,web_research,active,suppliers disagree; measure before choosing a case,L-008
+DG-3804B,height_mm,5.32 to 5.97,SET-A,web_research,active,range as given in source,L-000
+DG-3804B,height_mm,5.5,SRC-098,web_research,active,suppliers disagree; measure before choosing a case,L-008
+DG-3804B,height_mm,5.85,SRC-066,web_research,active,suppliers disagree; measure before choosing a case,L-008
+DG-3804B,height_mm,5.97,SET-A,web_research,superseded,merged into the range claim above,L-000
+DG-3804B,jewels,22,SET-A,web_research,active,,L-000
+DG-3804B,stem_type,"S401-2200, Tap 10",SET-A,web_research,active,,L-000
+DG-3804B,stem_type,"S401-2200, Tap 10",SRC-099,web_research,active,,L-008
+DG-3804B,winding,automatic,SET-A,web_research,active,,L-000
+ETA-2472,beat_vph,18000,SRC-051,web_research,active,,L-003
+ETA-2472,date,yes,SRC-051,web_research,active,,L-003
+ETA-2472,diameter_mm,25.6,SRC-051,web_research,active,casing diameter; 26 overall,L-003
+ETA-2472,hand_hole_sizes,1.50/0.90/0.21,SRC-051,web_research,active,,L-003
+ETA-2472,height_mm,5.3,SRC-051,web_research,active,,L-003
+ETA-2472,jewels,25,SRC-051,web_research,active,also made with 17 or 21,L-003
+ETA-2472,stem_height_mm,1.85,SRC-051,web_research,active,,L-003
+ETA-2472,winding,automatic,SRC-051,web_research,active,,L-003
+ETA-2472,year_from,1965,SRC-051,web_research,active,,L-003
+ETA-2750,year_from,1969,SET-C,unverified,active,,L-000
+ETA-2750,year_to,1982,SET-C,unverified,active,,L-000
+ETA-2783,beat_vph,21600,SRC-032,web_research,active,,L-002
+ETA-2783,date,yes,SRC-032,web_research,active,quickset,L-002
+ETA-2783,winding,automatic,SRC-032,web_research,active,,L-002
+ETA-2783,year_from,1969,SRC-028,web_research,active,,L-002
+ETA-2783,year_from,1974,SRC-027,web_research,active,about,L-002
+ETA-2783,year_to,1976,SRC-028,web_research,active,,L-002
+ETA-2788,beat_vph,21600,SRC-054,web_research,active,,L-003
+ETA-2788,date,yes,SRC-054,web_research,active,,L-003
+ETA-2788,day,yes,SRC-054,web_research,active,,L-003
+ETA-2788,diameter_mm,25.6,SRC-054,web_research,active,casing diameter; 26 overall,L-003
+ETA-2788,hand_hole_sizes,1.50/0.90/0.25,SRC-054,web_research,active,,L-003
+ETA-2788,height_mm,5.9,SRC-054,web_research,active,,L-003
+ETA-2788,jewels,25,SRC-054,web_research,active,also made with 17 or 21,L-003
+ETA-2788,stem_height_mm,2.6,SRC-054,web_research,active,,L-003
+ETA-2788,winding,automatic,SRC-054,web_research,active,,L-003
+ETA-2788,year_from,1969,SRC-054,web_research,active,,L-003
+ETA-2824,year_from,1970s,SET-C,unverified,active,source says early 1970s,L-002
+ETA-2824,year_from,early 1970s,SET-C,unverified,superseded,reworded as 1970s plus a note in L-002,L-000
+ETA-2824-2,authentication_notes,"Third-party ""new genuine ETA"" listings are often Sellita or clones",SET-A,web_research,active,,L-000
+ETA-2824-2,balance,"Glucydur, Etachron regulator",SET-A,web_research,active,,L-000
+ETA-2824-2,barrels,1,SET-A,web_research,active,,L-000
+ETA-2824-2,beat_vph,28800,SET-A,web_research,active,,L-000
+ETA-2824-2,case_compatibility,"industry standard, no fixed list",SET-A,web_research,active,,L-000
+ETA-2824-2,chronograph,no,SET-A,web_research,active,,L-000
+ETA-2824-2,clone_of_or_base,original ETA design,SET-A,web_research,active,,L-000
+ETA-2824-2,construction,ebauche,SET-A,web_research,active,,L-000
+ETA-2824-2,country,Switzerland,SET-A,web_research,active,,L-000
+ETA-2824-2,crown_position,3,SET-A,web_research,active,,L-000
+ETA-2824-2,date,yes,SET-A,web_research,active,,L-000
+ETA-2824-2,date_position,3,SET-A,web_research,active,,L-000
+ETA-2824-2,day,no,SET-A,web_research,active,,L-000
+ETA-2824-2,dial_feet,2,SRC-061,verified_oem,superseded,,L-005
+ETA-2824-2,dial_feet,"2, 0.75 mm diameter: 11.60 right 3.78 up; 11.60 left 3.78 down",SRC-061,verified_oem,active,from the dial centre,L-006
+ETA-2824-2,dial_feet,"2, standard ETA positions",SET-A,web_research,active,,L-000
+ETA-2824-2,diameter_mm,25.6,SET-A,web_research,active,,L-000
+ETA-2824-2,diameter_mm,25.6,SRC-061,verified_oem,active,casing diameter,L-005
+ETA-2824-2,escapement,Swiss lever,SET-A,web_research,active,,L-000
+ETA-2824-2,genuine_status,genuine,SET-A,web_research,active,,L-000
+ETA-2824-2,gmt,no,SET-A,web_research,active,,L-000
+ETA-2824-2,hairspring,Nivarox (some grades Elinvar),SET-A,web_research,active,,L-000
+ETA-2824-2,hand_hole_sizes,1.50/0.90/0.25,SRC-061,verified_oem,active,,L-006
+ETA-2824-2,hand_hole_sizes,1.50/0.90/0.25,SRC-062,web_research,active,,L-005
+ETA-2824-2,height_mm,4.6,SET-A,web_research,active,,L-000
+ETA-2824-2,height_mm,4.6,SRC-061,verified_oem,active,,L-005
+ETA-2824-2,jewels,25,SET-A,web_research,active,,L-000
+ETA-2824-2,lift_angle_deg,50,SRC-062,web_research,active,,L-005
+ETA-2824-2,maker_marking,ETA logo and calibre on rotor/bridge,SET-A,web_research,active,,L-000
+ETA-2824-2,power_reserve_h,38,SET-A,web_research,active,,L-000
+ETA-2824-2,rate_accuracy,"by grade, about +12/-0 to COSC +6/-4",SET-A,web_research,active,,L-000
+ETA-2824-2,skeleton,no,SET-A,web_research,active,,L-000
+ETA-2824-2,stem_height_mm,1.8,SRC-061,verified_oem,active,,L-006
+ETA-2824-2,stem_height_mm,1.8,SRC-062,web_research,active,,L-005
+ETA-2824-2,stem_type,thread S0.90,SRC-061,verified_oem,active,,L-006
+ETA-2824-2,winding,automatic,SET-A,web_research,active,,L-000
+ETA-2824-2,year_from,1982,SET-A,web_research,active,,L-000
+ETA-2824-2,year_to,2021,SRC-011,web_research,active,regular production; Swatch Group companies only since,L-002
+ETA-2824-2,year_to,present,SET-A,web_research,active,,L-000
+ETA-2879,beat_vph,21600,SRC-052,web_research,active,,L-003
+ETA-2879,date,yes,SRC-052,web_research,active,,L-003
+ETA-2879,day,yes,SRC-052,web_research,active,,L-003
+ETA-2879,diameter_mm,25.6,SRC-052,web_research,active,casing diameter; 26 overall,L-003
+ETA-2879,hand_hole_sizes,1.50/0.90/0.25,SRC-052,web_research,active,,L-003
+ETA-2879,height_mm,5.35,SRC-052,web_research,active,,L-003
+ETA-2879,jewels,25,SRC-052,web_research,active,also made with 17 or 21,L-003
+ETA-2879,stem_height_mm,2.2,SRC-052,web_research,active,,L-003
+ETA-2879,winding,automatic,SRC-052,web_research,active,,L-003
+ETA-2879,year_from,1978,SRC-052,web_research,active,,L-003
+ETA-2892,beat_vph,28800,SRC-053,web_research,active,,L-003
+ETA-2892,diameter_mm,28,SRC-053,web_research,active,casing diameter; 28.4 overall,L-003
+ETA-2892,hand_hole_sizes,1.50/0.90/0.25,SRC-053,web_research,active,,L-003
+ETA-2892,height_mm,3.6,SRC-053,web_research,active,,L-003
+ETA-2892,jewels,21,SRC-053,web_research,active,a 17 jewel version exists,L-003
+ETA-2892,stem_height_mm,1.5,SRC-053,web_research,active,,L-003
+ETA-2892,winding,automatic,SRC-053,web_research,active,,L-003
+ETA-2892,year_from,1975,SRC-053,web_research,active,,L-003
+ETA-2892,year_to,1983,SRC-053,web_research,active,,L-003
+ETA-2892-2,authentication_notes,Used as base for GMT and chronograph modules,SET-A,web_research,active,,L-000
+ETA-2892-2,barrels,1,SET-A,web_research,active,,L-000
+ETA-2892-2,beat_vph,28800,SET-A,web_research,active,,L-000
+ETA-2892-2,chronograph,no,SET-A,web_research,active,,L-000
+ETA-2892-2,construction,ebauche,SET-A,web_research,active,,L-000
+ETA-2892-2,country,Switzerland,SET-A,web_research,active,,L-000
+ETA-2892-2,date,yes,SET-A,web_research,active,,L-000
+ETA-2892-2,date_position,3,SET-A,web_research,active,,L-000
+ETA-2892-2,day,no,SET-A,web_research,active,,L-000
+ETA-2892-2,dial_feet,"2, 0.75 mm diameter: 11.60 right 3.78 up; 11.60 left 3.78 down",SRC-101,web_research,active,"from ETA's sheet for the 2892A2, which replaces the 2892-2. From the dial centre, dial seen from the front",L-009
+ETA-2892-2,diameter_mm,25.6,SET-A,web_research,active,,L-000
+ETA-2892-2,diameter_mm,25.6,SRC-100,verified_oem,active,casing diameter; 26.2 overall,L-009
+ETA-2892-2,escapement,Swiss lever,SET-A,web_research,active,,L-000
+ETA-2892-2,genuine_status,genuine,SET-A,web_research,active,,L-000
+ETA-2892-2,gmt,no,SET-A,web_research,active,,L-000
+ETA-2892-2,hairspring,Nivarox,SET-A,web_research,active,,L-000
+ETA-2892-2,hand_hole_sizes,1.50/0.90/0.25,SRC-100,verified_oem,active,,L-009
+ETA-2892-2,height_mm,3.6,SET-A,web_research,active,,L-000
+ETA-2892-2,height_mm,3.6,SRC-100,verified_oem,active,,L-009
+ETA-2892-2,jewels,21,SET-A,web_research,active,,L-000
+ETA-2892-2,lift_angle_deg,51,SRC-101,web_research,active,"from ETA's sheet for the 2892A2, which replaces the 2892-2",L-009
+ETA-2892-2,power_reserve_h,42,SET-A,web_research,active,,L-000
+ETA-2892-2,skeleton,no,SET-A,web_research,active,,L-000
+ETA-2892-2,stem_height_mm,1.5,SRC-107,web_research,active,ETA's 2892A2 sheet gives the same,L-009
+ETA-2892-2,stem_type,"51.010.21, thread 0.90 mm",SRC-100,verified_oem,active,part 401,L-009
+ETA-2892-2,winding,automatic,SET-A,web_research,active,,L-000
+ETA-2892-2,year_from,1982,SET-A,web_research,active,,L-000
+ETA-2892-2,year_to,present,SET-A,web_research,active,,L-000
+ETA-6497-1,authentication_notes,Small seconds position differs between 6497 and 6498,SET-A,web_research,active,,L-000
+ETA-6497-1,beat_vph,18000,SET-A,web_research,active,,L-000
+ETA-6497-1,chronograph,no,SET-A,web_research,active,,L-000
+ETA-6497-1,country,Switzerland,SET-A,web_research,active,,L-000
+ETA-6497-1,date,no,SET-A,web_research,active,,L-000
+ETA-6497-1,day,no,SET-A,web_research,active,,L-000
+ETA-6497-1,dial_feet,"2, 1.15 mm diameter: 12.30 left 9.73 up; 10.25 right 11.62 down",SRC-103,verified_oem,active,"from the dial centre, dial seen from the front, stem at 12, small seconds at 6",L-009
+ETA-6497-1,diameter_mm,36.6,SET-A,web_research,active,,L-000
+ETA-6497-1,diameter_mm,36.6,SRC-102,verified_oem,active,casing diameter; 37.2 overall,L-009
+ETA-6497-1,escapement,Swiss lever,SET-A,web_research,active,,L-000
+ETA-6497-1,genuine_status,genuine,SET-A,web_research,active,,L-000
+ETA-6497-1,gmt,no,SET-A,web_research,active,,L-000
+ETA-6497-1,hand_hole_sizes,2.00/1.15/0.27,SRC-102,verified_oem,active,,L-009
+ETA-6497-1,height_mm,4.5,SET-A,web_research,active,,L-000
+ETA-6497-1,height_mm,4.5,SRC-102,verified_oem,active,,L-009
+ETA-6497-1,jewels,17,SET-A,web_research,active,,L-000
+ETA-6497-1,jewels,17,SRC-102,verified_oem,active,,L-009
+ETA-6497-1,lift_angle_deg,44,SRC-102,verified_oem,active,,L-009
+ETA-6497-1,power_reserve_h,46,SET-A,web_research,active,,L-000
+ETA-6497-1,skeleton,no,SET-A,web_research,active,,L-000
+ETA-6497-1,stem_height_mm,1.85,SRC-103,verified_oem,active,,L-009
+ETA-6497-1,stem_type,"51.010.23, thread 1.20 mm",SRC-102,verified_oem,active,listed separately from the 6498-1 stem; the lengths differ,L-009
+ETA-6497-1,winding,manual,SET-A,web_research,active,,L-000
+ETA-6497-1,year_from,1950s,SET-A,web_research,active,,L-000
+ETA-6497-1,year_to,present,SET-A,web_research,active,,L-000
+ETA-6498-1,authentication_notes,Small seconds position differs between 6497 and 6498,SET-A,web_research,active,,L-000
+ETA-6498-1,beat_vph,18000,SET-A,web_research,active,,L-000
+ETA-6498-1,chronograph,no,SET-A,web_research,active,,L-000
+ETA-6498-1,country,Switzerland,SET-A,web_research,active,,L-000
+ETA-6498-1,date,no,SET-A,web_research,active,,L-000
+ETA-6498-1,dial_feet,"2, 1.15 mm diameter: 12.30 left 9.73 up; 10.25 right 11.62 down",SRC-103,verified_oem,active,"from the dial centre, dial seen from the front, stem at 3, small seconds at 6",L-009
+ETA-6498-1,diameter_mm,36.6,SET-A,web_research,active,,L-000
+ETA-6498-1,diameter_mm,36.6,SRC-102,verified_oem,active,casing diameter; 37.2 overall,L-009
+ETA-6498-1,escapement,Swiss lever,SET-A,web_research,active,,L-000
+ETA-6498-1,genuine_status,genuine,SET-A,web_research,active,,L-000
+ETA-6498-1,gmt,no,SET-A,web_research,active,,L-000
+ETA-6498-1,hand_hole_sizes,2.00/1.15/0.27,SRC-102,verified_oem,active,,L-009
+ETA-6498-1,height_mm,4.5,SET-A,web_research,active,,L-000
+ETA-6498-1,height_mm,4.5,SRC-102,verified_oem,active,,L-009
+ETA-6498-1,jewels,17,SET-A,web_research,active,,L-000
+ETA-6498-1,jewels,17,SRC-102,verified_oem,active,,L-009
+ETA-6498-1,lift_angle_deg,44,SRC-102,verified_oem,active,,L-009
+ETA-6498-1,power_reserve_h,46,SET-A,web_research,active,,L-000
+ETA-6498-1,skeleton,no,SET-A,web_research,active,,L-000
+ETA-6498-1,stem_height_mm,1.85,SRC-103,verified_oem,active,,L-009
+ETA-6498-1,stem_type,"51.010.23, thread 1.20 mm",SRC-102,verified_oem,active,listed separately from the 6497-1 stem; the lengths differ,L-009
+ETA-6498-1,winding,manual,SET-A,web_research,active,,L-000
+ETA-6498-1,year_from,1950s,SET-A,web_research,active,,L-000
+ETA-6498-1,year_to,present,SET-A,web_research,active,,L-000
+ETA-7750,authentication_notes,"""ETA 7750"" marketplace listings are frequently Chinese clones",SET-A,web_research,active,,L-000
+ETA-7750,beat_vph,28800,SET-A,web_research,active,,L-000
+ETA-7750,chronograph,yes,SET-A,web_research,active,,L-000
+ETA-7750,clone_of_or_base,Valjoux 7750,SET-A,web_research,active,,L-000
+ETA-7750,country,Switzerland,SET-A,web_research,active,,L-000
+ETA-7750,date,yes,SET-A,web_research,active,,L-000
+ETA-7750,day,variants exist,SET-A,web_research,superseded,not a yes or no; variants with a day display exist,L-000
+ETA-7750,dial_feet,"2, 0.95 mm diameter: 4.60 right 12.798 up; 5.40 left 12.482 down",SRC-105,verified_oem,active,"from the dial centre, dial seen from the front, stem at 3",L-009
+ETA-7750,diameter_mm,30,SET-A,web_research,active,,L-000
+ETA-7750,diameter_mm,30,SRC-104,verified_oem,active,casing diameter; 30.4 overall,L-009
+ETA-7750,escapement,Swiss lever,SET-A,web_research,active,,L-000
+ETA-7750,genuine_status,genuine,SET-A,web_research,active,,L-000
+ETA-7750,gmt,no,SET-A,web_research,active,,L-000
+ETA-7750,hand_hole_sizes,"2.00/1.20/0.25, other hands 0.18",SRC-104,verified_oem,active,,L-009
+ETA-7750,height_mm,7.9,SET-A,web_research,active,,L-000
+ETA-7750,height_mm,7.9,SRC-104,verified_oem,active,,L-009
+ETA-7750,jewels,25,SET-A,web_research,active,,L-000
+ETA-7750,jewels,25,SRC-106,verified_oem,active,,L-009
+ETA-7750,lift_angle_deg,49,SRC-106,verified_oem,active,,L-009
+ETA-7750,power_reserve_h,44 to 46,SET-A,web_research,active,,L-000
+ETA-7750,skeleton,no,SET-A,web_research,active,,L-000
+ETA-7750,stem_height_mm,3,SRC-105,verified_oem,active,"from the top of the calendar plate, where the dial sits",L-009
+ETA-7750,stem_type,"51.010.23, thread 1.20 mm",SRC-104,verified_oem,active,part 401,L-009
+ETA-7750,winding,automatic,SET-A,web_research,active,,L-000
+ETA-7750,year_from,1974,SET-A,web_research,active,,L-000
+ETA-7750,year_to,present,SET-A,web_research,active,,L-000
+FEL-690,winding,automatic,SET-C,unverified,active,,L-000
+FEL-690,year_from,1947,SET-C,unverified,active,,L-000
+HKPT-PT5000,balance,Glucydur,SET-A,web_research,active,,L-000
+HKPT-PT5000,beat_vph,28800,SET-A,web_research,active,,L-000
+HKPT-PT5000,case_compatibility,"2824-2 dimensions; hands, rotors, date wheels commonly interchange",SET-A,web_research,active,,L-000
+HKPT-PT5000,chronograph,no,SET-A,web_research,active,,L-000
+HKPT-PT5000,clone_of_or_base,ETA 2824-2,SET-A,web_research,active,,L-000
+HKPT-PT5000,construction,in-house,SET-A,web_research,active,,L-000
+HKPT-PT5000,country,China,SET-A,web_research,active,,L-000
+HKPT-PT5000,date,yes,SET-A,web_research,active,,L-000
+HKPT-PT5000,date_position,3,SET-A,web_research,active,,L-000
+HKPT-PT5000,diameter_mm,25.6,SET-A,web_research,active,,L-000
+HKPT-PT5000,diameter_mm,25.6,SRC-108,web_research,active,,L-009
+HKPT-PT5000,escapement,Swiss lever,SET-A,web_research,active,,L-000
+HKPT-PT5000,genuine_status,clone,SET-A,web_research,active,,L-000
+HKPT-PT5000,gmt,no,SET-A,web_research,active,,L-000
+HKPT-PT5000,hacking,yes,SET-A,web_research,active,,L-000
+HKPT-PT5000,hand_wind,yes,SET-A,web_research,active,,L-000
+HKPT-PT5000,height_mm,4.6,SET-A,web_research,active,,L-000
+HKPT-PT5000,height_mm,4.6,SRC-108,web_research,active,,L-009
+HKPT-PT5000,jewels,25,SET-A,web_research,active,,L-000
+HKPT-PT5000,jewels,25,SRC-108,web_research,active,,L-009
+HKPT-PT5000,lift_angle_deg,50,SRC-108,web_research,active,,L-009
+HKPT-PT5000,maker_marking,PT5000 and HKPT logo next to balance,SET-A,web_research,active,,L-000
+HKPT-PT5000,power_reserve_h,38 to 41,SET-A,web_research,active,,L-000
+HKPT-PT5000,rate_accuracy,advertised +/-12 s/day,SET-A,web_research,active,,L-000
+HKPT-PT5000,shock_protection,Novodiac style,SET-A,web_research,active,,L-000
+HKPT-PT5000,skeleton,no,SET-A,web_research,active,skeleton variants exist,L-002
+HKPT-PT5000,skeleton,no (skeleton variants exist),SET-A,web_research,superseded,reworded as no plus a note in L-002,L-000
+HKPT-PT5000,winding,automatic,SET-A,web_research,active,,L-000
+HKPT-PT5000,year_from,2017,SET-A,web_research,active,,L-000
+HKPT-PT5000,year_to,present,SET-A,web_research,active,,L-000
+LAN-148,chronograph,yes,SET-C,unverified,active,,L-000
+LAN-248,chronograph,yes,SET-C,unverified,active,,L-000
+LAN-48,chronograph,yes,SET-C,unverified,active,,L-000
+LAN-51,chronograph,yes,SET-C,unverified,active,,L-000
+MIY-8215,authentication_notes,"Balance staff 039-1020, balance with hairspring 065-212 (Ranfft). Height 7.4 mm with hands/rotor clearance",SET-A,web_research,active,,L-000
+MIY-8215,beat_vph,21600,SET-A,web_research,active,,L-000
+MIY-8215,case_compatibility,"min case diameter 30.3 mm, min thickness 9.92 mm",SET-A,web_research,active,,L-000
+MIY-8215,country,Japan,SET-A,web_research,active,,L-000
+MIY-8215,date,yes,SET-A,web_research,active,,L-000
+MIY-8215,date_position,3,SET-A,web_research,active,,L-000
+MIY-8215,dial_feet,"2, 0.725 mm diameter: 2.165 right 11.855 down; 7.065 left 9.800 up",SRC-091,verified_oem,active,"from the dial centre, dial 8215-33E",L-008
+MIY-8215,dial_feet,5:30 and 10:30,SET-A,web_research,active,,L-000
+MIY-8215,diameter_mm,25.6,SRC-091,verified_oem,active,"casing diameter; 26 overall. Ranfft's 29.2 matches the plastic casing holder, 500-710",L-008
+MIY-8215,diameter_mm,26,SET-A,web_research,active,,L-000
+MIY-8215,genuine_status,genuine,SET-A,web_research,active,,L-000
+MIY-8215,gmt,no,SET-A,web_research,active,,L-000
+MIY-8215,hacking,no,SET-A,web_research,active,,L-000
+MIY-8215,hand_hole_sizes,1.52/1.00/0.17,SRC-091,verified_oem,active,post diameters on the movement,L-008
+MIY-8215,hand_wind,no,SET-A,web_research,active,base version,L-002
+MIY-8215,hand_wind,no (base version),SET-A,web_research,superseded,reworded as no plus a note in L-002,L-000
+MIY-8215,height_mm,5.67,SET-A,web_research,active,,L-000
+MIY-8215,height_mm,5.67,SRC-092,verified_oem,active,,L-008
+MIY-8215,jewels,21,SET-A,web_research,active,,L-000
+MIY-8215,jewels,21,SRC-092,verified_oem,active,,L-008
+MIY-8215,lift_angle_deg,49,SET-A,web_research,active,,L-000
+MIY-8215,power_reserve_h,42,SET-A,web_research,active,,L-000
+MIY-8215,shock_protection,Parashock,SET-A,web_research,active,,L-000
+MIY-8215,stem_height_mm,2.52,SRC-091,verified_oem,active,,L-008
+MIY-8215,stem_type,"065-212, thread S0.90 x P0.225",SRC-091,verified_oem,active,,L-008
+MIY-8215,winding,automatic,SET-A,web_research,active,,L-000
+MIY-82S0,beat_vph,21600,SET-A,web_research,active,,L-000
+MIY-82S0,clone_of_or_base,not a clone; positioned against ETA 2824-2,SET-A,web_research,active,,L-000
+MIY-82S0,country,Japan,SET-A,web_research,active,,L-000
+MIY-82S0,date,yes,SET-A,web_research,active,,L-000
+MIY-82S0,date_position,3,SET-A,web_research,active,,L-000
+MIY-82S0,dial_feet,"2, 0.725 mm diameter: 2.165 right 11.855 down; 7.065 left 9.800 up",SRC-093,verified_oem,active,"from the dial centre, dial 82S0-43A",L-008
+MIY-82S0,diameter_mm,25.6,SRC-093,verified_oem,active,casing diameter; 26 overall,L-008
+MIY-82S0,diameter_mm,26,SET-A,web_research,active,,L-000
+MIY-82S0,genuine_status,genuine,SET-A,web_research,active,,L-000
+MIY-82S0,gmt,no,SET-A,web_research,active,,L-000
+MIY-82S0,hacking,yes,SET-A,web_research,active,,L-000
+MIY-82S0,hand_hole_sizes,1.52/1.00/0.17,SRC-093,verified_oem,active,post diameters on the movement,L-008
+MIY-82S0,hand_wind,yes,SET-A,web_research,active,,L-000
+MIY-82S0,height_mm,5.67,SRC-094,verified_oem,active,,L-008
+MIY-82S0,jewels,21,SET-A,web_research,active,quality field; the construction field says 24,L-002
+MIY-82S0,jewels,21,SRC-094,verified_oem,active,"sheet covers 82S0, 82S5 and 82S7",L-008
+MIY-82S0,jewels,24,SET-A,web_research,active,,L-000
+MIY-82S0,power_reserve_h,40,SET-A,web_research,active,,L-000
+MIY-82S0,stem_height_mm,2.52,SRC-093,verified_oem,active,,L-008
+MIY-82S0,stem_type,"065-212, thread S0.90 x P0.225",SRC-093,verified_oem,active,,L-008
+MIY-82S0,winding,automatic,SET-A,web_research,active,,L-000
+MIY-9015,beat_vph,28800,SET-A,web_research,active,,L-000
+MIY-9015,country,Japan,SET-A,web_research,active,,L-000
+MIY-9015,date,yes,SET-A,web_research,active,,L-000
+MIY-9015,date_position,3,SET-A,web_research,active,,L-000
+MIY-9015,dial_feet,"2, 0.70 mm diameter: 11.85 right 2.83 up; 11.60 left 3.76 down",SRC-067,verified_oem,active,from the dial centre,L-006
+MIY-9015,diameter_mm,26,SET-A,web_research,active,,L-000
+MIY-9015,genuine_status,genuine,SET-A,web_research,active,,L-000
+MIY-9015,gmt,no,SET-A,web_research,active,,L-000
+MIY-9015,hacking,yes,SET-A,web_research,active,,L-000
+MIY-9015,hand_hole_sizes,1.52/1.00/0.17,SRC-059,web_research,active,post diameters on the movement,L-005
+MIY-9015,hand_hole_sizes,1.52/1.00/0.17,SRC-067,verified_oem,active,post diameters on the movement,L-006
+MIY-9015,hand_wind,yes,SET-A,web_research,active,,L-000
+MIY-9015,height_mm,3.9,SET-A,web_research,active,,L-000
+MIY-9015,jewels,24,SET-A,web_research,active,,L-000
+MIY-9015,power_reserve_h,42,SET-A,web_research,active,,L-000
+MIY-9015,stem_height_mm,1.53,SRC-059,web_research,active,,L-005
+MIY-9015,stem_height_mm,1.53,SRC-067,verified_oem,active,,L-006
+MIY-9015,stem_type,065-A05,SRC-059,web_research,active,,L-005
+MIY-9015,stem_type,"065-A05, thread S0.90 x P0.225",SRC-067,verified_oem,active,,L-006
+MIY-9015,winding,automatic,SET-A,web_research,active,,L-000
+ORI-46941,diameter_basis,mounting,SET-C,unverified,active,,L-000
+ORI-46941,diameter_mm,27,SET-C,unverified,active,,L-000
+ORI-46941,year_from,1975,SET-C,unverified,active,,L-000
+PES-320,winding,manual,SET-C,unverified,active,,L-000
+PES-330,winding,manual,SET-C,unverified,active,,L-000
+PES-7001,winding,manual,SET-C,unverified,active,,L-000
+PES-7001,year_from,1971,SET-C,unverified,active,,L-000
+PES-7001,year_to,present,SET-C,unverified,active,,L-000
+POL-3133,beat_vph,21600,SRC-055,web_research,active,,L-003
+POL-3133,date,yes,SRC-055,web_research,active,,L-003
+POL-3133,diameter_mm,31,SRC-055,web_research,active,,L-003
+POL-3133,height_mm,7.38,SRC-055,web_research,active,,L-003
+POL-3133,jewels,23,SRC-055,web_research,active,,L-003
+POL-3133,lift_angle_deg,51,SRC-055,web_research,active,,L-003
+POL-3133,winding,manual,SRC-055,web_research,active,,L-003
+PUW-1261,year_from,1960,SET-C,unverified,active,,L-000
+PUW-1261,year_to,1966,SET-C,unverified,active,,L-000
+SEI-5606,year_from,1968,SET-C,unverified,active,,L-000
+SEI-6105,lift_angle_deg,54.5,SRC-047,web_research,active,,L-006
+SEI-6105A,beat_vph,21600,SRC-068,verified_oem,active,,L-007
+SEI-6105A,date,yes,SRC-068,verified_oem,active,,L-007
+SEI-6105A,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6105A,diameter_mm,27,SRC-068,verified_oem,active,casing diameter,L-007
+SEI-6105A,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6105A,height_mm,5.15,SRC-068,verified_oem,active,,L-007
+SEI-6105A,jewels,17,SRC-068,verified_oem,active,,L-007
+SEI-6105A,shock_protection,Diashock,SRC-068,verified_oem,active,,L-007
+SEI-6105A,winding,automatic,SRC-068,verified_oem,active,,L-007
+SEI-6105B,beat_vph,21600,SRC-069,verified_oem,active,,L-007
+SEI-6105B,date,yes,SRC-069,verified_oem,active,,L-007
+SEI-6105B,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6105B,diameter_mm,27,SRC-069,verified_oem,active,casing diameter,L-007
+SEI-6105B,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6105B,hacking,yes,SRC-069,verified_oem,active,printed as second-setting device,L-007
+SEI-6105B,height_mm,5.15,SRC-069,verified_oem,active,,L-007
+SEI-6105B,jewels,17,SRC-069,verified_oem,active,,L-007
+SEI-6105B,lift_angle_deg,54.5,SRC-047,web_research,active,,L-004
+SEI-6105B,shock_protection,Diashock,SRC-069,verified_oem,active,,L-007
+SEI-6105B,winding,automatic,SRC-069,verified_oem,active,,L-007
+SEI-6106A,beat_vph,21600,SRC-039,verified_oem,active,,L-004
+SEI-6106A,date,yes,SRC-039,verified_oem,active,,L-004
+SEI-6106A,day,yes,SRC-039,verified_oem,active,,L-004
+SEI-6106A,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6106A,diameter_mm,27,SRC-039,verified_oem,active,casing diameter,L-004
+SEI-6106A,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6106A,hacking,yes,SRC-039,verified_oem,active,printed as second-setting device,L-004
+SEI-6106A,height_mm,5.15,SRC-039,verified_oem,active,maximum height,L-004
+SEI-6106A,jewels,25,SRC-039,verified_oem,active,,L-004
+SEI-6106A,shock_protection,Diashock,SRC-039,verified_oem,active,,L-004
+SEI-6106A,winding,automatic,SRC-039,verified_oem,active,,L-004
+SEI-6106B,beat_vph,21600,SRC-070,verified_oem,active,,L-007
+SEI-6106B,date,yes,SRC-070,verified_oem,active,,L-007
+SEI-6106B,day,yes,SRC-070,verified_oem,active,,L-007
+SEI-6106B,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6106B,diameter_mm,27,SRC-070,verified_oem,active,casing diameter,L-007
+SEI-6106B,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6106B,hacking,yes,SRC-070,verified_oem,active,printed as second-setting device,L-007
+SEI-6106B,height_mm,5.15,SRC-070,verified_oem,active,,L-007
+SEI-6106B,jewels,17,SRC-070,verified_oem,active,,L-007
+SEI-6106B,shock_protection,Diashock,SRC-070,verified_oem,active,,L-007
+SEI-6106B,winding,automatic,SRC-070,verified_oem,active,,L-007
+SEI-6106C,beat_vph,21600,SRC-071,verified_oem,active,,L-007
+SEI-6106C,date,yes,SRC-071,verified_oem,active,,L-007
+SEI-6106C,day,yes,SRC-071,verified_oem,active,,L-007
+SEI-6106C,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6106C,diameter_mm,27,SRC-071,verified_oem,active,casing diameter,L-007
+SEI-6106C,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6106C,hacking,yes,SRC-071,verified_oem,active,printed as second-setting device,L-007
+SEI-6106C,height_mm,5.15,SRC-071,verified_oem,active,,L-007
+SEI-6106C,jewels,23 to 25,SRC-071,verified_oem,active,"two versions, 23 and 25 jewels, both on the sheet",L-007
+SEI-6106C,lift_angle_deg,54.5,SRC-047,web_research,active,,L-004
+SEI-6106C,shock_protection,Diashock,SRC-071,verified_oem,active,,L-007
+SEI-6106C,winding,automatic,SRC-071,verified_oem,active,,L-007
+SEI-6117A,beat_vph,21600,SRC-072,verified_oem,active,,L-007
+SEI-6117A,date,yes,SRC-072,verified_oem,active,,L-007
+SEI-6117A,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6117A,diameter_mm,27,SRC-072,verified_oem,active,casing diameter,L-007
+SEI-6117A,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6117A,gmt,yes,GEM-CAL,unverified,active,from the movement note,L-000
+SEI-6117A,height_mm,5.1,SRC-072,verified_oem,active,,L-007
+SEI-6117A,jewels,17,SRC-072,verified_oem,active,,L-007
+SEI-6117A,lift_angle_deg,54.5,SRC-047,web_research,active,,L-004
+SEI-6117A,shock_protection,Diashock,SRC-072,verified_oem,active,,L-007
+SEI-6117A,winding,automatic,SRC-072,verified_oem,active,,L-007
+SEI-6117B,beat_vph,21600,SRC-073,verified_oem,active,,L-007
+SEI-6117B,date,yes,SRC-073,verified_oem,active,,L-007
+SEI-6117B,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6117B,diameter_mm,27,SRC-073,verified_oem,active,casing diameter,L-007
+SEI-6117B,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6117B,gmt,yes,GEM-CAL,unverified,active,from the movement note,L-000
+SEI-6117B,hacking,yes,SRC-073,verified_oem,active,printed as second-setting device,L-007
+SEI-6117B,height_mm,5.1,SRC-073,verified_oem,active,,L-007
+SEI-6117B,jewels,17,SRC-073,verified_oem,active,,L-007
+SEI-6117B,lift_angle_deg,54.5,SRC-047,web_research,active,,L-004
+SEI-6117B,shock_protection,Diashock,SRC-073,verified_oem,active,,L-007
+SEI-6117B,winding,automatic,SRC-073,verified_oem,active,,L-007
+SEI-6118A,beat_vph,21600,SRC-074,verified_oem,active,,L-007
+SEI-6118A,date,yes,SRC-074,verified_oem,active,,L-007
+SEI-6118A,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6118A,diameter_mm,27,SRC-074,verified_oem,active,casing diameter,L-007
+SEI-6118A,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6118A,height_mm,5.15,SRC-074,verified_oem,active,,L-007
+SEI-6118A,jewels,17,SRC-074,verified_oem,active,,L-007
+SEI-6118A,shock_protection,Diashock,SRC-074,verified_oem,active,,L-007
+SEI-6118A,winding,automatic,SRC-074,verified_oem,active,,L-007
+SEI-6119,lift_angle_deg,54.5,SRC-047,web_research,active,,L-004
+SEI-6119A,beat_vph,21600,SRC-038,verified_oem,active,,L-004
+SEI-6119A,date,yes,GEM-CAL,unverified,active,,L-000
+SEI-6119A,date,yes,SRC-038,verified_oem,active,,L-004
+SEI-6119A,day,yes,GEM-CAL,unverified,active,from the movement note,L-000
+SEI-6119A,day,yes,SRC-038,verified_oem,active,,L-004
+SEI-6119A,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6119A,diameter_mm,27,SRC-038,verified_oem,active,casing diameter,L-004
+SEI-6119A,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6119A,height_mm,5.15,SRC-038,verified_oem,active,maximum height,L-004
+SEI-6119A,jewels,21,GEM-CAL,unverified,active,,L-000
+SEI-6119A,jewels,21,SRC-038,verified_oem,active,,L-004
+SEI-6119A,shock_protection,Diashock,SRC-038,verified_oem,active,,L-004
+SEI-6119A,winding,automatic,SRC-038,verified_oem,active,,L-004
+SEI-6119B,beat_vph,21600,SRC-075,verified_oem,active,,L-007
+SEI-6119B,date,yes,GEM-CAL,unverified,active,,L-000
+SEI-6119B,date,yes,SRC-075,verified_oem,active,,L-007
+SEI-6119B,day,yes,GEM-CAL,unverified,active,from the movement note,L-000
+SEI-6119B,day,yes,SRC-075,verified_oem,active,,L-007
+SEI-6119B,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6119B,diameter_mm,27,SRC-075,verified_oem,active,casing diameter,L-007
+SEI-6119B,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6119B,height_mm,5.15,SRC-075,verified_oem,active,,L-007
+SEI-6119B,jewels,21,GEM-CAL,unverified,active,,L-000
+SEI-6119B,jewels,21,SRC-075,verified_oem,active,,L-007
+SEI-6119B,shock_protection,Diashock,SRC-075,verified_oem,active,,L-007
+SEI-6119B,winding,automatic,SRC-075,verified_oem,active,,L-007
+SEI-6119C,beat_vph,21600,SRC-076,verified_oem,active,,L-007
+SEI-6119C,date,yes,GEM-CAL,unverified,active,,L-000
+SEI-6119C,date,yes,SRC-076,verified_oem,active,,L-007
+SEI-6119C,day,yes,GEM-CAL,unverified,active,from the movement note,L-000
+SEI-6119C,day,yes,SRC-076,verified_oem,active,,L-007
+SEI-6119C,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6119C,diameter_mm,27,SRC-076,verified_oem,active,casing diameter,L-007
+SEI-6119C,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6119C,height_mm,5.15,SRC-076,verified_oem,active,,L-007
+SEI-6119C,jewels,21,GEM-CAL,unverified,active,,L-000
+SEI-6119C,jewels,21,SRC-076,verified_oem,active,,L-007
+SEI-6119C,lift_angle_deg,54.5,SRC-047,web_research,active,,L-004
+SEI-6119C,shock_protection,Diashock,SRC-076,verified_oem,active,,L-007
+SEI-6119C,winding,automatic,SRC-076,verified_oem,active,,L-007
+SEI-6138A,chronograph,yes,GEM-CAL,unverified,active,from the movement note,L-000
+SEI-6138A,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6138A,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6138B,beat_vph,21600,SRC-077,verified_oem,active,,L-007
+SEI-6138B,chronograph,yes,GEM-CAL,unverified,active,from the movement note,L-000
+SEI-6138B,chronograph,yes,SRC-077,verified_oem,active,,L-007
+SEI-6138B,date,yes,SRC-077,verified_oem,active,,L-007
+SEI-6138B,day,yes,SRC-077,verified_oem,active,,L-007
+SEI-6138B,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6138B,diameter_mm,27,SRC-077,verified_oem,active,casing diameter,L-007
+SEI-6138B,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6138B,hand_wind,yes,SRC-077,verified_oem,active,,L-007
+SEI-6138B,height_mm,8,SRC-077,verified_oem,active,,L-007
+SEI-6138B,jewels,21,SRC-077,verified_oem,active,,L-007
+SEI-6138B,shock_protection,Diashock,SRC-077,verified_oem,active,,L-007
+SEI-6138B,winding,automatic,SRC-077,verified_oem,active,,L-007
+SEI-6139A,beat_vph,21600,SRC-078,verified_oem,active,,L-007
+SEI-6139A,chronograph,yes,GEM-CAL,unverified,active,from the movement note,L-000
+SEI-6139A,chronograph,yes,SRC-078,verified_oem,active,,L-007
+SEI-6139A,date,yes,SRC-078,verified_oem,active,,L-007
+SEI-6139A,day,yes,SRC-078,verified_oem,active,,L-007
+SEI-6139A,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6139A,diameter_mm,27,SRC-078,verified_oem,active,casing diameter,L-007
+SEI-6139A,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6139A,height_mm,6.65,SRC-078,verified_oem,active,,L-007
+SEI-6139A,jewels,21,SRC-078,verified_oem,active,,L-007
+SEI-6139A,lift_angle_deg,54.5,SRC-047,web_research,active,,L-004
+SEI-6139A,shock_protection,Diashock,SRC-078,verified_oem,active,,L-007
+SEI-6139A,winding,automatic,SRC-078,verified_oem,active,,L-007
+SEI-6139B,beat_vph,21600,SRC-079,verified_oem,active,,L-007
+SEI-6139B,chronograph,yes,GEM-CAL,unverified,active,from the movement note,L-000
+SEI-6139B,chronograph,yes,SRC-079,verified_oem,active,,L-007
+SEI-6139B,date,yes,SRC-079,verified_oem,active,,L-007
+SEI-6139B,day,yes,SRC-079,verified_oem,active,,L-007
+SEI-6139B,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6139B,diameter_mm,27,SRC-079,verified_oem,active,casing diameter,L-007
+SEI-6139B,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6139B,height_mm,7.1,SRC-079,verified_oem,active,,L-007
+SEI-6139B,jewels,17,SRC-079,verified_oem,active,,L-007
+SEI-6139B,lift_angle_deg,54.5,SRC-047,web_research,active,,L-004
+SEI-6139B,shock_protection,Diashock,SRC-079,verified_oem,active,,L-007
+SEI-6139B,winding,automatic,SRC-079,verified_oem,active,,L-007
+SEI-6306A,beat_vph,21600,SRC-080,verified_oem,active,,L-007
+SEI-6306A,date,yes,SRC-080,verified_oem,active,,L-007
+SEI-6306A,day,yes,SRC-080,verified_oem,active,,L-007
+SEI-6306A,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6306A,diameter_mm,27,SRC-080,verified_oem,active,casing diameter,L-007
+SEI-6306A,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6306A,hacking,yes,SRC-080,verified_oem,active,printed as second-setting device,L-007
+SEI-6306A,height_mm,5.2,SRC-080,verified_oem,active,,L-007
+SEI-6306A,winding,automatic,SRC-080,verified_oem,active,,L-007
+SEI-6308,beat_vph,21600,SRC-081,verified_oem,active,,L-007
+SEI-6308,date,yes,SRC-081,verified_oem,active,,L-007
+SEI-6308,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6308,diameter_mm,27,SRC-081,verified_oem,active,casing diameter,L-007
+SEI-6308,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6308,height_mm,5.2,SRC-081,verified_oem,active,,L-007
+SEI-6308,jewels,17,SRC-081,verified_oem,active,,L-007
+SEI-6308,shock_protection,Diashock,SRC-081,verified_oem,active,,L-007
+SEI-6308,winding,automatic,SRC-081,verified_oem,active,,L-007
+SEI-6309A,beat_vph,21600,SRC-082,verified_oem,active,,L-007
+SEI-6309A,date,yes,SRC-082,verified_oem,active,,L-007
+SEI-6309A,day,yes,SRC-082,verified_oem,active,,L-007
+SEI-6309A,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6309A,diameter_mm,27,SRC-082,verified_oem,active,casing diameter,L-007
+SEI-6309A,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6309A,height_mm,5.2,SRC-082,verified_oem,active,,L-007
+SEI-6309A,jewels,17,SRC-082,verified_oem,active,,L-007
+SEI-6309A,shock_protection,Diashock,SRC-082,verified_oem,active,,L-007
+SEI-6309A,winding,automatic,SRC-082,verified_oem,active,,L-007
+SEI-6309B,beat_vph,21600,SRC-083,verified_oem,active,,L-007
+SEI-6309B,date,yes,SRC-083,verified_oem,active,,L-007
+SEI-6309B,day,yes,SRC-083,verified_oem,active,,L-007
+SEI-6309B,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6309B,diameter_mm,27,SRC-083,verified_oem,active,casing diameter,L-007
+SEI-6309B,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6309B,height_mm,5.25,SRC-083,verified_oem,active,,L-007
+SEI-6309B,shock_protection,Diashock,SRC-083,verified_oem,active,,L-007
+SEI-6309B,winding,automatic,SRC-083,verified_oem,active,,L-007
+SEI-6319A,beat_vph,21600,SRC-084,verified_oem,active,,L-007
+SEI-6319A,date,yes,SRC-084,verified_oem,active,,L-007
+SEI-6319A,day,yes,SRC-084,verified_oem,active,,L-007
+SEI-6319A,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6319A,diameter_mm,27,SRC-084,verified_oem,active,casing diameter,L-007
+SEI-6319A,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6319A,height_mm,5.2,SRC-084,verified_oem,active,,L-007
+SEI-6319A,jewels,21,SRC-084,verified_oem,active,,L-007
+SEI-6319A,shock_protection,Diashock,SRC-084,verified_oem,active,,L-007
+SEI-6319A,winding,automatic,SRC-084,verified_oem,active,,L-007
+SEI-6347A,beat_vph,21600,SRC-085,verified_oem,active,,L-007
+SEI-6347A,date,yes,SRC-085,verified_oem,active,,L-007
+SEI-6347A,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6347A,diameter_mm,27,SRC-085,verified_oem,active,casing diameter,L-007
+SEI-6347A,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6347A,height_mm,5.8,SRC-085,verified_oem,active,,L-007
+SEI-6347A,jewels,23,SRC-085,verified_oem,active,,L-007
+SEI-6347A,shock_protection,Diashock,SRC-085,verified_oem,active,,L-007
+SEI-6347A,winding,automatic,SRC-085,verified_oem,active,,L-007
+SEI-6349A,beat_vph,21600,SRC-086,verified_oem,active,,L-007
+SEI-6349A,date,yes,SRC-086,verified_oem,active,,L-007
+SEI-6349A,day,yes,SRC-086,verified_oem,active,,L-007
+SEI-6349A,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-6349A,diameter_mm,27,SRC-086,verified_oem,active,casing diameter,L-007
+SEI-6349A,factory,Suwa,GEM-CAL,unverified,active,,L-000
+SEI-6349A,height_mm,5.2,SRC-086,verified_oem,active,,L-007
+SEI-6349A,jewels,23,SRC-086,verified_oem,active,,L-007
+SEI-6349A,shock_protection,Diashock,SRC-086,verified_oem,active,,L-007
+SEI-6349A,winding,automatic,SRC-086,verified_oem,active,,L-007
+SEI-6602,year_from,1963,SET-C,unverified,active,,L-000
+SEI-6602,year_to,1973,SET-C,unverified,active,,L-000
+SEI-7002,beat_vph,21600,SET-C,unverified,active,,L-000
+SEI-7002,diameter_basis,12 ligne,SET-C,unverified,active,,L-000
+SEI-7002,diameter_mm,27,SET-C,unverified,active,,L-000
+SEI-7002,height_mm,4.5,SET-C,unverified,active,,L-000
+SEI-7009,beat_vph,21600,SRC-087,verified_oem,active,,L-007
+SEI-7009,date,yes,SRC-087,verified_oem,active,,L-007
+SEI-7009,day,yes,SRC-087,verified_oem,active,,L-007
+SEI-7009,diameter_mm,27,GEM-CAL,unverified,active,,L-000
+SEI-7009,diameter_mm,27,SRC-087,verified_oem,active,casing diameter; 27.4 overall,L-007
+SEI-7009,factory,Daini,GEM-CAL,unverified,active,,L-000
+SEI-7009,height_mm,4.9,SRC-087,verified_oem,active,,L-007
+SEI-7009,jewels,17,SRC-087,verified_oem,active,,L-007
+SEI-7009,winding,automatic,SRC-087,verified_oem,active,,L-007
+SEI-7S26A,beat_vph,21600,SRC-088,verified_oem,active,,L-007
+SEI-7S26A,date,yes,SRC-088,verified_oem,active,,L-007
+SEI-7S26A,day,yes,SRC-088,verified_oem,active,,L-007
+SEI-7S26A,diameter_mm,27,SRC-088,verified_oem,active,casing diameter; 27.4 overall,L-007
+SEI-7S26A,diameter_mm,27.4,GEM-CAL,unverified,active,,L-000
+SEI-7S26A,factory,Daini,GEM-CAL,unverified,active,,L-000
+SEI-7S26A,height_mm,4.9,SRC-088,verified_oem,active,,L-007
+SEI-7S26A,jewels,21,SRC-088,verified_oem,active,,L-007
+SEI-7S26A,winding,automatic,SRC-088,verified_oem,active,,L-007
+SEI-7S26C,beat_vph,21600,SRC-089,verified_oem,active,,L-007
+SEI-7S26C,date,yes,SRC-089,verified_oem,active,,L-007
+SEI-7S26C,day,yes,SRC-089,verified_oem,active,,L-007
+SEI-7S26C,diameter_mm,27,SRC-089,verified_oem,active,casing diameter; 27.4 overall,L-007
+SEI-7S26C,diameter_mm,27.4,GEM-CAL,unverified,active,,L-000
+SEI-7S26C,factory,Daini,GEM-CAL,unverified,active,,L-000
+SEI-7S26C,height_mm,4.9,SRC-089,verified_oem,active,,L-007
+SEI-7S26C,jewels,21,SRC-089,verified_oem,active,,L-007
+SEI-7S26C,lift_angle_deg,53,SRC-089,verified_oem,active,,L-007
+SEI-7S26C,power_reserve_h,41,SRC-089,verified_oem,active,printed as approximately,L-007
+SEI-7S26C,winding,automatic,SRC-089,verified_oem,active,,L-007
+SEI-NH35,authentication_notes,Related to 7S26; common in microbrand divers,SET-A,web_research,active,,L-000
+SEI-NH35,beat_vph,21600,SET-A,web_research,active,,L-000
+SEI-NH35,chronograph,no,SET-A,web_research,active,,L-000
+SEI-NH35,construction,Seiko design sold to third parties,SET-A,web_research,active,,L-000
+SEI-NH35,country,Japan (Malaysia assembly common),SET-A,web_research,active,,L-000
+SEI-NH35,date,yes,SET-A,web_research,active,,L-000
+SEI-NH35,date_position,3,SET-A,web_research,active,,L-000
+SEI-NH35,day,no,SET-A,web_research,active,,L-000
+SEI-NH35,dial_feet,"2, 0.64 mm diameter: 9.672 right 8.667 up; 9.466 left 8.930 down",SRC-057,verified_oem,active,from the dial centre,L-006
+SEI-NH35,dial_feet,"2, 26.0 mm apart, at minutes 8 and 38 for a crown at 3",SRC-058,web_research,active,,L-005
+SEI-NH35,diameter_mm,27.4,SET-A,web_research,active,,L-000
+SEI-NH35,diameter_mm,27.4,SRC-057,verified_oem,superseded,"29.36 with the dial holding spacer fitted, which is what presses into the case",L-005
+SEI-NH35,diameter_mm,29.36,SRC-057,verified_oem,active,"printed as case fitting diameter, with the dial holding spacer on; 27.40 without it",L-006
+SEI-NH35,escapement,lever,SET-A,web_research,active,,L-000
+SEI-NH35,genuine_status,genuine,SET-A,web_research,active,,L-000
+SEI-NH35,gmt,no,SET-A,web_research,active,,L-000
+SEI-NH35,hacking,yes,SET-A,web_research,active,,L-000
+SEI-NH35,hand_hole_sizes,1.50/0.88/0.198,SRC-058,web_research,active,,L-005
+SEI-NH35,hand_wind,yes,SET-A,web_research,active,,L-000
+SEI-NH35,height_mm,5.32,SET-A,web_research,active,,L-000
+SEI-NH35,height_mm,5.32,SRC-057,verified_oem,active,,L-005
+SEI-NH35,jewels,24,SET-A,web_research,active,,L-000
+SEI-NH35,power_reserve_h,41,SET-A,web_research,active,,L-000
+SEI-NH35,skeleton,no,SET-A,web_research,active,,L-000
+SEI-NH35,stem_height_mm,1.92,SRC-057,verified_oem,active,,L-006
+SEI-NH35,stem_type,"0351 200, thread 0.90 mm, 21.48 mm long uncut",SRC-058,web_research,active,,L-005
+SEI-NH35,stem_type,"0351 200, thread S0.90 x P0.225",SRC-057,verified_oem,active,21.48 mm long uncut,L-006
+SEI-NH35,winding,automatic,SET-A,web_research,active,,L-000
+SEI-NH35,year_from,2010s,SET-A,web_research,active,,L-000
+SEI-NH35,year_to,present,SET-A,web_research,active,,L-000
+SEI-NH36,beat_vph,21600,SET-A,web_research,active,,L-000
+SEI-NH36,country,Japan,SET-A,web_research,active,,L-000
+SEI-NH36,date,yes,SET-A,web_research,active,,L-000
+SEI-NH36,date_position,3,SET-A,web_research,active,,L-000
+SEI-NH36,day,yes,SET-A,web_research,active,,L-000
+SEI-NH36,dial_feet,"2, 0.64 mm diameter: 9.672 right 8.667 up; 9.466 left 8.930 down",SRC-110,verified_oem,active,"from the dial centre, dial seen from the front. The foot is 1.00 mm at its base",L-010
+SEI-NH36,diameter_mm,27.4,SET-A,web_research,active,,L-000
+SEI-NH36,diameter_mm,29.36,SRC-110,verified_oem,active,"casing diameter, with the dial holding spacer on; 27.40 without it. The assembly page prints 29.30 +/-0.03",L-010
+SEI-NH36,genuine_status,genuine,SET-A,web_research,active,,L-000
+SEI-NH36,gmt,no,SET-A,web_research,active,,L-000
+SEI-NH36,hacking,yes,SET-A,web_research,active,,L-000
+SEI-NH36,hand_hole_sizes,1.50/0.88/0.198,SRC-110,verified_oem,active,,L-010
+SEI-NH36,hand_wind,yes,SET-A,web_research,active,,L-000
+SEI-NH36,height_mm,5.32,SET-A,web_research,active,,L-000
+SEI-NH36,height_mm,5.32,SRC-110,verified_oem,active,,L-010
+SEI-NH36,jewels,24,SET-A,web_research,active,,L-000
+SEI-NH36,power_reserve_h,41,SET-A,web_research,active,,L-000
+SEI-NH36,stem_height_mm,1.92,SRC-110,verified_oem,active,,L-010
+SEI-NH36,stem_type,"0351 200, thread S0.90 x P0.225",SRC-110,verified_oem,active,21.48 mm long uncut,L-010
+SEI-NH36,winding,automatic,SET-A,web_research,active,,L-000
+SEL-SW200-1,authentication_notes,Dimensionally drop-in for 2824-2; some internals differ (click spring),SET-A,web_research,active,,L-000
+SEL-SW200-1,beat_vph,28800,SET-A,web_research,active,,L-000
+SEL-SW200-1,chronograph,no,SET-A,web_research,active,,L-000
+SEL-SW200-1,clone_of_or_base,ETA 2824-2,SET-A,web_research,active,,L-000
+SEL-SW200-1,construction,ebauche,SET-A,web_research,active,,L-000
+SEL-SW200-1,country,Switzerland,SET-A,web_research,active,,L-000
+SEL-SW200-1,date,yes,SET-A,web_research,active,,L-000
+SEL-SW200-1,date_position,3,SET-A,web_research,active,,L-000
+SEL-SW200-1,dial_feet,"2, 0.75 mm diameter: 11.60 right 3.78 up; 11.60 left 3.78 down",SRC-060,verified_oem,active,from the dial centre,L-006
+SEL-SW200-1,diameter_mm,25.6,SET-A,web_research,active,,L-000
+SEL-SW200-1,diameter_mm,25.6,SRC-060,verified_oem,active,casing diameter; 26 overall,L-005
+SEL-SW200-1,escapement,Swiss lever,SET-A,web_research,active,,L-000
+SEL-SW200-1,genuine_status,clone,SET-A,web_research,active,,L-000
+SEL-SW200-1,gmt,no,SET-A,web_research,active,,L-000
+SEL-SW200-1,hairspring,"Nivarox, grade dependent",SET-A,web_research,active,,L-000
+SEL-SW200-1,hand_hole_sizes,1.50/0.90/0.25,SRC-060,verified_oem,active,,L-005
+SEL-SW200-1,height_mm,4.6,SET-A,web_research,active,,L-000
+SEL-SW200-1,height_mm,4.6,SRC-060,verified_oem,active,,L-005
+SEL-SW200-1,jewels,26,SET-A,web_research,active,,L-000
+SEL-SW200-1,power_reserve_h,38 to 41,SET-A,web_research,active,,L-000
+SEL-SW200-1,skeleton,no,SET-A,web_research,active,skeleton variants exist,L-002
+SEL-SW200-1,skeleton,no (skeleton variants exist),SET-A,web_research,superseded,reworded as no plus a note in L-002,L-000
+SEL-SW200-1,stem_height_mm,1.8,SRC-060,verified_oem,active,,L-006
+SEL-SW200-1,stem_type,"long 051.010.00001 (S0.90x20), short 051.010.00002 (S0.90x16)",SRC-060,verified_oem,active,,L-005
+SEL-SW200-1,winding,automatic,SET-A,web_research,active,,L-000
+SEL-SW200-1,year_from,2000s,SET-A,web_research,active,,L-000
+SEL-SW200-1,year_to,present,SET-A,web_research,active,,L-000
+SEL-SW300-1,beat_vph,28800,SET-A,web_research,active,,L-000
+SEL-SW300-1,chronograph,no,SET-A,web_research,active,,L-000
+SEL-SW300-1,clone_of_or_base,ETA 2892-2,SET-A,web_research,active,,L-000
+SEL-SW300-1,country,Switzerland,SET-A,web_research,active,,L-000
+SEL-SW300-1,date,yes,SET-A,web_research,active,,L-000
+SEL-SW300-1,date_position,3,SET-A,web_research,active,,L-000
+SEL-SW300-1,dial_feet,"2, 0.75 mm diameter: 11.60 right 3.78 up; 11.60 left 3.78 down",SRC-111,verified_oem,active,"from the dial centre, dial seen from the front",L-010
+SEL-SW300-1,diameter_mm,25.6,SET-A,web_research,active,,L-000
+SEL-SW300-1,diameter_mm,25.6,SRC-111,verified_oem,active,casing diameter; 26.2 overall,L-010
+SEL-SW300-1,escapement,Swiss lever,SET-A,web_research,active,,L-000
+SEL-SW300-1,genuine_status,clone,SET-A,web_research,active,,L-000
+SEL-SW300-1,gmt,no,SET-A,web_research,active,,L-000
+SEL-SW300-1,hand_hole_sizes,1.50/0.90/0.25,SRC-111,verified_oem,active,,L-010
+SEL-SW300-1,height_mm,3.6,SRC-111,verified_oem,active,,L-010
+SEL-SW300-1,height_mm,3.6 to 5.5,SET-A,web_research,active,,L-000
+SEL-SW300-1,jewels,25,SET-A,web_research,active,,L-000
+SEL-SW300-1,power_reserve_h,42 to 56,SET-A,web_research,active,,L-000
+SEL-SW300-1,stem_height_mm,1.5,SRC-111,verified_oem,active,,L-010
+SEL-SW300-1,stem_type,"401, Tap 9, 18.70 mm long",SRC-112,web_research,active,Tap 9 is the S0.90 thread,L-010
+SEL-SW300-1,stem_type,thread S0.90,SRC-111,verified_oem,active,"18.70 mm long, or 24 mm for the long stem. Cousins sells it as part 401 (SRC-112)",L-010
+SEL-SW300-1,winding,automatic,SET-A,web_research,active,,L-000
+SG-ST2130,authentication_notes,Fake ETA engraving on balance side indicates counterfeit,SET-A,web_research,active,,L-000
+SG-ST2130,balance,"Glucydur, three-arm annular",SET-A,web_research,active,,L-000
+SG-ST2130,beat_vph,28800,SET-A,web_research,active,,L-000
+SG-ST2130,case_compatibility,2824-2 case/dial/hand parts; not all internals interchange,SET-A,web_research,active,,L-000
+SG-ST2130,clone_of_or_base,ETA 2824-2,SET-A,web_research,active,,L-000
+SG-ST2130,country,China,SET-A,web_research,active,,L-000
+SG-ST2130,date,yes,SET-A,web_research,active,,L-000
+SG-ST2130,date_position,3,SET-A,web_research,active,,L-000
+SG-ST2130,diameter_mm,25.6,SRC-064,measured,active,"11.5 ligne. Ranfft gives 25.94 and Caliber Corner 26, neither says which diameter",L-005
+SG-ST2130,diameter_mm,25.6 to 26,SET-A,web_research,active,,L-000
+SG-ST2130,escapement,Swiss lever copy,SET-A,web_research,active,,L-000
+SG-ST2130,genuine_status,clone,SET-A,web_research,active,,L-000
+SG-ST2130,hacking,yes,SET-A,web_research,active,,L-000
+SG-ST2130,hand_hole_sizes,1.50/0.90/0.25,SRC-065,web_research,active,Ranfft lists the same three sizes,L-005
+SG-ST2130,hand_wind,yes,SET-A,web_research,active,,L-000
+SG-ST2130,height_mm,4.6 to 4.8,SET-A,web_research,active,,L-000
+SG-ST2130,jewels,28,SET-A,web_research,active,,L-000
+SG-ST2130,maker_marking,typically unmarked,SET-A,web_research,active,,L-000
+SG-ST2130,power_reserve_h,39 to 42,SET-A,web_research,active,,L-000
+SG-ST2130,shock_protection,copy of ETAChoc/Novodiac,SET-A,web_research,active,,L-000
+SG-ST2130,winding,automatic,SET-A,web_research,active,,L-000
+SG-ST2500,authentication_notes,ST25 family-wide size figures do not apply to base ST2500,SET-A,web_research,active,,L-000
+SG-ST2500,beat_vph,21600,SET-A,web_research,active,,L-000
+SG-ST2500,clone_of_or_base,Sea-Gull ST25 family,SET-A,web_research,active,,L-000
+SG-ST2500,country,China,SET-A,web_research,active,,L-000
+SG-ST2500,date,no,SET-A,web_research,active,,L-000
+SG-ST2500,diameter_mm,30.4,SRC-116,web_research,active,"approximate; printed as the maximum, so overall. No casing diameter found",L-010
+SG-ST2500,escapement,lever,SET-A,web_research,active,,L-000
+SG-ST2500,genuine_status,genuine Sea-Gull design,SET-A,web_research,active,,L-000
+SG-ST2500,hacking,yes,SET-A,web_research,active,,L-000
+SG-ST2500,hand_wind,yes,SET-A,web_research,active,,L-000
+SG-ST2500,height_mm,5.9,SRC-116,web_research,active,"approximate, from the maker's product page. Caliber Corner's 7.4 to 7.9 is for the whole ST25 family",L-010
+SG-ST2500,jewels,25,SET-A,web_research,active,,L-000
+SG-ST2500,power_reserve_h,42 to 45,SET-A,web_research,active,,L-000
+SG-ST2500,shock_protection,Incabloc,SET-A,web_research,active,,L-000
+SG-ST2500,winding,automatic,SET-A,web_research,active,,L-000
+SG-ST3600,authentication_notes,"Sold as ""Asian 6497"". Often ships unoiled.",SET-A,web_research,active,,L-000
+SG-ST3600,beat_vph,21600,SET-A,web_research,active,,L-000
+SG-ST3600,clone_of_or_base,ETA/Unitas 6497,SET-A,web_research,active,,L-000
+SG-ST3600,country,China,SET-A,web_research,active,,L-000
+SG-ST3600,date,no,SET-A,web_research,active,,L-000
+SG-ST3600,dial_feet,"2, 1.15 mm diameter: 9.73 right 12.30 up; 11.62 left 10.25 down",SRC-090,verified_oem,active,from the dial centre,L-008
+SG-ST3600,diameter_mm,36.6,SRC-090,verified_oem,active,casing diameter; 37.2 overall,L-008
+SG-ST3600,diameter_mm,36.7 to 37.2,SET-A,web_research,active,range as given in source,L-000
+SG-ST3600,diameter_mm,37.2,SET-A,web_research,superseded,merged into the range claim above,L-000
+SG-ST3600,genuine_status,clone,SET-A,web_research,active,,L-000
+SG-ST3600,hand_hole_sizes,2.00/1.15/0.27,SRC-090,verified_oem,active,,L-008
+SG-ST3600,height_mm,4.5,SET-A,web_research,active,,L-000
+SG-ST3600,height_mm,4.5,SRC-090,verified_oem,active,,L-008
+SG-ST3600,jewels,17,SET-A,web_research,active,,L-000
+SG-ST3600,power_reserve_h,46,SET-A,web_research,active,,L-000
+SG-ST3600,stem_height_mm,1.85,SRC-090,verified_oem,active,,L-008
+SG-ST3600,stem_type,thread M1.20,SRC-090,verified_oem,active,no part number printed,L-008
+SG-ST3600,winding,manual,SET-A,web_research,active,,L-000
+SG-ST3600,year_from,2005,SRC-019,web_research,active,,L-002
+SG-ST3600,year_to,present,SRC-019,web_research,active,,L-002
+SOP-A10-2,balance,"Glucydur, gold plated",SET-A,web_research,active,,L-000
+SOP-A10-2,beat_vph,28800,SET-A,web_research,active,,L-000
+SOP-A10-2,case_compatibility,"same dimensions, dial feet, crown, hand and date positions as ETA 2892-A2; internals not interchangeable",SET-A,web_research,active,,L-000
+SOP-A10-2,chronograph,no,SET-A,web_research,active,,L-000
+SOP-A10-2,clone_of_or_base,Seiko 4L25,SET-A,web_research,active,,L-000
+SOP-A10-2,construction,in-house,SET-A,web_research,active,,L-000
+SOP-A10-2,country,Switzerland,SET-A,web_research,active,,L-000
+SOP-A10-2,date,yes,SET-A,web_research,active,,L-000
+SOP-A10-2,date_position,3,SET-A,web_research,active,,L-000
+SOP-A10-2,dial_feet,same positions as the ETA 2892A2,SRC-115,web_research,active,the page gives no measurements,L-010
+SOP-A10-2,diameter_mm,25.6,SET-A,web_research,active,,L-000
+SOP-A10-2,diameter_mm,25.6,SRC-114,web_research,active,does not say which diameter,L-010
+SOP-A10-2,escapement,Swiss lever,SET-A,web_research,active,,L-000
+SOP-A10-2,genuine_status,licensed design,SET-A,web_research,active,,L-000
+SOP-A10-2,gmt,no,SET-A,web_research,active,,L-000
+SOP-A10-2,hacking,yes,SET-A,web_research,active,,L-000
+SOP-A10-2,hand_wind,yes,SET-A,web_research,active,,L-000
+SOP-A10-2,height_mm,3.6,SET-A,web_research,active,,L-000
+SOP-A10-2,height_mm,3.6,SRC-114,web_research,active,,L-010
+SOP-A10-2,jewels,25,SET-A,web_research,active,,L-000
+SOP-A10-2,maker_marking,A10-2 under the balance,SET-A,web_research,active,,L-000
+SOP-A10-2,power_reserve_h,42,SET-A,web_research,active,,L-000
+SOP-A10-2,shock_protection,Incabloc,SET-A,web_research,active,,L-000
+SOP-A10-2,skeleton,no,SET-A,web_research,active,A10SQ variant exists,L-002
+SOP-A10-2,skeleton,no (A10SQ variant exists),SET-A,web_research,superseded,reworded as no plus a note in L-002,L-000
+SOP-A10-2,winding,automatic,SET-A,web_research,active,,L-000
+SOP-A10-2,year_from,2004,SET-A,web_research,active,,L-000
+SOP-A10-2,year_to,present,SET-A,web_research,active,,L-000
+UNK-175-178,chronograph,yes,SET-C,unverified,active,,L-000
+VAL-72,chronograph,yes,SET-C,unverified,active,,L-000
+VAL-7730,chronograph,yes,SET-C,unverified,active,,L-000
+VAL-7730,year_from,1966,SET-C,unverified,active,,L-000
+VAL-7730,year_to,1973,SET-C,unverified,active,,L-000
+VAL-7733,chronograph,yes,SET-C,unverified,active,,L-000

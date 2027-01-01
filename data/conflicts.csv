@@ -1,0 +1,22 @@
+record_id,attribute,value_a,value_b,source_id,state,note,batch
+401615,thickness_mm,"0.115 (Amplitude, part record)",0.11 (caliper logs),SRC-001,open,,L-000
+AS-1687,size,"6.75 x 7.75 ligne rectangular, 15 jewels, 18,000 vph (EmmyWatch)","11.5 ligne, 17 jewels, 21,600 vph (Ranfft)",SRC-024; SRC-023,open,The two pages may describe two different movements that share a number.,L-001
+AS-1687,year_from,"1937, for a 6.75 x 7.75 ligne rectangular movement (EmmyWatch)","1960, for an 11.5 ligne movement (Ranfft)",SRC-024; SRC-023,open,The two pages describe different sized movements.,L-001
+CIT-0200,announcement date,4 March 2021 (Citizen press release),7 March 2021 (Caliber Corner),SRC-035; SRC-037,open,,L-001
+ETA-2783,year_from,about 1974 (17jewels.info),1969 (Watch Movements Archive); late 1960s or early 1970s (Watchmender); movements in stock since the 1960s (Nivada Grenchen),SRC-027; SRC-028; SRC-029; SRC-034,open,,L-001
+ETA-2824-2,Eterna ancestor calibre,1247 (Worn & Wound),1427 (Teddy Baldassarre),SRC-017; SRC-015,open,"Both pages date the ancestor to 1955, so one number may be a slip.",L-001
+ETA-2824-2,price_nzd,310-600 listing,690+ landed,SET-A; CHAT-NZ,open,,L-000
+ETA-2824-2,year_to,"2002 for volume production, small quantities since (Teddy Baldassarre)","2021, then Swatch Group only (Grail Watch)",SRC-015; SRC-011,open,,L-001
+ETA-2824-2,year_to,"still made in limited or Group-only form (Teddy Baldassarre, Grail Watch)",phased out by ETA (Monochrome),SRC-015; SRC-011; SRC-016,open,,L-001
+MIY-82S0,jewels,24 (construction field),21 (quality field),SET-A,resolved,Miyota's specification sheet (SRC-094) prints 21,L-000
+MIY-9015,price_nzd,60-95 estimate,139-267 landed,SET-A; CHAT-NZ,open,,L-000
+SEI-6119A,compatibility confidence,marked verified_oem,handover: PDFs for several calibres not inspected; audit open,GEM-LOG,resolved,"All 49 initial fits checked or marked unverified, L-004 and L-007",L-000
+SEI-6138A,mainspring,401615 (Jules Borel),"0.12 mm, 11 mm barrel (caliper checks)",SRC-002,open,,L-000
+SEI-6138B,mainspring,401615 (Jules Borel),"0.12 mm, 11 mm barrel (caliper checks)",SRC-002,resolved,"Seiko's 6138B sheet (SRC-078) prints mainspring 401616, not 401615",L-000
+SEI-NH35,price_nzd,25-50 listing,79-138 landed,SET-A; CHAT-NZ,resolved,not a conflict: different price bases,L-000
+SEL-SW300-1,hand_hole_sizes,1.50/0.90/0.25 (Sellita),"0.70/1.20/0.20, order not labelled (Boley)",SRC-111; SRC-113,open,Boley names the calibre 300-1. Movements shows Sellita's figure,L-010
+SG-ST2130,jewels,28 (Sea-Gull official pages),disputed; units carry no jewel marking,CHAT-ST,open,"Only one number exists, so Movements shows 28; the doubt is that units carry no marking",L-000
+SG-ST2130,price_nzd,105-190,60-100 unverified,SET-A; CHAT-NZ,open,,L-000
+SG-ST3600,diameter_mm,"37.2 (Sea-Gull, Caliber Corner)",36.7 (17jewels.info),CHAT-ST,resolved,"Sea-Gull's drawing (SRC-090) gives both: 36.6 casing diameter, 37.2 overall",L-000
+SG-ST3600,power_reserve_h,"46 (Sea-Gull official, later check)",40-46 across sources,CHAT-ST,resolved,resolved to 46,L-000
+SG-ST3600,use in pocket watches,no longer used for them (17jewels.info),used in the Android by Aragon Enforcer Pocket Watch (Caliber Corner),SRC-018; SRC-020,open,,L-001

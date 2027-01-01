@@ -1,0 +1,292 @@
+part_number,part_type,description,dimensions,aftermarket_equiv,notes,known_aliases,source_id,status,batch
+011503,jewel,Upper and lower hole jewel for pallet,,,,,SRC-038,active,L-004
+0161300,bridge_or_cock,Pallet cock,,,,,SRC-088,active,L-007
+0201024,barrel_complete,Complete barrel,,,,,SRC-088,active,L-007
+0201083,barrel_complete,Daini 7S26C/4R36/NH35 complete barrel,0.8mm bottom pivot,NONE,Incompatible with 61xx/63xx,,GEM-PARTS,active,L-000
+0271483,wheel,Hour wheel,,,,,SRC-088,active,L-007
+0273183,wheel,Hour wheel,,,,,SRC-089,active,L-007
+0310020,balance_complete,Balance complete,,,,,SRC-088,active,L-007
+0310197,balance_complete,Balance complete,,,,,SRC-089,active,L-007
+0351260,stem,Winding stem,,,,,SRC-088,active,L-007
+161004,bridge_or_cock,Pallet cock,,,,,SRC-087,active,L-007
+161805,bridge_or_cock,Pallet cock,,,,,SRC-038,active,L-004
+201024,barrel_complete,Complete barrel with arbor and mainspring (7009A),10.0-10.3mm inner barrel,NONE,First loaded as the 7S26A-B barrel too. Seiko prints 0201 024 for 7S26A and 0201075 for 7S26B,,GEM-PARTS,active,L-000
+205555,barrel_complete,Complete barrel,,,,,SRC-077,active,L-007
+205613,barrel_complete,Complete barrel with arbor,10.5mm inner barrel diameter,NONE,Canonical 6-digit OEM number (also written 205.613),205.613,GEM-PARTS,active,L-000
+213612,barrel_arbor,Barrel arbor,Fits 205613 barrel,NONE,Canonical 6-digit OEM number (also written 213.612),213.612,GEM-PARTS,active,L-000
+213616,barrel_arbor,Barrel arbor,,,,,SRC-077,active,L-007
+271007,wheel,Hour wheel,,,,,SRC-087,active,L-007
+271602,wheel,Hour wheel,,,,,SRC-085,active,L-007
+271611,wheel,Hour wheel,,,,,SRC-038,active,L-004
+271617,wheel,Hour wheel,,,,,SRC-077,active,L-007
+300T20ANG,crystal,Glass,,,,,SRC-040,active,L-006
+300T20ANS,crystal,Glass,,,,,SRC-040,active,L-006
+300T24ANG,crystal,Glass,,,,,SRC-040,active,L-006
+300T24ANS,crystal,Glass,,,,,SRC-040,active,L-006
+300V16GNG,crystal,Glass,,,,,SRC-040,active,L-006
+300V16GNS,crystal,Glass,,,,,SRC-040,active,L-006
+300W70GC,crystal,Glass,,,,,SRC-040,active,L-006
+305W12GM01,crystal,Glass,,,,,SRC-040,active,L-006
+305W12GM02,crystal,Glass,,,,,SRC-040,active,L-006
+305W12GN,crystal,Glass,,,,,SRC-040,active,L-006
+310020,balance_complete,Balance complete,,,,,SRC-087,active,L-007
+310611,balance_complete,Balance complete,,,,,SRC-068,active,L-007
+310T14ANS,crystal,Glass,,,,,SRC-040,active,L-006
+310T16ANG,crystal,Glass,,,,,SRC-040,active,L-006
+310T16ANS,crystal,Glass,,,,,SRC-040,active,L-006
+310T18ANG,crystal,Glass,,,,,SRC-040,active,L-006
+310T18ANS,crystal,Glass,,,,,SRC-040,active,L-006
+310T32ACS,crystal,Glass,,,,,SRC-040,active,L-006
+310W18GC,crystal,Glass,,,,,SRC-040,active,L-006
+310W28GN,crystal,Glass,,,,,SRC-040,active,L-006
+310W32GC,crystal,Glass,,,,,SRC-040,active,L-006
+311601,balance_complete,Balance complete,,,,,SRC-081,active,L-007
+315008,balance_staff,Balance staff,,,,,SRC-087,active,L-007
+315611,balance_staff,Balance staff,,,,,SRC-068,active,L-007
+320T04ANS,crystal,Glass,,,,,SRC-040,active,L-006
+320T08ANS,crystal,Glass,,,,,SRC-040,active,L-006
+320T12ANG,crystal,Glass,,,,,SRC-040,active,L-006
+320T12ANS,crystal,Glass,,,,,SRC-040,active,L-006
+320W10GN00,crystal,Hardlex mineral glass crystal (straight W-edge),32.0mm OD; Type 1: 3.81-3.89mm H; Type 2: 3.76-3.85mm H; Type 3: 3.57-3.70mm H; Type 4: 3.48-3.52mm H,Klein Vintage Watch Type I / Type III; SeikoMods CT014 sapphire,Type 1: single-dome flat top; Type 2: double-dome; Type 3: double-dome; Type 4: low double-dome (all four factory variants per Wrist Sushi NOS study & Renou Watch Co.),320W10GN,GEM-PARTS,active,L-000
+320W28GN,crystal,Glass,,,,,SRC-040,active,L-006
+330W16GN,crystal,Glass,,,,,SRC-040,active,L-004
+340T06ANG,crystal,Glass,,,,,SRC-040,active,L-006
+340T06ANS,crystal,Glass,,,,,SRC-040,active,L-006
+340T08ANG,crystal,Glass,,,,,SRC-040,active,L-006
+340T08ANS,crystal,Glass,,,,,SRC-040,active,L-006
+340W12GN,crystal,Glass,,,,,SRC-040,active,L-006
+340W18GN,crystal,Glass,,,,,SRC-040,active,L-006
+354022,stem,Winding stem,,,,,SRC-087,active,L-007
+354601,stem,Winding stem,,,,,SRC-081,active,L-007
+354615,stem,Winding stem,,,,,SRC-038,active,L-004
+354616,stem,Winding stem,,,,,SRC-077,active,L-007
+354617,stem,Winding stem,,,,,SRC-040,active,L-006
+357611,stem,Winding stem,,,Only for watches with a rotating dial ring,,SRC-038,active,L-004
+357612,stem,Winding stem,,,On neither the 6119A nor the 6106A movement sheet,,SRC-040,active,L-004
+35M10NG,crown,Crown,,,,,SRC-040,active,L-006
+35M10NS,crown,Crown,,,,,SRC-040,active,L-006
+401019,mainspring,Daini 7001-7009 mainspring,0.95mm H x 0.115mm T x 380mm L,NONE,0.10mm shorter height and 40mm shorter length than 401615,,GEM-PARTS,active,L-000
+401615,mainspring,Automatic mainspring with slipping bridle,1.05mm H x 0.115mm T x 420mm L (10.5mm barrel),Generale Ressorts GR2534X,Amplitude Watch Parts GR2534X: 1.05x0.115x420mm; Amateur Watch Fettling caliper: 1.05x0.11x410mm; Medium 6119-8630 log: 1.05x0.11x420mm,401.615,GEM-PARTS,active,L-000
+401616,mainspring,Chronograph mainspring (6139),~0.12mm T,NONE,Thicker factory spring specified for 6139A/B,,GEM-PARTS,active,L-000
+40M16NG,crown,Crown,,,,,SRC-040,active,L-006
+40M16NS,crown,Crown,,,,,SRC-040,active,L-006
+40M26NG,crown,Crown,,,,,SRC-040,active,L-006
+40M26NS,crown,Crown,,,,,SRC-040,active,L-006
+40M32NG,crown,Crown,,,,,SRC-040,active,L-006
+40M32NS,crown,Crown,,,,,SRC-040,active,L-006
+40M56NG,crown,Crown,,,,,SRC-040,active,L-006
+40M56NS,crown,Crown,,,,,SRC-040,active,L-006
+45M08NG,crown,Crown,,,,,SRC-040,active,L-006
+45M08NS,crown,Crown,,,,,SRC-040,active,L-006
+45M10NS,crown,Crown,,,,,SRC-040,active,L-004
+45M36NG,crown,Crown,,,,,SRC-040,active,L-006
+45M36NS,crown,Crown,,,,,SRC-040,active,L-006
+50M04NS,crown,Crown,,,,,SRC-040,active,L-006
+60W06NS,crown,Crown,,,,,SRC-040,active,L-004
+65W01NS,crown,Crown,,,,,SRC-040,active,L-006
+65W02NS,crown,Crown,,,,,SRC-040,active,L-006
+81330162,spring,Casing spring,,,,,SRC-040,active,L-004
+81330221,spring,Spring for rotating dial ring,,,,,SRC-040,active,L-004
+81330261,spring,Spring for rotating dial ring,,,,,SRC-040,active,L-006
+81330301,spring,Casing spring,,,,,SRC-040,active,L-006
+81330381,spring,Casing spring,,,,,SRC-040,active,L-006
+83021974,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83021975,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83021976,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83021977,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83021993,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83051911,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83053972,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83055991,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83055993,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83070934,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83070935,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83070943,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83070945,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83070946,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83070963,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071524,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071525,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071526,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071561,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071563,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071661,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071662,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071663,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071664,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071665,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071682,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071691,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071692,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071701,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071702,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071703,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071772,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071781,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071782,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83071783,dial_ring,Dial ring,,,,,SRC-040,active,L-006
+83108311,case_ring,Case ring,,,,,SRC-040,active,L-006
+83108421,case_ring,Case ring,,,,,SRC-040,active,L-006
+83108431,case_ring,Case ring,,,,,SRC-040,active,L-006
+83108440,case_ring,Case ring,,,,,SRC-040,active,L-006
+83108581,case_ring,Case ring,,,,,SRC-040,active,L-006
+83108771,case_ring,Case ring,,,,,SRC-040,active,L-006
+83108865,case_ring,Case ring,,,,,SRC-040,active,L-004
+83108945,case_ring,Case ring,,,,,SRC-040,active,L-006
+83109011,case_ring,Case ring,,,,,SRC-040,active,L-004
+83109100,case_ring,Case ring,,,,,SRC-040,active,L-006
+83109131,case_ring,Case ring,,,,,SRC-040,active,L-006
+83109151,case_ring,Case ring,,,,,SRC-040,active,L-006
+83209861,snap_ring,Snap ring,,,,,SRC-040,active,L-006
+83209921,snap_ring,Snap ring,,,,,SRC-040,active,L-006
+83209951,snap_ring,Snap ring,,,,,SRC-040,active,L-006
+83337129,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83337271,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83337279,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83337431,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83337439,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83337501,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83337509,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83337639,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83338001,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83338009,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83338101,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83338109,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83338281,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83338289,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83338331,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83338339,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83338929,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83338969,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83339089,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83339109,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83339119,bezel,Bezel (as printed),,NONE,For case 6119-6053. First loaded as a crystal retaining ring for 6119-6023; the 1978 casing list prints 83339219 there,,SRC-040,active,L-000
+83339129,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83339131,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83339139,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83339151,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83339159,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83339219,bezel,Bezel (as printed),,,,,SRC-040,active,L-004
+83368601,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368609,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368611,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368619,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368631,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368639,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368651,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368659,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368711,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368719,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368721,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368729,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368761,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368769,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368781,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368821,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368829,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368834,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368835,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368836,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368837,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368901,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368909,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368944,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368945,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368946,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83368947,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369091,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369099,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369131,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369139,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369181,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369189,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369189-P,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369251,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369259,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369281,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369289,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369441,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369449,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369481,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369489,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369491,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369499,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369561,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+83369569,bezel,Bezel (as printed),,,,,SRC-040,active,L-006
+86019721,rotating_ring,Rotating ring,,,,,SRC-040,active,L-006
+86019782,rotating_ring,Rotating ring,,,,,SRC-040,active,L-006
+86019791,rotating_ring,Rotating ring,,,,,SRC-040,active,L-006
+86019801,rotating_ring,Rotating ring,,,,,SRC-040,active,L-006
+86029831,rotating_dial_ring,Rotating dial ring,,,,,SRC-040,active,L-006
+86029861,rotating_dial_ring,Rotating dial ring,,,,,SRC-040,active,L-004
+86029881,rotating_dial_ring,Rotating dial ring,,,,,SRC-040,active,L-006
+86029901,rotating_dial_ring,Rotating dial ring,,,,,SRC-040,active,L-006
+86029971,rotating_dial_ring,Rotating dial ring,,,,,SRC-040,active,L-004
+86099801,gasket_holding_ring,Holding ring for gasket,,,,,SRC-040,active,L-006
+86099851,gasket_holding_ring,Holding ring for gasket,,,,,SRC-040,active,L-006
+86099852,gasket_holding_ring,Holding ring for gasket,,,,,SRC-040,active,L-006
+86099901,gasket_holding_ring,Holding ring for gasket,,,,,SRC-040,active,L-006
+86099951,gasket_holding_ring,Holding ring for gasket,,,,,SRC-040,active,L-006
+86099954,gasket_holding_ring,Holding ring for gasket,,,,,SRC-040,active,L-006
+86109980,retaining_ring,Glass fixing ring,,,,,SRC-040,active,L-006
+884500,dial_holding_ring,Holding ring for dial,,,,,SRC-040,active,L-006
+884502,dial_holding_ring,Holding ring for dial,,,,,SRC-040,active,L-004
+884503,dial_holding_ring,Holding ring for dial,,,,,SRC-040,active,L-006
+884504,dial_holding_ring,Holding ring for dial,,,,,SRC-040,active,L-006
+884507,dial_holding_ring,Holding ring for dial,,,,,SRC-040,active,L-006
+884509,dial_holding_ring,Holding ring for dial,,,,,SRC-040,active,L-006
+884611,dial_holding_ring,Holding ring for dial,29.1mm outside diameter; 1.8mm total thickness,,,,SRC-038,active,L-004
+884613,dial_holding_ring,Holding ring for dial,28.1mm outside diameter; 1.3mm total thickness,,,,SRC-038,active,L-004
+884614,dial_holding_ring,Holding ring for dial,,,,,SRC-040,active,L-006
+884621,dial_holding_ring,Holding ring for dial,,,,,SRC-040,active,L-006
+89998700,gasket,Plastic gasket for glass,,,,,SRC-040,active,L-006
+89998930,retaining_ring,Glass fixing ring,,,,,SRC-040,active,L-006
+89999130,retaining_ring,Glass fixing ring,,,,,SRC-040,active,L-006
+89999551,gasket_holding_ring,Holding ring for gasket,,,,,SRC-040,active,L-006
+89999581,gasket_holding_ring,Holding ring for crown gasket,,,,,SRC-040,active,L-006
+89999582,gasket_holding_ring,Holding ring for crown gasket,,,,,SRC-040,active,L-006
+89999671,gasket_holding_ring,Holding ring for gasket,,,,,SRC-040,active,L-006
+998610,wheel,Indicator wheel,,,Only for watches with a rotating dial ring,,SRC-038,active,L-004
+999610,spring,Indicator wheel spring,,,Only for watches with a rotating dial ring,,SRC-038,active,L-004
+BA0W04AN,crystal,Glass,,,,,SRC-040,active,L-006
+BA0W16AN,crystal,Glass,,,,,SRC-040,active,L-006
+BA0W32AN,crystal,Glass,,,,,SRC-040,active,L-006
+DC2820B,gasket,Glass gasket,,,,,SRC-040,active,L-006
+DC2821B,gasket,Glass gasket,,,,,SRC-040,active,L-006
+DF2710B,gasket,Glass gasket,,,,,SRC-040,active,L-006
+DF2840B,gasket,Glass gasket,,,,,SRC-040,active,L-006
+DF3020B,gasket,Glass gasket,,,,,SRC-040,active,L-006
+DJ0060B,gasket,Crown and stem gasket,,,,,SRC-040,active,L-004
+DJ0120B,gasket,Crown and stem gasket,,,,,SRC-040,active,L-006
+DJ0160B,gasket,Crown gasket,6119-6023 crown,VTA EPDM seal kit,Case crown seal,,GEM-PARTS,active,L-000
+EC2818B,gasket,Glass gasket,,,,,SRC-040,active,L-006
+EC3060B,gasket,Glass gasket,,,,,SRC-040,active,L-006
+EC3160B,gasket,Crystal gasket (L-shaped EPDM),Fits 32.0mm crystal,VTA EPDM seal kit,Maintains radial tension on internal rotating indicator ring,,GEM-PARTS,active,L-000
+EC3260B,gasket,Glass gasket,,,,,SRC-040,active,L-004
+EC3360B,gasket,Glass gasket,,,,,SRC-040,active,L-006
+ES0W08AN,crystal,Glass,,,,,SRC-040,active,L-006
+EZ2790B,gasket,Glass gasket,,,,,SRC-040,active,L-006
+EZ2890N,gasket,Glass gasket,,,,,SRC-040,active,L-006
+EZ2890Z,gasket,Glass gasket,,,,,SRC-040,active,L-006
+EZ3190B,gasket,Glass gasket,,,,,SRC-040,active,L-006
+FA2920B,gasket,Case back gasket,,,,,SRC-040,active,L-006
+FA3100B,gasket,Case back gasket,,,,,SRC-040,active,L-006
+FA3240B,gasket,Case back gasket,,,,,SRC-040,active,L-006
+FA3320B,gasket,Case back gasket,,,,,SRC-040,active,L-006
+FH2920B,gasket,Case back gasket,,,,,SRC-040,active,L-004
+FH2980B,gasket,Caseback gasket,6119-6023 caseback,VTA EPDM seal kit,Caseback seal,,GEM-PARTS,active,L-000
+K00W08AN,crystal,Glass,,,,,SRC-040,active,L-006
+K00W26AC,crystal,Glass,,,,,SRC-040,active,L-006
+OB2810B,gasket,Glass gasket,,,First letter read as O; the print does not tell it from a zero,,SRC-040,active,L-006
+OB2910B,gasket,Case back gasket,,,First letter read as O; the print does not tell it from a zero,,SRC-040,active,L-006
+OB3005B,gasket,Glass gasket,,,First letter read as O; the print does not tell it from a zero,,SRC-040,active,L-006
+OB3225B,gasket,Glass gasket,,,First letter read as O; the print does not tell it from a zero,,SRC-040,active,L-006
+OC3060B,gasket,Case back gasket,,,First letter read as O; the print does not tell it from a zero,,SRC-040,active,L-006
+OC3360B,gasket,Gasket for rotating ring,,,First letter read as O; the print does not tell it from a zero,,SRC-040,active,L-006
+OC3660B,gasket,Gasket for rotating ring,,,First letter read as O; the print does not tell it from a zero,,SRC-040,active,L-006
+OC3760B,gasket,Gasket for rotating ring,,,First letter read as O; the print does not tell it from a zero,,SRC-040,active,L-006
+RE0W02AN,crystal,Glass,,,,,SRC-040,active,L-006
+RE0W34AN,crystal,Glass,,,,,SRC-040,active,L-006
+SA0W06AN,crystal,Glass,,,,,SRC-040,active,L-006
+SA0W30AN,crystal,Glass,,,,,SRC-040,active,L-006
+SA0W34AN,crystal,Glass,,,,,SRC-040,active,L-006
