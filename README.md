@@ -19,6 +19,8 @@ make test        # pytest
 
 ## The data
 
+A claim is one value for one movement, such as its height or the year it first appeared, with its source and how far that source is trusted (its confidence). Claims are in `data/facts.csv`.
+
 ```bash
 python -m src.main check    # errors and notes, also run on every pull request
 python -m src.main build    # writes build/movements.csv, one row per movement
@@ -29,7 +31,7 @@ In the built table a value comes from the claim with the strongest confidence. `
 
 ## Layout
 
-- `data/`: one CSV file per table. Every measurement is a claim in `facts.csv` with its source
+- `data/`: one CSV file per table
 - `docs/`: reference documentation (empty)
 - `config/`: table columns and allowed words
 - `src/`: sorts, checks and builds the tables

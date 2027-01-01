@@ -1,4 +1,4 @@
-# Copilot Instructions — Watch Catalogue
+# Copilot Instructions: Watch Catalogue
 
 ## Purpose
 
@@ -10,7 +10,7 @@ Write repository text as plain statements about the work. Leave out who asked fo
 
 ## Session Start and End
 
-Read `BACKLOG.md` first, before anything else. At the end of every task, update `BACKLOG.md`, `PROGRESS.md`, and `learnings.md`.
+Read `BACKLOG.md` first. At the end of every task, update `BACKLOG.md`, `PROGRESS.md`, and `learnings.md`.
 
 ---
 
@@ -22,7 +22,7 @@ Skills are sub-agent definitions in `.github/skills/` (git submodule of [davidam
 git submodule update --init .github/skills
 ```
 
-Load the relevant skill at the start of any task that matches its description — do not synthesise a substitute.
+Load the relevant skill at the start of any task that matches its description. Do not synthesise a substitute.
 
 | Skill | When to use |
 |---|---|
@@ -41,7 +41,7 @@ Load the relevant skill at the start of any task that matches its description �
 | `adr` | Recording significant decisions in `docs-adr/`. |
 | `feedback` | Evaluating non-code outputs before marking an item done. |
 
-Skills compose — `backlog-worker` orchestrates `swe`, `tdd`, `code-review`, `technical-writer`, and `feedback` as needed. Reviews run in a sub-agent, not in the context that wrote the work.
+Skills compose: `backlog-worker` orchestrates `swe`, `tdd`, `code-review`, `technical-writer`, and `feedback` as needed. Reviews run in a sub-agent, not in the context that wrote the work.
 
 ---
 
@@ -67,7 +67,7 @@ The backlog is `BACKLOG.md` at the repo root. Read it at the start of every sess
 
 ## PROGRESS.md Mandate
 
-Append a dated entry after every meaningful session or PR. Append only — never edit old entries. Format: `## YYYY-MM-DD — <summary>`, then what changed and why.
+Append a dated entry after every meaningful session or PR. Append only. Never edit old entries. Format: `## YYYY-MM-DD: <summary>`, then what changed and why.
 
 ## learnings.md Mandate
 
