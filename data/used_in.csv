@@ -1,0 +1,17 @@
+movement_id,watch_model,years,source_id,confidence,status,batch
+CIT-0200,The CITIZEN NC0200-90E,,SRC-035,web_research,active,L-001
+CIT-0200,The CITIZEN NC0200-90E,,SRC-037,web_research,active,L-001
+CIT-0200,The CITIZEN NC0207-07A,,SRC-037,web_research,active,L-001
+CIT-0200,The CITIZEN NC0210-11A,,SRC-037,web_research,active,L-001
+ETA-2783,Doxa SUB 300T Sharkhunter,,SRC-033,web_research,active,L-001
+ETA-2783,Garrard Automatic 25,,SRC-029,web_research,active,L-001
+ETA-2783,Nivada Grenchen Antarctic Glacier,,SRC-034,web_research,active,L-001
+ETA-2783,Tiara of Switzerland gents watch,,SRC-027,web_research,active,L-001
+ETA-2824-2,Gruppo Gamma Vanguard Bronze,,SRC-013,web_research,active,L-001
+ETA-2824-2,Longines Legend Diver,,SRC-013,web_research,active,L-001
+ETA-2824-2,Lum-Tec V2,,SRC-013,web_research,active,L-001
+ETA-2824-2,Tudor Pelagos (first edition),,SRC-013,web_research,active,L-001
+SG-ST3600,Android by Aragon Enforcer Pocket Watch,,SRC-020,web_research,active,L-001
+SG-ST3600,Invicta 17265,,SRC-022,web_research,active,L-001
+SG-ST3600,Invicta 5001,,SRC-022,web_research,active,L-001
+SG-ST3600,Sea-Gull M222SK,,SRC-022,web_research,active,L-001

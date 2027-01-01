@@ -2,7 +2,7 @@
 
 A curated catalogue of watch movements, with their measurements and history, and the cases and parts that fit them.
 
-**Status:** setup only, no data yet.
+**Status:** a trial copy of the data, on a branch that is not for merging. The live copy is still a Google workbook.
 
 ## Setup
 
@@ -17,12 +17,23 @@ make typecheck   # mypy
 make test        # pytest
 ```
 
+## The data
+
+```bash
+python -m src.main check    # errors and notes, also run on every pull request
+python -m src.main build    # writes build/movements.csv, one row per movement
+python -m src.main format   # sorts the rows of each file
+```
+
+In the built table a value comes from the claim with the strongest confidence. `CONFLICT` means the strongest claims disagree, and `unknown` means there is no claim.
+
 ## Layout
 
-- `data/`: the catalogue (empty)
+- `data/`: one CSV file per table. Every measurement is a claim in `facts.csv` with its source
 - `docs/`: reference documentation (empty)
-- `config/`: configuration (empty)
-- `src/`: package code (empty package)
+- `config/`: table columns and allowed words
+- `src/`: sorts, checks and builds the tables
+- `tools/`: one-off scripts that copy the workbook and compare the copy with it
 - `tests/`: pytest
 - `docs-adr/`: decision records
 - `.github/skills/`: agent skills, a git submodule of [davidamitchell/Skills](https://github.com/davidamitchell/Skills)

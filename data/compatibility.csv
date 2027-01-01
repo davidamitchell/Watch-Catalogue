@@ -1,0 +1,230 @@
+movement_id,part_number,fit_status,confidence,source_id,notes,status,batch
+SEI-6105A,161805,direct_drop_in,verified_oem,SRC-068,"6105A sheet, p1",active,L-007
+SEI-6105A,205613,direct_drop_in,verified_oem,SRC-001,Shared 61xx barrel,superseded,L-000
+SEI-6105A,205613,direct_drop_in,verified_oem,SRC-068,"6105A sheet, p1",active,L-007
+SEI-6105A,213612,direct_drop_in,verified_oem,SRC-068,"6105A sheet, p1",active,L-007
+SEI-6105A,271611,direct_drop_in,verified_oem,SRC-068,"6105A sheet, p1",active,L-007
+SEI-6105A,310611,direct_drop_in,verified_oem,SRC-068,"6105A sheet, p1",active,L-007
+SEI-6105A,315611,direct_drop_in,verified_oem,SRC-068,"6105A sheet, p1",active,L-007
+SEI-6105A,354615,direct_drop_in,verified_oem,SRC-068,"6105A sheet, p1",active,L-007
+SEI-6105A,401615,direct_drop_in,verified_oem,SRC-001,Shared 61xx mainspring,superseded,L-000
+SEI-6105A,401615,direct_drop_in,verified_oem,SRC-068,"6105A sheet, p1",active,L-007
+SEI-6105B,161805,direct_drop_in,verified_oem,SRC-069,"6105B sheet, p1",active,L-007
+SEI-6105B,205613,direct_drop_in,verified_oem,SRC-001,Shared 61xx barrel,superseded,L-000
+SEI-6105B,205613,direct_drop_in,verified_oem,SRC-069,"6105B sheet, p1",active,L-007
+SEI-6105B,213612,direct_drop_in,verified_oem,SRC-069,"6105B sheet, p1",active,L-007
+SEI-6105B,271611,direct_drop_in,verified_oem,SRC-069,"6105B sheet, p1",active,L-007
+SEI-6105B,310611,direct_drop_in,verified_oem,SRC-069,"6105B sheet, p1",active,L-007
+SEI-6105B,315611,direct_drop_in,verified_oem,SRC-069,"6105B sheet, p1",active,L-007
+SEI-6105B,354617,direct_drop_in,verified_oem,SRC-069,"6105B sheet, p1",active,L-007
+SEI-6105B,401615,direct_drop_in,verified_oem,SRC-001,Shared 61xx mainspring,superseded,L-000
+SEI-6105B,401615,direct_drop_in,verified_oem,SRC-069,"6105B sheet, p1",active,L-007
+SEI-6106A,011503,direct_drop_in,verified_oem,SRC-039,"6106A parts sheet, page 3",active,L-004
+SEI-6106A,161805,direct_drop_in,verified_oem,SRC-039,"6106A parts sheet, page 3",active,L-004
+SEI-6106A,205613,direct_drop_in,verified_oem,SRC-001,Shared 61xx barrel,superseded,L-000
+SEI-6106A,205613,direct_drop_in,verified_oem,SRC-039,"6106A parts sheet, page 3",active,L-004
+SEI-6106A,213612,direct_drop_in,verified_oem,SRC-039,"6106A parts sheet, page 3",active,L-004
+SEI-6106A,271611,direct_drop_in,verified_oem,SRC-039,"6106A parts sheet, page 3",active,L-004
+SEI-6106A,354615,direct_drop_in,verified_oem,SRC-039,"6106A parts sheet, page 3",active,L-004
+SEI-6106A,401615,direct_drop_in,verified_oem,SRC-001,Shared 61xx mainspring,superseded,L-000
+SEI-6106A,401615,direct_drop_in,verified_oem,SRC-039,"6106A parts sheet, page 3",active,L-004
+SEI-6106A,884611,direct_drop_in,verified_oem,SRC-039,"Not for one-piece waterproof cases. 6106A parts sheet, page 3",active,L-004
+SEI-6106B,161805,direct_drop_in,verified_oem,SRC-070,"6106B sheet, p1",active,L-007
+SEI-6106B,205613,direct_drop_in,verified_oem,SRC-001,Shared 61xx barrel,superseded,L-000
+SEI-6106B,205613,direct_drop_in,verified_oem,SRC-070,"6106B sheet, p1",active,L-007
+SEI-6106B,213612,direct_drop_in,verified_oem,SRC-070,"6106B sheet, p1",active,L-007
+SEI-6106B,271611,direct_drop_in,verified_oem,SRC-070,"6106B sheet, p1",active,L-007
+SEI-6106B,310611,direct_drop_in,verified_oem,SRC-070,"6106B sheet, p1",active,L-007
+SEI-6106B,315611,direct_drop_in,verified_oem,SRC-070,"6106B sheet, p1",active,L-007
+SEI-6106B,354615,direct_drop_in,verified_oem,SRC-070,"6106B sheet, p1",active,L-007
+SEI-6106B,401615,direct_drop_in,verified_oem,SRC-001,Shared 61xx mainspring,superseded,L-000
+SEI-6106B,401615,direct_drop_in,verified_oem,SRC-070,"6106B sheet, p1",active,L-007
+SEI-6106C,161805,direct_drop_in,verified_oem,SRC-071,"6106C sheet, p1",active,L-007
+SEI-6106C,205613,direct_drop_in,verified_oem,SRC-001,Shared 61xx barrel,superseded,L-000
+SEI-6106C,205613,direct_drop_in,verified_oem,SRC-071,"6106C sheet, p1",active,L-007
+SEI-6106C,213612,direct_drop_in,verified_oem,SRC-071,"6106C sheet, p1",active,L-007
+SEI-6106C,271611,direct_drop_in,verified_oem,SRC-071,"6106C sheet, p1",active,L-007
+SEI-6106C,310611,direct_drop_in,verified_oem,SRC-071,"6106C sheet, p1",active,L-007
+SEI-6106C,315611,direct_drop_in,verified_oem,SRC-071,"6106C sheet, p1",active,L-007
+SEI-6106C,354615,direct_drop_in,verified_oem,SRC-071,"6106C sheet, p1. Depends on the watch; the remarks page has not been read",active,L-007
+SEI-6106C,357612,direct_drop_in,verified_oem,SRC-071,"6106C sheet, p1. Depends on the watch; the remarks page has not been read",active,L-007
+SEI-6106C,401615,direct_drop_in,verified_oem,SRC-001,Shared 61xx mainspring,superseded,L-000
+SEI-6106C,401615,direct_drop_in,verified_oem,SRC-071,"6106C sheet, p1",active,L-007
+SEI-6117A,161805,direct_drop_in,verified_oem,SRC-072,"6117A sheet, p1",active,L-007
+SEI-6117A,205613,direct_drop_in,verified_oem,SRC-001,Shared 61xx barrel,superseded,L-000
+SEI-6117A,205613,direct_drop_in,verified_oem,SRC-072,"6117A sheet, p1",active,L-007
+SEI-6117A,213612,direct_drop_in,verified_oem,SRC-072,"6117A sheet, p1",active,L-007
+SEI-6117A,271611,direct_drop_in,verified_oem,SRC-072,"6117A sheet, p1",active,L-007
+SEI-6117A,310611,direct_drop_in,verified_oem,SRC-072,"6117A sheet, p1",active,L-007
+SEI-6117A,315611,direct_drop_in,verified_oem,SRC-072,"6117A sheet, p1",active,L-007
+SEI-6117A,354615,direct_drop_in,verified_oem,SRC-072,"6117A sheet, p1. Only for the Navigator Timer",active,L-007
+SEI-6117A,357611,direct_drop_in,verified_oem,SRC-072,"6117A sheet, p1. Only for the World Time",active,L-007
+SEI-6117A,401615,direct_drop_in,verified_oem,SRC-001,Shared 61xx mainspring,superseded,L-000
+SEI-6117A,401615,direct_drop_in,verified_oem,SRC-072,"6117A sheet, p1",active,L-007
+SEI-6117B,161805,direct_drop_in,verified_oem,SRC-073,"6117B sheet, p1",active,L-007
+SEI-6117B,205613,direct_drop_in,verified_oem,SRC-001,Shared 61xx barrel,superseded,L-000
+SEI-6117B,205613,direct_drop_in,verified_oem,SRC-073,"6117B sheet, p1",active,L-007
+SEI-6117B,213612,direct_drop_in,verified_oem,SRC-073,"6117B sheet, p1",active,L-007
+SEI-6117B,271611,direct_drop_in,verified_oem,SRC-073,"6117B sheet, p1",active,L-007
+SEI-6117B,310611,direct_drop_in,verified_oem,SRC-073,"6117B sheet, p1",active,L-007
+SEI-6117B,315611,direct_drop_in,verified_oem,SRC-073,"6117B sheet, p1",active,L-007
+SEI-6117B,357611,direct_drop_in,verified_oem,SRC-073,"6117B sheet, p1. Only models with rotating dial ring",active,L-007
+SEI-6117B,401615,direct_drop_in,verified_oem,SRC-001,Shared 61xx mainspring,superseded,L-000
+SEI-6117B,401615,direct_drop_in,verified_oem,SRC-073,"6117B sheet, p1",active,L-007
+SEI-6118A,161805,direct_drop_in,verified_oem,SRC-074,"6118A sheet, p1",active,L-007
+SEI-6118A,205613,direct_drop_in,verified_oem,SRC-074,"6118A sheet, p1",active,L-007
+SEI-6118A,213612,direct_drop_in,verified_oem,SRC-074,"6118A sheet, p1",active,L-007
+SEI-6118A,271611,direct_drop_in,verified_oem,SRC-074,"6118A sheet, p1",active,L-007
+SEI-6118A,310611,direct_drop_in,verified_oem,SRC-074,"6118A sheet, p1",active,L-007
+SEI-6118A,315611,direct_drop_in,verified_oem,SRC-074,"6118A sheet, p1",active,L-007
+SEI-6118A,354617,direct_drop_in,verified_oem,SRC-074,"6118A sheet, p1",active,L-007
+SEI-6118A,401615,partial,cross_ref,SRC-002,Mainspring matches; 205613 barrel interchangeability unconfirmed,superseded,L-000
+SEI-6118A,401615,direct_drop_in,verified_oem,SRC-074,"6118A sheet, p1",active,L-007
+SEI-6119A,011503,direct_drop_in,verified_oem,SRC-038,"6119A parts sheet, page 3",active,L-004
+SEI-6119A,161805,direct_drop_in,verified_oem,SRC-038,"6119A parts sheet, page 3",active,L-004
+SEI-6119A,205613,direct_drop_in,verified_oem,SRC-001,OEM complete barrel,superseded,L-000
+SEI-6119A,205613,direct_drop_in,verified_oem,SRC-038,"6119A parts sheet, page 3",active,L-004
+SEI-6119A,213612,direct_drop_in,verified_oem,SRC-001,OEM barrel arbor,superseded,L-000
+SEI-6119A,213612,direct_drop_in,verified_oem,SRC-038,"6119A parts sheet, page 3",active,L-004
+SEI-6119A,271611,direct_drop_in,verified_oem,SRC-038,"6119A parts sheet, page 3",active,L-004
+SEI-6119A,354615,direct_drop_in,verified_oem,SRC-038,"6119A parts sheet, page 3",active,L-004
+SEI-6119A,357611,direct_drop_in,verified_oem,SRC-038,"Only for watches with a rotating dial ring. 6119A parts sheet, page 3",active,L-004
+SEI-6119A,401615,direct_drop_in,verified_oem,SRC-001,OEM mainspring,superseded,L-000
+SEI-6119A,401615,direct_drop_in,verified_oem,SRC-038,"6119A parts sheet, page 3",active,L-004
+SEI-6119A,884611,direct_drop_in,verified_oem,SRC-038,"Depends on the case: measure the ring, or go by the case list. 6119A parts sheet, page 3",active,L-004
+SEI-6119A,884613,direct_drop_in,verified_oem,SRC-038,"Depends on the case: measure the ring, or go by the case list. 6119A parts sheet, page 3",active,L-004
+SEI-6119A,998610,direct_drop_in,verified_oem,SRC-038,"Only for watches with a rotating dial ring. 6119A parts sheet, page 3",active,L-004
+SEI-6119A,999610,direct_drop_in,verified_oem,SRC-038,"Only for watches with a rotating dial ring. 6119A parts sheet, page 3",active,L-004
+SEI-6119B,161805,direct_drop_in,verified_oem,SRC-075,"6119B sheet, p1",active,L-007
+SEI-6119B,205613,direct_drop_in,verified_oem,SRC-001,OEM complete barrel,superseded,L-000
+SEI-6119B,205613,direct_drop_in,verified_oem,SRC-075,"6119B sheet, p1",active,L-007
+SEI-6119B,213612,direct_drop_in,verified_oem,SRC-001,OEM barrel arbor,superseded,L-000
+SEI-6119B,213612,direct_drop_in,verified_oem,SRC-075,"6119B sheet, p1",active,L-007
+SEI-6119B,271611,direct_drop_in,verified_oem,SRC-075,"6119B sheet, p1",active,L-007
+SEI-6119B,310611,direct_drop_in,verified_oem,SRC-075,"6119B sheet, p1",active,L-007
+SEI-6119B,315611,direct_drop_in,verified_oem,SRC-075,"6119B sheet, p1",active,L-007
+SEI-6119B,354615,direct_drop_in,verified_oem,SRC-075,"6119B sheet, p1",active,L-007
+SEI-6119B,357611,direct_drop_in,verified_oem,SRC-075,"6119B sheet, p1. Rotating dial ring, only for case no. 6119-6020",active,L-007
+SEI-6119B,357612,direct_drop_in,verified_oem,SRC-075,"6119B sheet, p1. Rotating dial ring, other than case no. 6119-6020",active,L-007
+SEI-6119B,401615,direct_drop_in,verified_oem,SRC-001,OEM mainspring,superseded,L-000
+SEI-6119B,401615,direct_drop_in,verified_oem,SRC-075,"6119B sheet, p1",active,L-007
+SEI-6119C,161805,direct_drop_in,verified_oem,SRC-076,"6119C sheet, p1",active,L-007
+SEI-6119C,205613,direct_drop_in,verified_oem,SRC-001,OEM complete barrel,superseded,L-000
+SEI-6119C,205613,direct_drop_in,verified_oem,SRC-076,"6119C sheet, p1",active,L-007
+SEI-6119C,213612,direct_drop_in,verified_oem,SRC-001,OEM barrel arbor,superseded,L-000
+SEI-6119C,213612,direct_drop_in,verified_oem,SRC-076,"6119C sheet, p1",active,L-007
+SEI-6119C,271611,direct_drop_in,verified_oem,SRC-076,"6119C sheet, p1",active,L-007
+SEI-6119C,310611,direct_drop_in,verified_oem,SRC-076,"6119C sheet, p1",active,L-007
+SEI-6119C,315611,direct_drop_in,verified_oem,SRC-076,"6119C sheet, p1",active,L-007
+SEI-6119C,354615,direct_drop_in,verified_oem,SRC-076,"6119C sheet, p1",active,L-007
+SEI-6119C,357612,direct_drop_in,verified_oem,SRC-076,"6119C sheet, p1. Depends on the watch; the remarks page has not been read",active,L-007
+SEI-6119C,401615,direct_drop_in,verified_oem,SRC-001,OEM mainspring,superseded,L-000
+SEI-6119C,401615,direct_drop_in,verified_oem,SRC-076,"6119C sheet, p1",active,L-007
+SEI-6138A,401615,partial,cross_ref,SRC-002,"Contradicted by watchmaker caliper checks: 6138 and 6139 use 0.12mm thick mainspring (11mm barrel), not 401615 (0.11mm, 10.5mm barrel). GR2534X sold as aftermarket substitute for both.",disputed,L-000
+SEI-6138B,205555,direct_drop_in,verified_oem,SRC-077,"6138B sheet, p2",active,L-007
+SEI-6138B,213616,direct_drop_in,verified_oem,SRC-077,"6138B sheet, p2",active,L-007
+SEI-6138B,271617,direct_drop_in,verified_oem,SRC-077,"6138B sheet, p2",active,L-007
+SEI-6138B,354616,direct_drop_in,verified_oem,SRC-077,"6138B sheet, p2",active,L-007
+SEI-6138B,401615,partial,cross_ref,SRC-002,"Contradicted by watchmaker caliper checks: 6138 and 6139 use 0.12mm thick mainspring (11mm barrel), not 401615 (0.11mm, 10.5mm barrel). GR2534X sold as aftermarket substitute for both.",disputed,L-000
+SEI-6138B,401616,direct_drop_in,verified_oem,SRC-077,"6138B sheet, p2",active,L-007
+SEI-6139A,161805,direct_drop_in,verified_oem,SRC-078,"6139A sheet, p1",active,L-007
+SEI-6139A,205613,partial,verified_oem,SRC-001,Barrel and arbor match; Seiko specifies thicker 401616 mainspring,superseded,L-000
+SEI-6139A,205613,direct_drop_in,verified_oem,SRC-078,"6139A sheet, p1. Takes mainspring 401616, not 401615",active,L-007
+SEI-6139A,213612,direct_drop_in,verified_oem,SRC-078,"6139A sheet, p1",active,L-007
+SEI-6139A,271611,direct_drop_in,verified_oem,SRC-078,"6139A sheet, p1",active,L-007
+SEI-6139A,310611,direct_drop_in,verified_oem,SRC-078,"6139A sheet, p1",active,L-007
+SEI-6139A,315611,direct_drop_in,verified_oem,SRC-078,"6139A sheet, p1",active,L-007
+SEI-6139A,354615,direct_drop_in,verified_oem,SRC-078,"6139A sheet, p1. Depends on the watch; the remarks page has not been read",active,L-007
+SEI-6139A,357612,direct_drop_in,verified_oem,SRC-078,"6139A sheet, p1. Depends on the watch; the remarks page has not been read",active,L-007
+SEI-6139A,401616,direct_drop_in,verified_oem,SRC-078,"6139A sheet, p1",active,L-007
+SEI-6139B,161805,direct_drop_in,verified_oem,SRC-079,"6139B sheet, p1",active,L-007
+SEI-6139B,205613,partial,verified_oem,SRC-001,Barrel and arbor match; Seiko specifies thicker 401616 mainspring,superseded,L-000
+SEI-6139B,205613,direct_drop_in,verified_oem,SRC-079,"6139B sheet, p1. Takes mainspring 401616, not 401615",active,L-007
+SEI-6139B,213612,direct_drop_in,verified_oem,SRC-079,"6139B sheet, p1",active,L-007
+SEI-6139B,271611,direct_drop_in,verified_oem,SRC-079,"6139B sheet, p1",active,L-007
+SEI-6139B,310611,direct_drop_in,verified_oem,SRC-079,"6139B sheet, p1",active,L-007
+SEI-6139B,315611,direct_drop_in,verified_oem,SRC-079,"6139B sheet, p1",active,L-007
+SEI-6139B,354617,direct_drop_in,verified_oem,SRC-079,"6139B sheet, p1. Depends on the watch; the remarks page has not been read",active,L-007
+SEI-6139B,357612,direct_drop_in,verified_oem,SRC-079,"6139B sheet, p1. Depends on the watch; the remarks page has not been read",active,L-007
+SEI-6139B,401616,direct_drop_in,verified_oem,SRC-079,"6139B sheet, p1",active,L-007
+SEI-6306A,205613,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6306A,205613,direct_drop_in,unverified,SRC-080,Inferred: no 6306A parts sheet found. The 6309A sheet prints this number,active,L-007
+SEI-6306A,401615,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6306A,401615,direct_drop_in,unverified,SRC-080,Inferred: no 6306A parts sheet found. The 6309A sheet prints this number,active,L-007
+SEI-6308,161805,direct_drop_in,verified_oem,SRC-081,"6308A sheet, p1",active,L-007
+SEI-6308,205613,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6308,205613,direct_drop_in,verified_oem,SRC-081,"6308A sheet, p1",active,L-007
+SEI-6308,213612,direct_drop_in,verified_oem,SRC-081,"6308A sheet, p1",active,L-007
+SEI-6308,271611,direct_drop_in,verified_oem,SRC-081,"6308A sheet, p1",active,L-007
+SEI-6308,311601,direct_drop_in,verified_oem,SRC-081,"6308A sheet, p1",active,L-007
+SEI-6308,354601,direct_drop_in,verified_oem,SRC-081,"6308A sheet, p1",active,L-007
+SEI-6308,401615,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6308,401615,direct_drop_in,verified_oem,SRC-081,"6308A sheet, p1",active,L-007
+SEI-6309A,161805,direct_drop_in,verified_oem,SRC-082,"6309A sheet, p1",active,L-007
+SEI-6309A,205613,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6309A,205613,direct_drop_in,verified_oem,SRC-082,"6309A sheet, p1",active,L-007
+SEI-6309A,213612,direct_drop_in,verified_oem,SRC-082,"6309A sheet, p1",active,L-007
+SEI-6309A,271611,direct_drop_in,verified_oem,SRC-082,"6309A sheet, p1",active,L-007
+SEI-6309A,311601,direct_drop_in,verified_oem,SRC-082,"6309A sheet, p1",active,L-007
+SEI-6309A,354601,direct_drop_in,verified_oem,SRC-082,"6309A sheet, p1",active,L-007
+SEI-6309A,401615,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6309A,401615,direct_drop_in,verified_oem,SRC-082,"6309A sheet, p1",active,L-007
+SEI-6309B,161805,direct_drop_in,verified_oem,SRC-083,"6309B sheet, p1",active,L-007
+SEI-6309B,205613,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6309B,205613,direct_drop_in,verified_oem,SRC-083,"6309B sheet, p1",active,L-007
+SEI-6309B,213612,direct_drop_in,verified_oem,SRC-083,"6309B sheet, p1",active,L-007
+SEI-6309B,271611,direct_drop_in,verified_oem,SRC-083,"6309B sheet, p1",active,L-007
+SEI-6309B,311601,direct_drop_in,verified_oem,SRC-083,"6309B sheet, p1",active,L-007
+SEI-6309B,354601,direct_drop_in,verified_oem,SRC-083,"6309B sheet, p1",active,L-007
+SEI-6309B,401615,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6309B,401615,direct_drop_in,verified_oem,SRC-083,"6309B sheet, p1",active,L-007
+SEI-6319A,161805,direct_drop_in,verified_oem,SRC-084,"6319A sheet, p1",active,L-007
+SEI-6319A,205613,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6319A,205613,direct_drop_in,verified_oem,SRC-084,"6319A sheet, p1",active,L-007
+SEI-6319A,213612,direct_drop_in,verified_oem,SRC-084,"6319A sheet, p1",active,L-007
+SEI-6319A,271611,direct_drop_in,verified_oem,SRC-084,"6319A sheet, p1",active,L-007
+SEI-6319A,311601,direct_drop_in,verified_oem,SRC-084,"6319A sheet, p1",active,L-007
+SEI-6319A,354601,direct_drop_in,verified_oem,SRC-084,"6319A sheet, p1",active,L-007
+SEI-6319A,401615,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6319A,401615,direct_drop_in,verified_oem,SRC-084,"6319A sheet, p1",active,L-007
+SEI-6347A,161805,direct_drop_in,verified_oem,SRC-085,"6347A sheet, p2",active,L-007
+SEI-6347A,205613,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6347A,205613,direct_drop_in,verified_oem,SRC-085,"6347A sheet, p2",active,L-007
+SEI-6347A,213612,direct_drop_in,verified_oem,SRC-085,"6347A sheet, p2",active,L-007
+SEI-6347A,271602,direct_drop_in,verified_oem,SRC-085,"6347A sheet, p2",active,L-007
+SEI-6347A,311601,direct_drop_in,verified_oem,SRC-085,"6347A sheet, p2",active,L-007
+SEI-6347A,354601,direct_drop_in,verified_oem,SRC-085,"6347A sheet, p2",active,L-007
+SEI-6347A,401615,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6347A,401615,direct_drop_in,verified_oem,SRC-085,"6347A sheet, p2",active,L-007
+SEI-6349A,161805,direct_drop_in,verified_oem,SRC-086,"6349A sheet, p1",active,L-007
+SEI-6349A,205613,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6349A,205613,direct_drop_in,verified_oem,SRC-086,"6349A sheet, p1",active,L-007
+SEI-6349A,213612,direct_drop_in,verified_oem,SRC-086,"6349A sheet, p1",active,L-007
+SEI-6349A,271611,direct_drop_in,verified_oem,SRC-086,"6349A sheet, p1",active,L-007
+SEI-6349A,311601,direct_drop_in,verified_oem,SRC-086,"6349A sheet, p1",active,L-007
+SEI-6349A,354601,direct_drop_in,verified_oem,SRC-086,"6349A sheet, p1",active,L-007
+SEI-6349A,401615,direct_drop_in,verified_oem,SRC-001,Carried forward into 63xx,superseded,L-000
+SEI-6349A,401615,direct_drop_in,verified_oem,SRC-086,"6349A sheet, p1",active,L-007
+SEI-7009,161004,direct_drop_in,verified_oem,SRC-087,"7009A sheet, p3",active,L-007
+SEI-7009,201024,direct_drop_in,verified_oem,SRC-087,"7009A sheet, p3",active,L-007
+SEI-7009,205613,incompatible,verified_oem,SRC-001,Daini architecture uses 201024 barrel; pivots and gear train differ,superseded,L-000
+SEI-7009,205613,incompatible,unverified,SRC-087,Inferred: the 7009A sheet lists barrel 201024. It does not say 205613 cannot fit,active,L-007
+SEI-7009,271007,direct_drop_in,verified_oem,SRC-087,"7009A sheet, p2",active,L-007
+SEI-7009,310020,direct_drop_in,verified_oem,SRC-087,"7009A sheet, p3",active,L-007
+SEI-7009,315008,direct_drop_in,verified_oem,SRC-087,"7009A sheet, p4",active,L-007
+SEI-7009,354022,direct_drop_in,verified_oem,SRC-087,"7009A sheet, p2. Stem depends on the case",active,L-007
+SEI-7009,401615,incompatible,verified_oem,SRC-001,401615 is 0.10mm too tall for 7009 barrel (uses 401019),superseded,L-000
+SEI-7009,401615,incompatible,unverified,SRC-087,"Inferred: the 7009A sheet lists the barrel with its mainspring, 201024, and no separate mainspring",active,L-007
+SEI-7S26A,0161300,direct_drop_in,verified_oem,SRC-088,"7S26A sheet, p3",active,L-007
+SEI-7S26A,0201024,direct_drop_in,verified_oem,SRC-088,"7S26A sheet, p3",active,L-007
+SEI-7S26A,0271483,direct_drop_in,verified_oem,SRC-088,"7S26A sheet, p2",active,L-007
+SEI-7S26A,0310020,direct_drop_in,verified_oem,SRC-088,"7S26A sheet, p3",active,L-007
+SEI-7S26A,0351260,direct_drop_in,verified_oem,SRC-088,"7S26A sheet, p3. Stem depends on the case",active,L-007
+SEI-7S26A,205613,incompatible,verified_oem,SRC-001,Daini architecture uses 201024 barrel,superseded,L-000
+SEI-7S26A,205613,incompatible,unverified,SRC-088,Inferred: the sheet lists barrel 0201024. It does not say 205613 cannot fit,active,L-007
+SEI-7S26C,0161300,direct_drop_in,verified_oem,SRC-089,"7S26C sheet, p4",active,L-007
+SEI-7S26C,0201083,direct_drop_in,verified_oem,SRC-089,"7S26C sheet, p5",active,L-007
+SEI-7S26C,0273183,direct_drop_in,verified_oem,SRC-089,"7S26C sheet, p3",active,L-007
+SEI-7S26C,0310197,direct_drop_in,verified_oem,SRC-089,"7S26C sheet, p4",active,L-007
+SEI-7S26C,205613,incompatible,verified_oem,SRC-001,Daini architecture uses 0201083 barrel,superseded,L-000
+SEI-7S26C,205613,incompatible,unverified,SRC-089,Inferred: the sheet lists barrel 0201083. It does not say 205613 cannot fit,active,L-007

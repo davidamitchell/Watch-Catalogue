@@ -34,3 +34,6 @@ jobs:
 
       - name: Run tests
         run: python -m pytest tests/ -q
+
+      - name: Check the catalogue data
+        run: python -m src.main check

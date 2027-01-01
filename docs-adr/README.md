@@ -4,3 +4,4 @@ Format: MADR, files named `NNNN-short-title.md`. Use the `adr` skill. Add each n
 
 | ADR | Title | Status |
 |---|---|---|
+| [0001](0001-csv-files-checked-by-python.md) | Keep the catalogue as CSV files checked by Python | proposed |

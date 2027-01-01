@@ -1,0 +1,24 @@
+movement_id,price_basis,nzd_low,nzd_high,note,as_of,source_id,status,batch
+DG-2813,listing price (NZD),25,50,forum/dealer reference,2026-07-27,SET-A,active,L-000
+DG-3804B,listing price (NZD),50,105,estimate,2026-07-27,SET-A,active,L-000
+ETA-2824-2,NZ landed estimate,690,,"690 or more, rough",2026-07-27,CHAT-NZ,active,L-000
+ETA-2824-2,listing price (NZD),310,600,confirmed listings,2026-07-27,SET-A,active,L-000
+ETA-2892-2,listing price (NZD),430,775,estimate,2026-07-27,SET-A,active,L-000
+ETA-6497-1,listing price (NZD),260,515,estimate,2026-07-27,SET-A,active,L-000
+ETA-6498-1,listing price (NZD),260,515,estimate,2026-07-27,SET-A,active,L-000
+ETA-7750,listing price (NZD),600,1290,bulk price to retail spread,2026-07-27,SET-A,active,L-000
+HKPT-PT5000,listing price (NZD),50,140,market report and listing,2026-07-27,SET-A,active,L-000
+MIY-8215,listing price (NZD),70,85,confirmed listings,2026-07-27,SET-A,active,L-000
+MIY-82S0,listing price (NZD),50,105,estimate,2026-07-27,SET-A,active,L-000
+MIY-9015,NZ landed estimate,139,267,rough; one listing seen at 173,2026-07-27,CHAT-NZ,active,L-000
+MIY-9015,listing price (NZD),60,95,estimate,2026-07-27,SET-A,active,L-000
+SEI-NH35,NZ landed estimate,79,138,"includes shipping and GST, rough",2026-07-27,CHAT-NZ,active,L-000
+SEI-NH35,listing price (NZD),25,50,"typical price, not reconfirmed",2026-07-27,SET-A,active,L-000
+SEI-NH36,listing price (NZD),35,60,"typical price, not reconfirmed",2026-07-27,SET-A,active,L-000
+SEL-SW200-1,listing price (NZD),320,360,confirmed listings,2026-07-27,SET-A,active,L-000
+SEL-SW300-1,listing price (NZD),430,690,estimate,2026-07-27,SET-A,active,L-000
+SG-ST2130,NZ landed estimate,60,100,unverified,2026-07-27,CHAT-NZ,active,L-000
+SG-ST2130,listing price (NZD),105,190,2022 retail price and listings,2026-07-27,SET-A,active,L-000
+SG-ST2500,listing price (NZD),120,205,estimate,2026-07-27,SET-A,active,L-000
+SG-ST3600,listing price (NZD),45,75,confirmed listing,2026-07-27,SET-A,active,L-000
+SOP-A10-2,listing price (NZD),170,260,pricing write-up,2026-07-27,SET-A,active,L-000

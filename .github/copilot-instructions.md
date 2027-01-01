@@ -2,7 +2,9 @@
 
 ## Purpose
 
-This repository is a curated catalogue of watch movements, with their measurements and history, and the cases and parts that fit them. It is setup only, with no data yet.
+This repository is a curated catalogue of watch movements, with their measurements and history, and the cases and parts that fit them. The live data is still a Google workbook; `data/` holds a trial copy that is not to be edited.
+
+Write repository text as plain statements about the work. Leave out who asked for or said something, and filler.
 
 ---
 
