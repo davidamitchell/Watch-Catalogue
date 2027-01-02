@@ -31,6 +31,7 @@
 - W-0006
 - W-0007
 - W-0005
+- W-0013
 - W-0008
 - W-0009
 - Waiting
@@ -66,7 +67,7 @@ Each of the 37 movements with no claims has the manufacturer column filled, and 
 
 ### Context
 
-The research is in `research/W-0002/`, not yet checked or loaded. Six of the original 44 movements are loaded (batch L-003). This is the first load through the repository, so it is also the test that a new session can load a batch from the repository alone.
+The research is in `research/W-0002/`, not yet checked or loaded. Six of the original 44 movements are loaded (batch L-003). Some research rows give several values, such as `17/21/25` jewels, which a number field does not take; how to load these is settled here. This is the first load through the repository, so it is also the test that a new session can load a batch from the repository alone.
 
 ### Notes
 
@@ -82,7 +83,7 @@ updated: 2027-01-02
 
 ### Outcome
 
-Anyone who opens the old Drive folder, workbook, loading documents, research sheets, message sheet or project sees first that the catalogue has moved here, and when. Nothing there can be edited by accident, and findings in the discovery log that still matter are claims, notes or backlog items here.
+Anyone who opens the old Drive folder ("Seiko Compatibility DB"), the "Watch Movement Database" workbook, the RUNBOOK, the DISCOVERY_LOG, a research sheet, the message sheet or the old Claude project sees first that the catalogue has moved here, and when. Nothing there can be edited by accident, the instructions of the Watch Catalogue project no longer point to the workbook, and findings in the discovery log that still matter are claims, notes or backlog items here.
 
 ### Context
 
@@ -126,7 +127,7 @@ An agreed, written method takes each CONFLICT in the built movements and each op
 
 ### Context
 
-Measuring the movements is not an option. The built table shows the claim with the strongest confidence, and CONFLICT when the strongest claims disagree; nothing says how a conflict gets resolved. Six cells show CONFLICT: ETA-2824-2 year_to, ETA-2783 year_from, DG-3804B height, DG-2813 dial feet, DG-3804 height and diameter. In four of them one side is the SET-A data set, which W-0008 may replace.
+Measuring the movements is not an option. The built table shows the claim with the strongest confidence, and CONFLICT when the strongest claims disagree; nothing says how a conflict gets resolved. Six cells show CONFLICT: ETA-2824-2 year_to, ETA-2783 year_from, DG-3804B height, DG-2813 dial feet, DG-3804 height and diameter. In five of them one side is the SET-A data set, which W-0008 may replace.
 
 ### Notes
 
@@ -142,11 +143,18 @@ updated: 2027-01-02
 
 ### Outcome
 
-Each movement with no SET-A claim has height_mm, diameter_mm, stem_type, dial_feet and hand_hole_sizes each as a claim from a registered source other than SET-A, or the research file records that it was searched and not found.
+Each movement with no SET-A claim has height_mm, diameter_mm, stem_type, dial_feet and hand_hole_sizes each as a claim from a registered source other than SET-A, or the research file records that it was searched and not found. The three values the first 20 movements still take from SET-A alone (MIY-9015 height and diameter, SG-ST2130 height) have another source or are recorded as not found.
 
 ### Context
 
-The 20 movements with SET-A claims are done. Height and diameter for the movements in W-0002 are done there.
+The 20 movements with SET-A claims have been researched. Searched and not found, so not to be searched again without a new source:
+
+- SG-ST2130 and PT5000: stem type, dial feet, stem height. PT5000 also hand sizes.
+- DG-3804B: dial feet, stem height.
+- DG-3804 and SG-ST2500: stem type, dial feet, hand sizes, stem height. DG-3804 hand sizes come from SET-A only.
+- SEAGULL A10-2: stem type, hand sizes, stem height.
+
+No factory sheet was obtainable for the parts of 6306A, or for 6138A. Height and diameter for the movements in W-0002 are done there.
 
 ### Notes
 
@@ -263,3 +271,21 @@ Gemini picks up message sheet rows without being opened.
 ### Notes
 
 Was B-34. Dropped at the move: Gemini has no part in the repository's process, and no work depends on it.
+
+---
+
+## W-0013
+
+status: needing_refinement
+created: 2027-01-02
+updated: 2027-01-02
+
+### Outcome
+
+A wrong row in `parts.csv` or `makers.csv` can be corrected while the old row is kept.
+
+### Context
+
+The check allows one row per key in these files, so a superseded row and its correction cannot both be stored.
+
+### Notes

@@ -9,7 +9,7 @@ Sources disagree, and a single cell per measurement loses the disagreement and w
 
 ## Decision
 
-Each value is a claim row with its source and confidence. Claims are never overwritten: a correction marks the old row `superseded` and adds a new one. Claims that disagree both stay `active`. The movements table shows the strongest active claim, `CONFLICT` when the strongest disagree, and `unknown` when there is none. A range printed by one source is one claim, written `low to high`. Every loaded row carries a batch number. `disputed` is for fits only, because the movements table reads active claims. `conflicts.csv` records the disagreements that the table would hide.
+Each value is a claim row with its source and confidence. Claims are never overwritten: a correction marks the old row `superseded` and adds a new one. Claims that disagree both stay `active`. The movements table shows the strongest active claim, `CONFLICT` when the strongest disagree, and `unknown` when there is none. A range printed by one source is one claim, written `low to high`. Every loaded row outside `movements.csv` and `sources.csv` carries a batch number. `disputed` is for fits only, because the movements table reads active claims. `conflicts.csv` records the disagreements that the table would hide.
 
 ## Alternatives
 
