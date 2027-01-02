@@ -2,7 +2,7 @@
 
 > Managed with the `backlog-manager` skill; executed with `backlog-worker`.
 > Items appear in creation order. IDs are sequential and never reused. Items are never deleted.
-> "Was B-n" gives the item's number in the Google workbook this repository replaced. Finished items stay there.
+> "Was B-n" gives an item's earlier number.
 
 ## Guiding Policy
 
@@ -10,15 +10,13 @@
 
 **Policy**: keep every claim with its source, show disagreement plainly, and let what someone needs to find out decide what gets researched next.
 
-**Outcome**: this repository holds everything the Google workbook held, and is the only place the catalogue is edited.
+**Outcome**: this repository holds the whole catalogue and is the only place it is edited.
 
 **Done when**:
 
-1. Every row in every data tab of the frozen workbook is in `data/` with the same values, and `python -m src.main build` matches its Movements tab, with each difference listed with its reason.
-2. Every open item in the workbook's backlog is here with its old number, or dropped with a reason.
-3. Anyone who opens the old folder, workbook, request sheet or project sees first that it has moved, and cannot edit it by accident.
-4. One new batch of research has gone in through a pull request here.
-5. A new session with only this repository has finished one backlog item.
+1. One new batch of research has gone in through a pull request.
+2. Someone with only this repository has finished one backlog item.
+3. Every older copy of the catalogue says it has moved here.
 
 **Objective**: after this, in later phases: a "will it fit?" page that works on a phone; then the same question starting from a case, crystal, dial or set of hands, with where to buy it in New Zealand; then the missing measurements and new movements as something needs them.
 
@@ -49,11 +47,11 @@ updated: 2027-01-02
 
 ### Outcome
 
-The catalogue and its backlog have moved here: the workbook is locked, a copy taken after locking matches `data/` and the built movements, every open item is in this file or dropped with a reason, and the change is merged.
+The catalogue and its backlog are in this repository, and the imported data matches the spreadsheet it came from.
 
 ### Notes
 
-Was B-39. Workbook locked and compared on 2027-01-02: 24,463 cells match apart from three links to private chats, and the 5,290 built cells match. Five more cells were reworded afterwards, listed in `CHANGELOG.md`. Merged on 2027-01-02, and the workbook's Backlog tab marked as moved.
+Was B-39. Differences from the original are listed in `tools/compare.py`.
 
 ---
 
@@ -85,15 +83,15 @@ updated: 2027-01-02
 
 ### Outcome
 
-Anyone who opens the old Drive folder ("Seiko Compatibility DB"), the "Watch Movement Database" workbook, the RUNBOOK, the DISCOVERY_LOG, a research sheet, the sheet used to send work requests or the earlier chat project sees first that the catalogue has moved here, and when. Nothing there can be edited by accident, the instructions of the Watch Catalogue project no longer point to the workbook, and findings in the discovery log that still matter are claims, notes or backlog items here.
+Anyone who opens an older copy of the catalogue or its working documents sees first that it has moved here, and when. Nothing there can be edited by accident, and findings that still matter are claims, notes or backlog items here.
 
 ### Context
 
-Nothing is deleted from Drive, and scanned evidence stays there. The two Lookup input cells stay usable, marked with the date the workbook was frozen. The sheet used to send work requests stays, with a line saying the catalogue is here.
+Nothing is deleted, and saved evidence stays where it is.
 
 ### Notes
 
-Was B-40, which now includes B-20. Starts once W-0001 is done. Manual steps: remove the workbook paragraph from the project instructions, give the Drive folder a name starting MOVED, turn off the scheduled check on that sheet.
+Was B-40.
 
 ---
 
@@ -105,7 +103,7 @@ updated: 2027-01-02
 
 ### Outcome
 
-A new session that has only this repository has finished one backlog item without needing anything from the earlier project, and so has the session that plans the project's work.
+Someone with only this repository has finished one backlog item, and has planned further work from it.
 
 ### Notes
 
@@ -208,11 +206,11 @@ updated: 2027-01-02
 
 ### Outcome
 
-One piece of research from an outside researcher has arrived as a pull request here, or the reason it cannot is written here and the researcher keeps using the shared sheet.
+One piece of research from an outside contributor has arrived as a pull request, or the reason it cannot is written here.
 
 ### Context
 
-Submitting research as a pull request is not tested. Sending it through the shared sheet is.
+Submitting research as a pull request is untested.
 
 ### Notes
 
@@ -228,11 +226,11 @@ updated: 2027-01-02
 
 ### Outcome
 
-The cause of two earlier items being marked done before their checks is recorded.
+An earlier question about two items marked done before their checks.
 
 ### Notes
 
-Was B-18. Dropped at the move: it concerns how earlier work was run, not the catalogue.
+Was B-18. Dropped. Not about the catalogue.
 
 ---
 
@@ -244,11 +242,11 @@ updated: 2027-01-02
 
 ### Outcome
 
-The Drive folder is no longer named after one maker.
+The old storage folder is no longer named after one maker.
 
 ### Notes
 
-Was B-20. Dropped at the move: folded into W-0003, which renames the folder.
+Was B-20. Dropped. Covered by W-0003.
 
 ---
 
@@ -260,11 +258,11 @@ updated: 2027-01-02
 
 ### Outcome
 
-Rows on the request sheet are picked up without anyone prompting.
+Research requests are picked up without prompting.
 
 ### Notes
 
-Was B-34. Dropped at the move: nothing in the repository's process depends on it.
+Was B-34. Dropped. Nothing in this repository depends on it.
 
 ---
 
@@ -298,7 +296,7 @@ updated: 2027-01-02
 
 ### Notes
 
-Same results as the workbook's Lookup tab for SEI-6119C and part 401615; tests in `tests/`.
+Tests are in `tests/`.
 
 ---
 

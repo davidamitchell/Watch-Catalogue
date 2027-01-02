@@ -1,6 +1,6 @@
 # Loading data
 
-How a researched value gets into `data/` with its source, so it can be trusted when buying a part, and so a bad batch can be found and taken out later. The rules on what may be stored are in [`.github/copilot-instructions.md`](../.github/copilot-instructions.md). Columns are in `config/schema.yaml` and allowed words in `config/vocabulary.yaml`.
+How a researched value gets into `data/` with its source and batch number. The rules on what may be stored are in [`.github/copilot-instructions.md`](../.github/copilot-instructions.md). Columns are in `config/schema.yaml` and allowed words in `config/vocabulary.yaml`.
 
 A load has worked when `python -m src.main check` reports no errors, every passing research row is in `data/`, and someone else can trace any row back to its page. Do not change columns or vocabularies while a load is under way.
 
@@ -15,7 +15,7 @@ A load has worked when `python -m src.main check` reports no errors, every passi
    - `could not open`: the page does not load.
 
    Every page is opened for measurements, fits and anything else that could lead to a wrong purchase. For history, use and reputation, one page in five is opened, spread across the movements, and the rest are marked `not opened, sample passed`. If any fails, open them all. Opinions and reviews are weighed, not checked.
-4. **Register sources.** Look for the page in `data/sources.csv` first. If it is not there, add it with the next free `SRC-` number. Evidence files (PDFs, saved listings) are other people's documents and stay outside the repository, in the `Sources` folder of the old Drive folder, named `SRC-XXX_short-name` and never altered once they have a `source_id`. If a page cannot be saved, the exact words in the research file are the record.
+4. **Register sources.** Look for the page in `data/sources.csv` first. If it is not there, add it with the next free `SRC-` number. Evidence files (PDFs, saved listings) are other people's documents and stay outside the repository, in a private `Sources` folder, named `SRC-XXX_short-name` and never altered once they have a `source_id`. If a page cannot be saved, the exact words in the research file are the record.
 5. **Convert.** Write statements in your own words. Use at most two sources for one claim. Sizes are in mm and beat rate in vph. Set confidence from the meanings below. If a value was converted, keep the printed one in the note.
    - Split grouped case references: `6119-6020/6023` is two rows.
    - Check `aliases.csv` and `parts.known_aliases` before adding a movement or part.

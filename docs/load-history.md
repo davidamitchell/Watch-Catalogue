@@ -1,6 +1,6 @@
-# Load history before the move
+# History of the first loads
 
-Batches L-000 to L-010 were loaded before the catalogue came to this repository. This records what each added, corrected and refused. `B-n` is an item number from that time. Later loads are recorded in [`CHANGELOG.md`](../CHANGELOG.md).
+What batches L-000 to L-010 added, corrected and refused. Later loads are recorded in [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## L-000: the first load, 2026-12-31 and 2027-01-01
 

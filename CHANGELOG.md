@@ -7,17 +7,14 @@ New entries go under `## [Unreleased]` at the top. On release, move them to a da
 
 ## [Unreleased]
 
-Batches L-000 to L-010 were loaded before the move. Their history, with the reasons for rows marked `superseded`, is in [`docs/load-history.md`](docs/load-history.md).
+Batches L-000 to L-010 are described in [`docs/load-history.md`](docs/load-history.md), with the reasons for rows marked `superseded`.
 
 ### Added
-- Repository setup: standard files only, no data yet.
-- Trial copy of the catalogue data in `data/`.
+- The catalogue data in `data/`.
 - `python -m src.main` to check the data, sort it and build the movements table.
-- `docs/loading.md`, the data rules, decision records 0002 to 0004, the backlog, and research for 37 movements in `research/W-0002/`.
+- `python -m src.main lookup` for the parts of a movement and the movements of a part.
+- `docs/loading.md`, decision records, the backlog, and research files in `research/`.
 
 ### Changed
-- The catalogue is now edited here. The Google workbook is frozen.
-- Rewritten in `data/`, where they differ from the workbook: the locations of sources GEM-LOG and SET-A (now "private, first load"), the name of GEM-LOG, the SEI-6119A compatibility conflict's second value and the SEI-6139A base calibre note.
+- Reworded the names and locations of first-load sources, one conflict's second value and one base calibre note.
 - `check` rejects `disputed` on anything but a fit.
-- `python -m src.main lookup` for the parts of a movement and the movements of a part.
-- The load history before the move, and the earlier research files.

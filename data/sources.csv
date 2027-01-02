@@ -1,12 +1,12 @@
 source_id,source_name,source_type,url_or_location,date_accessed,notes
 CHAT-NZ,NZ price and ST verification chats,chat_research,"private, first load",2026-07-27,Rough estimates
 CHAT-ST,ST3600 / ST2130 listing verification,chat_research,"private, first load",2026-07-27,"Sea-Gull official, Caliber Corner, 17jewels.info"
-GEM-CAL,Original Calibers tab of this workbook,project_doc,this workbook (backup 2026-12-31),2026-12-31,No per-value source was recorded
+GEM-CAL,Calibre list from the first load,project_doc,"private, first load",2026-12-31,No per-value source was recorded
 GEM-LOG,"Seiko DB notes and DISCOVERY_LOG (lift angle, 6139A base)",project_doc,"private, first load",2026-12-31,Not independently checked
-GEM-PARTS,Original Parts tab of this workbook,project_doc,this workbook (backup 2026-12-31),2026-12-31,No per-value source was recorded; some are named in Parts.notes
+GEM-PARTS,Parts list from the first load,project_doc,"private, first load",2026-12-31,No per-value source was recorded; some are named in Parts.notes
 SET-A,movement-dataset.md (20 aftermarket movements),project_doc,"private, first load",2026-07-27,Web research; URLs not all verifiable
 SET-C,Popular movements 1960-1975 research,chat_research,"private, first load",2026-12-31,Search snippets and seller listings
-SRC-001,Seiko 6119A/B/C Technical Guides & Parts Catalogs,factory_pdf,https://myretrowatches.co.uk/seiko-data-sheets/ ; https://www.emmywatch.com/db/,2026-12-31,Covers several documents. New rows cite SRC-038 to SRC-044 instead. Kept because the 49 initial fits cite it. Only the 6106A and part of the 1978 casing list were saved in Sources/; the 6119A extract was not.
+SRC-001,Seiko 6119A/B/C Technical Guides & Parts Catalogs,factory_pdf,https://myretrowatches.co.uk/seiko-data-sheets/ ; https://www.emmywatch.com/db/,2026-12-31,"Covers several documents. New rows cite SRC-038 to SRC-044 instead. Kept because the 49 initial fits cite it. Saved copies exist for the 6106A and part of the 1978 casing list, not for the 6119A."
 SRC-002,Jules Borel Legacy Database,web_database,http://cgi.julesborel.com,2026-12-28,Cross-reference database for Seiko calibers and OEM part numbers
 SRC-003,Cousins UK & Boley Technical Databases,web_database,https://www.cousinsuk.com / https://www.boley.de/en,2026-12-28,Movement dimensions and Swiss aftermarket mainspring equivalents (Generale Ressorts)
 SRC-004,Klein Vintage Watch / Seiko Case & Crystal Specs,specialist_catalog,https://kleinvintagewatch.com,2026-12-28,Case lists for crystal 320W10GN00. The pages give no mm; the heights in Parts come from SRC-045 and SRC-046. New rows cite SRC-049 or SRC-050 instead.
