@@ -2,7 +2,7 @@
 
 A curated catalogue of watch movements, with their measurements and history, and the cases and parts that fit them.
 
-**Status:** a trial copy of the data, on a branch that is not for merging. The live copy is still a Google workbook.
+**Status:** this repository is the live catalogue. The Google workbook it came from is frozen. How data gets in is in [`docs/loading.md`](docs/loading.md).
 
 ## Setup
 
@@ -32,7 +32,8 @@ In the built table a value comes from the claim with the strongest confidence. `
 ## Layout
 
 - `data/`: one CSV file per table
-- `docs/`: reference documentation (empty)
+- `docs/`: how data is loaded
+- `research/`: research waiting to be checked and loaded, one folder per backlog item
 - `config/`: table columns and allowed words
 - `src/`: sorts, checks and builds the tables
 - `tools/`: one-off scripts that copy the workbook and compare the copy with it

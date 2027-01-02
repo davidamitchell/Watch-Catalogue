@@ -1,6 +1,6 @@
 # 0001: Keep the catalogue as CSV files checked by Python
 
-- Status: proposed
+- Status: accepted
 - Date: 2027-01-02
 
 ## Context
