@@ -2,9 +2,27 @@
 
 ## Purpose
 
-This repository is a curated catalogue of watch movements, with their measurements and history, and the cases and parts that fit them. The live data is still a Google workbook; `data/` holds a trial copy that is not to be edited.
+This repository is a curated catalogue of watch movements, with their measurements and history, and the cases and parts that fit them. The catalogue is the CSV files in `data/`, and this repository is the only place it is edited. The Google workbook it came from is frozen.
 
 Write repository text as plain statements about the work. Leave out who asked for or said something, and filler.
+
+---
+
+## Data rules
+
+- No guessing. No claim means unknown. Every value comes from a page, document or measurement that was opened, and carries its source. Nothing comes from a model's memory, and there are no placeholder sources.
+- Never overwrite or delete a claim or a fit. Add a row. To correct one, set its status to `superseded`, change nothing else in it, and give the reason in `CHANGELOG.md`. Claims that disagree both stay active. `disputed` is for fits only.
+- Every `source_id`, `movement_id` and `part_number` used must exist in its own table.
+- Record a fact at the level its source names: family, calibre, revision, clone or listing. Do not copy a fit or spec to a sibling calibre unless a source says so.
+- Copies of one spec sheet count as one source.
+- Link two names only through a confirmed alias (`aliases.csv`, `parts.known_aliases`).
+- Check scanned PDF text against the page image. `verified_oem` needs the maker's own document.
+- Record verified incompatibilities too.
+- Nobody checks their own research. Measurements, fits and anything that could lead to a wrong purchase have every source opened by someone else.
+- Data changes only through a pull request, with one batch number and one line in `CHANGELOG.md`. A batch needs no entry in `PROGRESS.md` or `learnings.md`. Never commit `build/`.
+- The repository is public. Link to documents; do not commit them. No links to private chats or files, and nothing personal: not what anyone owns, paid or is looking for.
+
+[`docs/loading.md`](../docs/loading.md) is the path researched data takes, with what each word means. Incoming research goes in `research/<backlog item>/`.
 
 ---
 
