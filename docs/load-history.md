@@ -4,7 +4,7 @@ Batches L-000 to L-010 were loaded before the catalogue came to this repository.
 
 ## L-000: the first load, 2026-12-31 and 2027-01-01
 
-- 113 movements, prefixed by maker, with 364 claims from the data sets SET-A, SET-C and GEM-CAL.
+- 113 movements, prefixed by maker, with 453 claims from the data sets SET-A, SET-C and GEM-CAL.
 - Parts, fits, prices, listings, reputation, vintage signals, conflicts, relations and aliases.
 - No per-value source was kept for many of these rows, and listings were not checked.
 - `verified_oem` fits in this load had not been checked against documents; L-004 and L-007 replaced them.
