@@ -1,7 +1,7 @@
-# Agents — Watch Catalogue
+# Agents: Watch Catalogue
 
 All instructions for working in this repository live in
-**`.github/copilot-instructions.md`** — read it at the start of every session.
+**`.github/copilot-instructions.md`**. Read it at the start of every session.
 It is the single source of truth for conventions, the skill table, and the
 backlog / progress / learnings / changelog / ADR mandates.
 

@@ -1,0 +1,11 @@
+alias,movement_id,source_id,status,alias_type,batch
+6497,ETA-6497-1,SET-A,active,short name,L-000
+6498,ETA-6498-1,SET-A,active,short name,L-000
+A10,SOP-A10-2,SET-A,active,earlier designation,L-000
+Asian 6497,SG-ST3600,SET-A,active,listing name,L-000
+Chinese 6497,SG-ST3600,SET-A,active,listing name,L-002
+M100,SOP-A10-2,SET-A,active,later designation,L-000
+Parnis ST2130 (MOV-020),SG-ST2130,SET-A,active,case-brand label,L-000
+TY2130,SG-ST2130,SET-A,active,maker alternate marking,L-000
+TY3600,SG-ST3600,SET-A,active,maker alternate marking,L-000
+Valjoux 7750,ETA-7750,SET-A,active,same calibre,L-000

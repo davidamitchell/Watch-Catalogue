@@ -1,0 +1,6 @@
+maker_id,company,factory,country,city,years,ownership,source_id,confidence,status,batch
+AS,Adolph Schild SA (A. Schild),,Switzerland,Grenchen,,,SRC-007,web_research,active,L-001
+CIT,Citizen,,Japan,Tokyo,,,SRC-009,web_research,active,L-001
+DG,Guangzhou Five Goat Watch Company (Dixmont brand),,China,Guangzhou,,,SRC-008,web_research,active,L-001
+ETA,ETA SA Manufacture Horlogère Suisse,,Switzerland,Grenchen,,,SRC-005,web_research,active,L-001
+SG,Tianjin Seagull Watch Group,,China,Tianjin,founded 1955,,SRC-006,web_research,active,L-001

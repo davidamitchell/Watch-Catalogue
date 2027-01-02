@@ -1,0 +1,60 @@
+movement_id_or_family,topic,statement,source_id,confidence,status,batch
+AS-1687,maker,A. Schild (AS) is the manufacturer.,SRC-023,web_research,active,L-001
+AS-1687,use,"Doxa, Eberhard, Favre-Leuba, Girard-Perregaux and Zodiac built calibre families on the AS 1687 and 1688.",SRC-023,web_research,active,L-001
+AS-1687,use,Zodiac used it under the name calibre 61.,SRC-025,web_research,active,L-001
+AS-1687,variant,"A seller listing credits Zodiac, Girard-Perregaux, Doxa and Eberhard with jointly creating the automatic winding for the 1687/1688 family.",SRC-026,web_research,active,L-001
+AS-1687,years,"EmmyWatch puts an A. Schild 1687 in 1937, but describes a 6.75 x 7.75 ligne rectangular hand-wound movement (15 jewels, 18,000 vph).",SRC-024,web_research,active,L-001
+AS-1687,years,"Ranfft dates the 11.5 ligne hand-wound AS 1687 (17 jewels, 21,600 vph) to 1960.",SRC-023,web_research,active,L-001
+CIT-0200,maker,"Citizen created this movement itself, drawing on help from La Joux-Perret, a Swiss company in its group.",SRC-009,web_research,active,L-001
+CIT-0200,maker,"Citizen created this movement itself, drawing on help from La Joux-Perret, a Swiss company in its group.",SRC-035,web_research,active,L-001
+CIT-0200,place,Citizen assembles the movement and the finished watch in its own factories in Japan.,SRC-035,web_research,active,L-001
+CIT-0200,place,"La Joux-Perret, the Citizen subsidiary involved, is at La Chaux-de-Fonds in Switzerland.",SRC-036,web_research,active,L-001
+CIT-0200,place,"SJX puts the work at Citizen's Tokyo headquarters, with the base plate and bridges coming from La Joux-Perret.",SRC-009,web_research,active,L-001
+CIT-0200,reason,Citizen wanted a mechanical movement for The CITIZEN line that beats the ISO 3159 chronometer standard. Its stated rate is -3 to +5 seconds a day.,SRC-035,web_research,active,L-001
+CIT-0200,reason,SJX sees it as the first top-tier automatic from Citizen.,SRC-009,web_research,active,L-001
+CIT-0200,years,Caliber Corner gives 7 March 2021 as its introduction.,SRC-037,web_research,active,L-001
+CIT-0200,years,Citizen announced it on 4 March 2021.,SRC-035,web_research,active,L-001
+CIT-0200,years,Citizen had not brought out a new mechanical movement since 2010.,SRC-035,web_research,active,L-001
+CIT-0200,years,The first watch with it was due in early autumn 2021.,SRC-035,web_research,active,L-001
+DG-3804B,use,"Chinese automatic with four hands (24 hour, hour, minute, centre second) and a date at 3.",SRC-066,web_research,active,L-005
+ETA-2783,maker,ETA is the manufacturer of this calibre.,SRC-027,web_research,active,L-001
+ETA-2783,maker,ETA is the manufacturer of this calibre.,SRC-028,web_research,active,L-001
+ETA-2783,use,"Many watches of its time used it, and it had a name for reliability.",SRC-033,web_research,active,L-001
+ETA-2783,variant,It is one of the ETA 2700 series.,SRC-032,web_research,active,L-001
+ETA-2783,variant,Ranfft dates the 2783-F6 version to 1975.,SRC-031,web_research,active,L-001
+ETA-2783,variant,The ETA 2824 series came after it.,SRC-029,web_research,active,L-001
+ETA-2783,years,It came out in the late 1960s or early 1970s.,SRC-029,web_research,active,L-001
+ETA-2783,years,It was in production between 1969 and 1976.,SRC-028,web_research,active,L-001
+ETA-2783,years,Its debut was around 1974.,SRC-027,web_research,active,L-001
+ETA-2783,years,"The wider ETA 2750 family, to which it belongs, ran from 1969 to 1982.",SRC-030,web_research,active,L-001
+ETA-2824-2,maker,ETA is the manufacturer of this calibre.,SRC-010,web_research,active,L-001
+ETA-2824-2,maker,ETA is the manufacturer of this calibre.,SRC-011,web_research,active,L-001
+ETA-2824-2,maker,"The manufacturer, ETA, belongs entirely to the Swatch Group.",SRC-012,web_research,active,L-001
+ETA-2824-2,place,ETA started out at Grenchen in 1856.,SRC-014,web_research,active,L-001
+ETA-2824-2,place,It counts as a Swiss made movement.,SRC-013,web_research,active,L-001
+ETA-2824-2,reason,The aim for the 2824 family was a cheap movement to produce that was still tough and accurate.,SRC-015,web_research,active,L-001
+ETA-2824-2,reason,The design suited large-scale production and dependable running.,SRC-016,web_research,active,L-001
+ETA-2824-2,use,Companies outside the Swatch Group have been unable to buy it from ETA since 2020.,SRC-011,web_research,active,L-001
+ETA-2824-2,use,Companies outside the Swatch Group have been unable to buy it from ETA since 2020.,SRC-015,web_research,active,L-001
+ETA-2824-2,use,"Many brands put it in three-hand watches. Breitling, TAG Heuer and Tudor have used it or built their own calibres on it.",SRC-015,web_research,active,L-001
+ETA-2824-2,use,"Watch brands often gave it a calibre name of their own, such as TAG Heuer Calibre 5.",SRC-011,web_research,active,L-001
+ETA-2824-2,variant,Other makers produce clones of it.,SRC-011,web_research,active,L-001
+ETA-2824-2,variant,The 2824 family descends from the Eterna calibres 1247 and 1541.,SRC-017,web_research,active,L-001
+ETA-2824-2,years,"1982 saw the -2 version arrive, revising the earlier 2824.",SRC-010,web_research,active,L-001
+ETA-2824-2,years,"1982 saw the -2 version arrive, revising the earlier 2824.",SRC-015,web_research,active,L-001
+ETA-2824-2,years,"An ancestor, the Eterna 1247, dates from 1955.",SRC-017,web_research,active,L-001
+ETA-2824-2,years,ETA lists it as phased out. The Powermatic 80 (C07.111) and clones fill its place.,SRC-016,web_research,active,L-001
+ETA-2824-2,years,Regular production lasted until 2021; what is made now is reserved for Swatch Group companies.,SRC-011,web_research,active,L-001
+ETA-2824-2,years,"Volume production ended in 2002, with small quantities made since.",SRC-015,web_research,active,L-001
+SG-ST3600,maker,Tianjin Seagull is the manufacturer.,SRC-018,web_research,active,L-001
+SG-ST3600,maker,Tianjin Seagull is the manufacturer.,SRC-019,web_research,active,L-001
+SG-ST3600,place,China is the country of manufacture.,SRC-020,web_research,active,L-001
+SG-ST3600,place,China is the country of manufacture.,SRC-021,web_research,active,L-001
+SG-ST3600,place,"Sea-Gull's forerunner, the Tianjin Watch Factory, was set up in January 1955. The works moved close to Tianjin Airport in 2010.",SRC-022,web_research,active,L-001
+SG-ST3600,reason,It serves as an inexpensive stand-in for the ETA 6497.,SRC-022,web_research,active,L-001
+SG-ST3600,use,"Its place today is in large wristwatches, many with a military look, and no longer in pocket watches.",SRC-018,web_research,active,L-001
+SG-ST3600,variant,"A whole family of calibres derives from it, and the differences are mostly cosmetic.",SRC-018,web_research,active,L-001
+SG-ST3600,variant,It copies the hand-wound Unitas (ETA) 6497.,SRC-018,web_research,active,L-001
+SG-ST3600,variant,It copies the hand-wound Unitas (ETA) 6497.,SRC-021,web_research,active,L-001
+SG-ST3600,variant,Ranfft notes that the bridge layout was changed from the Unitas 6497.,SRC-021,web_research,active,L-001
+SG-ST3600,years,Production began in 2005 and continues.,SRC-019,web_research,active,L-001

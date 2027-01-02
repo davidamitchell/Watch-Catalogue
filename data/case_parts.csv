@@ -1,0 +1,1056 @@
+case_reference,movement_id,part_number,fit_status,confidence,source_id,notes,status,batch
+6105-8000,SEI-6105,320W10GN00,direct_drop_in,verified_oem,SRC-040,"p.107, printed 320W10GN",active,L-006
+6105-8000,SEI-6105,354617,direct_drop_in,verified_oem,SRC-040,p.107,active,L-006
+6105-8000,SEI-6105,65W01NS,direct_drop_in,verified_oem,SRC-040,p.107,active,L-006
+6105-8000,SEI-6105,EC3160B,direct_drop_in,verified_oem,SRC-040,p.107,active,L-006
+6105-8000,SEI-6105,OC3060B,direct_drop_in,verified_oem,SRC-040,p.107,active,L-006
+6105-8119,SEI-6105,320W10GN00,direct_drop_in,verified_oem,SRC-040,"p.107, printed 320W10GN",active,L-006
+6105-8119,SEI-6105,354617,direct_drop_in,verified_oem,SRC-040,p.107,active,L-006
+6105-8119,SEI-6105,65W02NS,direct_drop_in,verified_oem,SRC-040,p.107,active,L-006
+6105-8119,SEI-6105,EC3160B,direct_drop_in,verified_oem,SRC-040,p.107,active,L-006
+6105-8119,SEI-6105,OC3060B,direct_drop_in,verified_oem,SRC-040,p.107,active,L-006
+6119-5000,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5000,SEI-6119,45M08NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 45M08NS, 45M08NG",active,L-006
+6119-5000,SEI-6119,45M08NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 45M08NS, 45M08NG",active,L-006
+6119-5000,SEI-6119,884500,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5000,SEI-6119,DC2821B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5000,SEI-6119,DJ0120B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5000,SEI-6119,RE0W02AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5400,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5400,SEI-6119,40M32NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5400,SEI-6119,40M32NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5400,SEI-6119,81330301,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5400,SEI-6119,83108771,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5400,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5400,SEI-6119,89999130,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5400,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5400,SEI-6119,FA2920B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5400,SEI-6119,OB2810B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5400,SEI-6119,SA0W06AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5401,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5401,SEI-6119,40M32NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5401,SEI-6119,40M32NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5401,SEI-6119,81330301,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5401,SEI-6119,83108421,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5401,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5401,SEI-6119,89999130,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5401,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5401,SEI-6119,FA2920B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5401,SEI-6119,OB2810B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5401,SEI-6119,SA0W06AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5405,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5405,SEI-6119,40M32NG,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5405,SEI-6119,81330301,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5405,SEI-6119,83108421,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5405,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5405,SEI-6119,89999130,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5405,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5405,SEI-6119,FA2920B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5405,SEI-6119,OB2810B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5405,SEI-6119,SA0W06AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5410,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5410,SEI-6119,40M32NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5410,SEI-6119,40M32NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5410,SEI-6119,81330381,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5410,SEI-6119,83108581,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5410,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5410,SEI-6119,89998930,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5410,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5410,SEI-6119,FA3320B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5410,SEI-6119,K00W08AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5410,SEI-6119,OB3225B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5411,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5411,SEI-6119,40M32NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5411,SEI-6119,40M32NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5411,SEI-6119,81330381,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5411,SEI-6119,83108431,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5411,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5411,SEI-6119,89998930,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5411,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5411,SEI-6119,FA3320B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5411,SEI-6119,K00W08AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5411,SEI-6119,OB3225B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5416,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5416,SEI-6119,40M32NG,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5416,SEI-6119,81330381,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5416,SEI-6119,83108431,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5416,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5416,SEI-6119,89998930,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5416,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5416,SEI-6119,FA3320B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5416,SEI-6119,K00W08AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5416,SEI-6119,OB3225B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5420,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5420,SEI-6119,40M32NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5420,SEI-6119,40M32NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5420,SEI-6119,81330381,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5420,SEI-6119,83108581,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5420,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5420,SEI-6119,89998930,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5420,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5420,SEI-6119,FA3320B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5420,SEI-6119,K00W08AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5420,SEI-6119,OB3225B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5421,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5421,SEI-6119,40M32NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5421,SEI-6119,40M32NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5421,SEI-6119,81330381,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5421,SEI-6119,83108431,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5421,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5421,SEI-6119,89998930,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5421,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5421,SEI-6119,FA3320B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5421,SEI-6119,K00W08AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5421,SEI-6119,OB3225B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5430,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5430,SEI-6119,40M32NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5430,SEI-6119,40M32NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5430,SEI-6119,81330301,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5430,SEI-6119,83108771,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5430,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5430,SEI-6119,89999130,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5430,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5430,SEI-6119,FA2920B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5430,SEI-6119,OB2810B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5430,SEI-6119,SA0W06AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5431,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5431,SEI-6119,40M32NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5431,SEI-6119,40M32NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5431,SEI-6119,81330301,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5431,SEI-6119,83108421,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5431,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5431,SEI-6119,89999130,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5431,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5431,SEI-6119,FA2920B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5431,SEI-6119,OB2810B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5431,SEI-6119,SA0W06AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5440,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5440,SEI-6119,45M08NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 45M08NS, 45M08NG",active,L-006
+6119-5440,SEI-6119,45M08NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 45M08NS, 45M08NG",active,L-006
+6119-5440,SEI-6119,884504,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5440,SEI-6119,BA0W04AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5440,SEI-6119,DC2820B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5440,SEI-6119,DJ0120B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5450,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5450,SEI-6119,40M32NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5450,SEI-6119,40M32NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5450,SEI-6119,81330381,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5450,SEI-6119,83108311,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5450,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5450,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5450,SEI-6119,FA3100B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5450,SEI-6119,K00W26AC,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5450,SEI-6119,OB3005B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5460,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5460,SEI-6119,45M36NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 45M36NS, 45M36NG",active,L-006
+6119-5460,SEI-6119,45M36NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 45M36NS, 45M36NG",active,L-006
+6119-5460,SEI-6119,884509,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5460,SEI-6119,BA0W16AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5460,SEI-6119,DF2710B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5460,SEI-6119,DJ0120B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5470,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5470,SEI-6119,45M36NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 45M36NS, 45M36NG",active,L-006
+6119-5470,SEI-6119,45M36NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 45M36NS, 45M36NG",active,L-006
+6119-5470,SEI-6119,884507,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5470,SEI-6119,DF3020B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5470,SEI-6119,DJ0120B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5470,SEI-6119,ES0W08AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5480,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5480,SEI-6119,45M36NS,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5480,SEI-6119,884621,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5480,SEI-6119,DF2840B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5480,SEI-6119,DJ0120B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5480,SEI-6119,RE0W34AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5490,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5490,SEI-6119,40M32NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5490,SEI-6119,40M32NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5490,SEI-6119,81330381,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5490,SEI-6119,83108311,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5490,SEI-6119,86109980,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5490,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5490,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5490,SEI-6119,FA3100B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5490,SEI-6119,OB3005B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5490,SEI-6119,SA0W30AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5500,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5500,SEI-6119,40M32NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5500,SEI-6119,40M32NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 40M32NS, 40M32NG",active,L-006
+6119-5500,SEI-6119,81330381,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5500,SEI-6119,83108311,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5500,SEI-6119,86109980,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5500,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5500,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5500,SEI-6119,FA3240B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5500,SEI-6119,OB3005B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5500,SEI-6119,SA0W34AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5510,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5510,SEI-6119,40M32NS,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5510,SEI-6119,81330381,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5510,SEI-6119,83108311,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5510,SEI-6119,86109980,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5510,SEI-6119,884503,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5510,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5510,SEI-6119,FA3240B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5510,SEI-6119,OB3005B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5510,SEI-6119,SA0W30AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5520,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5520,SEI-6119,45M36NG,direct_drop_in,verified_oem,SRC-040,"p.119. One of 45M36NS, 45M36NG",active,L-006
+6119-5520,SEI-6119,45M36NS,direct_drop_in,verified_oem,SRC-040,"p.119. One of 45M36NS, 45M36NG",active,L-006
+6119-5520,SEI-6119,884509,direct_drop_in,verified_oem,SRC-040,p.120,active,L-006
+6119-5520,SEI-6119,BA0W32AN,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5520,SEI-6119,DF2710B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5520,SEI-6119,DJ0120B,direct_drop_in,verified_oem,SRC-040,p.119,active,L-006
+6119-5530,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-5530,SEI-6119,45M36NG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 45M36NS, 45M36NG",active,L-006
+6119-5530,SEI-6119,45M36NS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 45M36NS, 45M36NG",active,L-006
+6119-5530,SEI-6119,884509,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-5530,SEI-6119,BA0W32AN,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-5530,SEI-6119,DF2710B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-5530,SEI-6119,DJ0120B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6000,SEI-6119,320T12ANG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 320T12ANS, 320T12ANG",active,L-006
+6119-6000,SEI-6119,320T12ANS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 320T12ANS, 320T12ANG",active,L-006
+6119-6000,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6000,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-6000,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-6000,SEI-6119,83055991,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83055991, 83055993",active,L-006
+6119-6000,SEI-6119,83055993,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83055991, 83055993",active,L-006
+6119-6000,SEI-6119,83109151,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6000,SEI-6119,83369441,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83369449, 83369441",active,L-006
+6119-6000,SEI-6119,83369449,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83369449, 83369441",active,L-006
+6119-6000,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6000,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6000,SEI-6119,FH2920B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6003,SEI-6119,320T12ANG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 320T12ANS, 320T12ANG",active,L-006
+6119-6003,SEI-6119,320T12ANS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 320T12ANS, 320T12ANG",active,L-006
+6119-6003,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6003,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-6003,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-6003,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6003,SEI-6119,83055991,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83055993, 83055991",active,L-006
+6119-6003,SEI-6119,83055993,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83055993, 83055991",active,L-006
+6119-6003,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6003,SEI-6119,83369441,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83369449, 83369441",active,L-006
+6119-6003,SEI-6119,83369449,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83369449, 83369441",active,L-006
+6119-6003,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6003,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6003,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6010,SEI-6119,320T12ANS,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6010,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6010,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6010,SEI-6119,83053972,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6010,SEI-6119,83109131,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6010,SEI-6119,83369449,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6010,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6010,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6010,SEI-6119,OB2910B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6020,SEI-6119,320W10GN00,direct_drop_in,verified_oem,SRC-040,"p.121, printed 320W10GN",active,L-004
+6119-6020,SEI-6119,357611,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6020,SEI-6119,60W06NS,direct_drop_in,verified_oem,SRC-040,p.121. No separate crown gasket: the list prints a dash,active,L-004
+6119-6020,SEI-6119,83109011,direct_drop_in,verified_oem,SRC-040,p.122,active,L-004
+6119-6020,SEI-6119,83339219,direct_drop_in,verified_oem,SRC-040,p.122,active,L-004
+6119-6020,SEI-6119,86029971,direct_drop_in,verified_oem,SRC-040,p.122,active,L-004
+6119-6020,SEI-6119,884502,direct_drop_in,verified_oem,SRC-040,p.122,active,L-004
+6119-6020,SEI-6119,EC3160B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6020,SEI-6119,FH2920B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6020,SEI-6119C,320W10GN00,direct_drop_in,verified_oem,SRC-001,Shares 320W10GN00 crystal. WARNING: Do NOT copy DJ0160B crown gasket from 6119-6023; VTA states 6119-6020 uses a different crown.,superseded,L-000
+6119-6023,SEI-6119,320W10GN00,direct_drop_in,verified_oem,SRC-040,"p.121, printed 320W10GN",active,L-004
+6119-6023,SEI-6119,357612,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6023,SEI-6119,45M10NS,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6023,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-004
+6119-6023,SEI-6119,81330221,direct_drop_in,verified_oem,SRC-040,"p.122, note column",active,L-004
+6119-6023,SEI-6119,83108865,direct_drop_in,verified_oem,SRC-040,p.122,active,L-004
+6119-6023,SEI-6119,83339219,direct_drop_in,verified_oem,SRC-040,"p.122. 83339119, loaded before, belongs to 6119-6053",active,L-004
+6119-6023,SEI-6119,86029861,direct_drop_in,verified_oem,SRC-040,p.122,active,L-004
+6119-6023,SEI-6119,884502,direct_drop_in,verified_oem,SRC-040,"p.122, note column",active,L-004
+6119-6023,SEI-6119,DJ0160B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6023,SEI-6119,EC3160B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6023,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6023,SEI-6119C,320W10GN00,direct_drop_in,verified_oem,SRC-001,"32.0mm plain-edge Hardlex; Type I (3.85mm flat-top) pre-1972, Type III (3.6mm double-dome) later",superseded,L-000
+6119-6023,SEI-6119C,83339119,direct_drop_in,verified_oem,SRC-001,Press-fit crystal retaining ring under rotating bezel,superseded,L-000
+6119-6023,SEI-6119C,DJ0160B,direct_drop_in,verified_oem,SRC-001,Crown gasket,superseded,L-000
+6119-6023,SEI-6119C,EC3160B,direct_drop_in,verified_oem,SRC-001,Crystal gasket; retains tension on internal rotating ring,superseded,L-000
+6119-6023,SEI-6119C,FH2980B,direct_drop_in,verified_oem,SRC-001,Caseback gasket,superseded,L-000
+6119-6053,SEI-6119,330W16GN,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6053,SEI-6119,357612,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6053,SEI-6119,45M10NS,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6053,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6053,SEI-6119,81330221,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6053,SEI-6119,83108865,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6053,SEI-6119,83339119,direct_drop_in,verified_oem,SRC-040,p.122,active,L-004
+6119-6053,SEI-6119,86019801,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6053,SEI-6119,86029901,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6053,SEI-6119,884502,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6053,SEI-6119,89999551,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6053,SEI-6119,DJ0160B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6053,SEI-6119,EC3260B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6053,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-6053,SEI-6119,OC3760B,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6400,SEI-6119,330W16GN,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6400,SEI-6119,357612,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6400,SEI-6119,50M04NS,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6400,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6400,SEI-6119,81330221,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6400,SEI-6119,83108865,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6400,SEI-6119,83339129,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6400,SEI-6119,86029831,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6400,SEI-6119,884502,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6400,SEI-6119,DJ0160B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6400,SEI-6119,EC3260B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6400,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6410,SEI-6119,320T12ANG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 320T12ANS, 320T12ANG",active,L-006
+6119-6410,SEI-6119,320T12ANS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 320T12ANS, 320T12ANG",active,L-006
+6119-6410,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6410,SEI-6119,40M16NG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 40M16NS, 40M16NG",active,L-006
+6119-6410,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 40M16NS, 40M16NG",active,L-006
+6119-6410,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6410,SEI-6119,83071561,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83071561, 83071563",active,L-006
+6119-6410,SEI-6119,83071563,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83071561, 83071563",active,L-006
+6119-6410,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6410,SEI-6119,83369441,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83369449, 83369441",active,L-006
+6119-6410,SEI-6119,83369449,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83369449, 83369441",active,L-006
+6119-6410,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-6410,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-6410,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7083,SEI-6119,300T20ANG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 300T20ANS, 300T20ANG",active,L-006
+6119-7083,SEI-6119,300T20ANS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 300T20ANS, 300T20ANG",active,L-006
+6119-7083,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7083,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-7083,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-7083,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7083,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7083,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7083,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7083,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7086,SEI-6119,300T20ANG,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7086,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7086,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7086,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7086,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7086,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7086,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7086,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7103,SEI-6119,300T20ANG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 300T20ANS, 300T20ANG",active,L-006
+6119-7103,SEI-6119,300T20ANS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 300T20ANS, 300T20ANG",active,L-006
+6119-7103,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7103,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-7103,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-7103,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7103,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7103,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7103,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7103,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7103-P61,SEI-6119,300T20ANS,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7103-P61,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7103-P61,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7103-P61,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7103-P61,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7103-P61,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7103-P61,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7103-P61,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7123,SEI-6119,320T12ANS,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7123,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7123,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7123,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7123,SEI-6119,83071772,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7123,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7123,SEI-6119,83369449,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7123,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7123,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7123,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7143,SEI-6119,320T12ANG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 320T12ANS, 320T12ANG",active,L-006
+6119-7143,SEI-6119,320T12ANS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 320T12ANS, 320T12ANG",active,L-006
+6119-7143,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7143,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-7143,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-7143,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7143,SEI-6119,83071691,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83071691, 83071692",active,L-006
+6119-7143,SEI-6119,83071692,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83071691, 83071692",active,L-006
+6119-7143,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7143,SEI-6119,83369441,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83369449, 83369441",active,L-006
+6119-7143,SEI-6119,83369449,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83369449, 83369441",active,L-006
+6119-7143,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7143,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7143,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7153,SEI-6119,320T12ANG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 320T12ANS, 320T12ANG",active,L-006
+6119-7153,SEI-6119,320T12ANS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 320T12ANS, 320T12ANG",active,L-006
+6119-7153,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7153,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-7153,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-7153,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7153,SEI-6119,83071691,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83071691, 83071692",active,L-006
+6119-7153,SEI-6119,83071692,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83071691, 83071692",active,L-006
+6119-7153,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7153,SEI-6119,83369441,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83369449, 83369441",active,L-006
+6119-7153,SEI-6119,83369449,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83369449, 83369441",active,L-006
+6119-7153,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7153,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7153,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7163,SEI-6119,340W12GN,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7163,SEI-6119,357612,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7163,SEI-6119,50M04NS,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7163,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7163,SEI-6119,81330261,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7163,SEI-6119,83108865,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7163,SEI-6119,83339109,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7163,SEI-6119,86029881,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7163,SEI-6119,884502,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7163,SEI-6119,DJ0160B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7163,SEI-6119,EC3360B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7163,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7170,SEI-6119,320W10GN00,direct_drop_in,cross_ref,SRC-049,Seller's Type III list only; not in the 1978 casing list,active,L-004
+6119-7173,SEI-6119,320W10GN00,direct_drop_in,verified_oem,SRC-040,"p.121, printed 320W10GN",active,L-004
+6119-7173,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-7173,SEI-6119,40M56NS,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7173,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7173,SEI-6119,83071682,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7173,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7173,SEI-6119,83338969,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7173,SEI-6119,86019782,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7173,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7173,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-7173,SEI-6119,EC3160B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-7173,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-7173,SEI-6119,OC3660B,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7180,SEI-6119,320W10GN00,direct_drop_in,cross_ref,SRC-049,Seller's Type III list only; not in the 1978 casing list,active,L-004
+6119-7183,SEI-6119,320W10GN00,direct_drop_in,verified_oem,SRC-040,"p.121, printed 320W10GN",active,L-004
+6119-7183,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-7183,SEI-6119,40M56NG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 40M56NS, 40M56NG",active,L-006
+6119-7183,SEI-6119,40M56NS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 40M56NS, 40M56NG",active,L-006
+6119-7183,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7183,SEI-6119,83071661,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83071661, 83071662, 83071663, 83071664, 83071665",active,L-006
+6119-7183,SEI-6119,83071662,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83071661, 83071662, 83071663, 83071664, 83071665",active,L-006
+6119-7183,SEI-6119,83071663,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83071661, 83071662, 83071663, 83071664, 83071665",active,L-006
+6119-7183,SEI-6119,83071664,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83071661, 83071662, 83071663, 83071664, 83071665",active,L-006
+6119-7183,SEI-6119,83071665,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83071661, 83071662, 83071663, 83071664, 83071665",active,L-006
+6119-7183,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7183,SEI-6119,83339131,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83339139, 83339131",active,L-006
+6119-7183,SEI-6119,83339139,direct_drop_in,verified_oem,SRC-040,"p.122. One of 83339139, 83339131",active,L-006
+6119-7183,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7183,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-7183,SEI-6119,EC3160B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-7183,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-004
+6119-7400,SEI-6119,300T20ANG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 300T20ANS, 300T20ANG",active,L-006
+6119-7400,SEI-6119,300T20ANS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 300T20ANS, 300T20ANG",active,L-006
+6119-7400,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7400,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-7400,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.121. One of 35M10NS, 35M10NG",active,L-006
+6119-7400,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7400,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.122,active,L-006
+6119-7400,SEI-6119,89999581,direct_drop_in,verified_oem,SRC-040,"p.122. One of 89999581, 89999582",active,L-006
+6119-7400,SEI-6119,89999582,direct_drop_in,verified_oem,SRC-040,"p.122. One of 89999581, 89999582",active,L-006
+6119-7400,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7400,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.121,active,L-006
+6119-7410,SEI-6119,300T24ANG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300T24ANS, 300T24ANG",active,L-006
+6119-7410,SEI-6119,300T24ANS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300T24ANS, 300T24ANG",active,L-006
+6119-7410,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7410,SEI-6119,40M16NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M16NS, 40M16NG",active,L-006
+6119-7410,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M16NS, 40M16NG",active,L-006
+6119-7410,SEI-6119,83108440,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7410,SEI-6119,83209861,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7410,SEI-6119,83368821,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368829, 83368821",active,L-006
+6119-7410,SEI-6119,83368829,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368829, 83368821",active,L-006
+6119-7410,SEI-6119,884614,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7410,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7420,SEI-6119,300T24ANG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300T24ANS, 300T24ANG",active,L-006
+6119-7420,SEI-6119,300T24ANS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300T24ANS, 300T24ANG",active,L-006
+6119-7420,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7420,SEI-6119,40M16NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M16NS, 40M16NG",active,L-006
+6119-7420,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M16NS, 40M16NG",active,L-006
+6119-7420,SEI-6119,83108440,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7420,SEI-6119,83209861,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7420,SEI-6119,83368834,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368834, 83368835, 83368836, 83368837",active,L-006
+6119-7420,SEI-6119,83368835,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368834, 83368835, 83368836, 83368837",active,L-006
+6119-7420,SEI-6119,83368836,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368834, 83368835, 83368836, 83368837",active,L-006
+6119-7420,SEI-6119,83368837,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368834, 83368835, 83368836, 83368837",active,L-006
+6119-7420,SEI-6119,884614,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7420,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7430,SEI-6119,300V16GNG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300V16GNS, 300V16GNG",active,L-006
+6119-7430,SEI-6119,300V16GNS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300V16GNS, 300V16GNG",active,L-006
+6119-7430,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7430,SEI-6119,40M16NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M16NS, 40M16NG",active,L-006
+6119-7430,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M16NS, 40M16NG",active,L-006
+6119-7430,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7430,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7430,SEI-6119,83338331,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83338339, 83338331",active,L-006
+6119-7430,SEI-6119,83338339,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83338339, 83338331",active,L-006
+6119-7430,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7430,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7430,SEI-6119,EC2818B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7430,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7450,SEI-6119,300T20ANG,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7450,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7450,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7450,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7450,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7450,SEI-6119,83368781,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7450,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7450,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7450,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7460,SEI-6119,300V16GNG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300V16GNS, 300V16GNG",active,L-006
+6119-7460,SEI-6119,300V16GNS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300V16GNS, 300V16GNG",active,L-006
+6119-7460,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7460,SEI-6119,40M16NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M16NS, 40M16NG",active,L-006
+6119-7460,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M16NS, 40M16NG",active,L-006
+6119-7460,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7460,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7460,SEI-6119,83338281,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83338289, 83338281",active,L-006
+6119-7460,SEI-6119,83338289,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83338289, 83338281",active,L-006
+6119-7460,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7460,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7460,SEI-6119,EC2818B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7460,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7470,SEI-6119,300V16GNG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300V16GNS, 300V16GNG",active,L-006
+6119-7470,SEI-6119,300V16GNS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300V16GNS, 300V16GNG",active,L-006
+6119-7470,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7470,SEI-6119,40M16NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M16NS, 40M16NG",active,L-006
+6119-7470,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M16NS, 40M16NG",active,L-006
+6119-7470,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7470,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7470,SEI-6119,83338101,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83338109, 83338101",active,L-006
+6119-7470,SEI-6119,83338109,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83338109, 83338101",active,L-006
+6119-7470,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7470,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7470,SEI-6119,EC2818B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7470,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7480,SEI-6119,300T24ANG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300T24ANS, 300T24ANG",active,L-006
+6119-7480,SEI-6119,300T24ANS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300T24ANS, 300T24ANG",active,L-006
+6119-7480,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7480,SEI-6119,40M16NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M16NS, 40M16NG",active,L-006
+6119-7480,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M16NS, 40M16NG",active,L-006
+6119-7480,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7480,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7480,SEI-6119,83368761,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368769, 83368761",active,L-006
+6119-7480,SEI-6119,83368769,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368769, 83368761",active,L-006
+6119-7480,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7480,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7480,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7500,SEI-6119,300T20ANG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300T20ANS, 300T20ANG",active,L-006
+6119-7500,SEI-6119,300T20ANS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300T20ANS, 300T20ANG",active,L-006
+6119-7500,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7500,SEI-6119,40M26NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M26NS, 40M26NG",active,L-006
+6119-7500,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M26NS, 40M26NG",active,L-006
+6119-7500,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7500,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7500,SEI-6119,83368711,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368719, 83368711",active,L-006
+6119-7500,SEI-6119,83368719,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368719, 83368711",active,L-006
+6119-7500,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7500,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7500,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7510,SEI-6119,300T20ANG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300T20ANS, 300T20ANG",active,L-006
+6119-7510,SEI-6119,300T20ANS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300T20ANS, 300T20ANG",active,L-006
+6119-7510,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7510,SEI-6119,40M26NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M26NS, 40M26NG",active,L-006
+6119-7510,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M26NS, 40M26NG",active,L-006
+6119-7510,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7510,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7510,SEI-6119,83368721,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368729, 83368721",active,L-006
+6119-7510,SEI-6119,83368729,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368729, 83368721",active,L-006
+6119-7510,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7510,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7510,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7520,SEI-6119,300T20ANG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300T20ANS, 300T20ANG",active,L-006
+6119-7520,SEI-6119,300T20ANS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 300T20ANS, 300T20ANG",active,L-006
+6119-7520,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7520,SEI-6119,40M26NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M26NS, 40M26NG",active,L-006
+6119-7520,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M26NS, 40M26NG",active,L-006
+6119-7520,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7520,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7520,SEI-6119,83368611,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368619, 83368611",active,L-006
+6119-7520,SEI-6119,83368619,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83368619, 83368611",active,L-006
+6119-7520,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7520,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7520,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7530,SEI-6119,310W18GC,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7530,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7530,SEI-6119,40M26NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M26NS, 40M26NG",active,L-006
+6119-7530,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 40M26NS, 40M26NG",active,L-006
+6119-7530,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7530,SEI-6119,83051911,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7530,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7530,SEI-6119,83338001,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83338009, 83338001",active,L-006
+6119-7530,SEI-6119,83338009,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83338009, 83338001",active,L-006
+6119-7530,SEI-6119,86099951,direct_drop_in,verified_oem,SRC-040,"p.124. One of 86099951, 86099954",active,L-006
+6119-7530,SEI-6119,86099954,direct_drop_in,verified_oem,SRC-040,"p.124. One of 86099951, 86099954",active,L-006
+6119-7530,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7530,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7530,SEI-6119,EC3060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7530,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7540,SEI-6119,300W70GC,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7540,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7540,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7540,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7540,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7540,SEI-6119,83337129,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7540,SEI-6119,86099901,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7540,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-7540,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7540,SEI-6119,EZ2790B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-7540,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8073,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8073,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8073,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8073,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 35M10NS, 35M10NG",active,L-006
+6119-8073,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 35M10NS, 35M10NG",active,L-006
+6119-8073,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8073,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8073,SEI-6119,83369561,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83369569, 83369561",active,L-006
+6119-8073,SEI-6119,83369569,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83369569, 83369561",active,L-006
+6119-8073,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8073,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8073,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8083,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8083,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8083,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8083,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 35M10NS, 35M10NG",active,L-006
+6119-8083,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 35M10NS, 35M10NG",active,L-006
+6119-8083,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8083,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8083,SEI-6119,83369481,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83369489, 83369481",active,L-006
+6119-8083,SEI-6119,83369489,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83369489, 83369481",active,L-006
+6119-8083,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8083,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8083,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8086,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8086,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8086,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8086,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8086,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8086,SEI-6119,83369481,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8086,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8086,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8086,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8093,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8093,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8093,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8093,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 35M10NS, 35M10NG",active,L-006
+6119-8093,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 35M10NS, 35M10NG",active,L-006
+6119-8093,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8093,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8093,SEI-6119,83369281,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83369289, 83369281",active,L-006
+6119-8093,SEI-6119,83369289,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83369289, 83369281",active,L-006
+6119-8093,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8093,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8093,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8095,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8095,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8095,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8095,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.123. One of 35M10NS, 35M10NG",active,L-006
+6119-8095,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.123. One of 35M10NS, 35M10NG",active,L-006
+6119-8095,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8095,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8095,SEI-6119,83369281,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83369289, 83369281",active,L-006
+6119-8095,SEI-6119,83369289,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83369289, 83369281",active,L-006
+6119-8095,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8095,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8095,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8096,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8096,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8096,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8096,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8096,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8096,SEI-6119,83369281,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8096,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8096,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8096,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8120,SEI-6119,320W10GN00,direct_drop_in,cross_ref,SRC-049,Seller's Type III list only; not in the 1978 casing list,active,L-004
+6119-8121,SEI-6119,320W10GN00,direct_drop_in,cross_ref,SRC-049,Seller's Type III list only; not in the 1978 casing list,active,L-004
+6119-8123,SEI-6119,320W10GN00,direct_drop_in,verified_oem,SRC-040,"p.123, printed 320W10GN",active,L-004
+6119-8123,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-004
+6119-8123,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8123,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8123,SEI-6119,83070963,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8123,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8123,SEI-6119,83338969,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8123,SEI-6119,86019791,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8123,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8123,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-004
+6119-8123,SEI-6119,EC3160B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-004
+6119-8123,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-004
+6119-8123,SEI-6119,OC3660B,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8130,SEI-6119,320W10GN00,direct_drop_in,cross_ref,SRC-049,Seller's Type III list only; not in the 1978 casing list,active,L-004
+6119-8140,SEI-6119,320W10GN00,direct_drop_in,cross_ref,SRC-049,Seller's Type III list only; not in the 1978 casing list,active,L-004
+6119-8163,SEI-6119,340T08ANS,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8163,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8163,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8163,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8163,SEI-6119,83071782,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83071782, 83071783",active,L-006
+6119-8163,SEI-6119,83071783,direct_drop_in,verified_oem,SRC-040,"p.124. One of 83071782, 83071783",active,L-006
+6119-8163,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8163,SEI-6119,83369499,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8163,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.124,active,L-006
+6119-8163,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8163,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.123,active,L-006
+6119-8190,SEI-6119,310T16ANG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T16ANS, 310T16ANG",active,L-006
+6119-8190,SEI-6119,310T16ANS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T16ANS, 310T16ANG",active,L-006
+6119-8190,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8190,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 35M10NS, 35M10NG",active,L-006
+6119-8190,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 35M10NS, 35M10NG",active,L-006
+6119-8190,SEI-6119,83209951,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8190,SEI-6119,83369091,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369099, 83369091",active,L-006
+6119-8190,SEI-6119,83369099,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369099, 83369091",active,L-006
+6119-8190,SEI-6119,884614,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8190,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8203,SEI-6119,340T08ANG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 340T08ANS, 340T08ANG",active,L-006
+6119-8203,SEI-6119,340T08ANS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 340T08ANS, 340T08ANG",active,L-006
+6119-8203,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8203,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 35M10NS, 35M10NG",active,L-006
+6119-8203,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 35M10NS, 35M10NG",active,L-006
+6119-8203,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8203,SEI-6119,83071781,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83071781, 83071782, 83071783",active,L-006
+6119-8203,SEI-6119,83071782,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83071781, 83071782, 83071783",active,L-006
+6119-8203,SEI-6119,83071783,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83071781, 83071782, 83071783",active,L-006
+6119-8203,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8203,SEI-6119,83369251,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369259, 83369251",active,L-006
+6119-8203,SEI-6119,83369259,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369259, 83369251",active,L-006
+6119-8203,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8203,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8203,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8220,SEI-6119,320W10GN00,direct_drop_in,cross_ref,SRC-049,Seller's Type III list only; not in the 1978 casing list,active,L-004
+6119-8273,SEI-6119,330W16GN,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8273,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8273,SEI-6119,40M16NG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 40M16NS, 40M16NG",active,L-006
+6119-8273,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 40M16NS, 40M16NG",active,L-006
+6119-8273,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8273,SEI-6119,83071701,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83071701, 83071702, 83071703",active,L-006
+6119-8273,SEI-6119,83071702,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83071701, 83071702, 83071703",active,L-006
+6119-8273,SEI-6119,83071703,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83071701, 83071702, 83071703",active,L-006
+6119-8273,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8273,SEI-6119,83339151,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83339159, 83339151",active,L-006
+6119-8273,SEI-6119,83339159,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83339159, 83339151",active,L-006
+6119-8273,SEI-6119,89999671,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8273,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8273,SEI-6119,EC3260B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8273,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8300,SEI-6119,320W10GN00,direct_drop_in,cross_ref,SRC-049,Seller's Type III list only; not in the 1978 casing list,active,L-004
+6119-8310,SEI-6119,320W10GN00,direct_drop_in,cross_ref,SRC-049,Seller's Type III list only; not in the 1978 casing list,active,L-004
+6119-8400,SEI-6119,320W10GN00,direct_drop_in,verified_oem,SRC-040,"p.125, printed 320W10GN. Glass gasket is cut off in the scan",active,L-004
+6119-8400,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-004
+6119-8400,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8400,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8400,SEI-6119,83070946,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8400,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8400,SEI-6119,83339089,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8400,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8400,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-004
+6119-8400,SEI-6119,EC3160B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8400,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-004
+6119-8410,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8410,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8410,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8410,SEI-6119,40M16NG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 40M16NS, 40M16NG",active,L-006
+6119-8410,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 40M16NS, 40M16NG",active,L-006
+6119-8410,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8410,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8410,SEI-6119,83369131,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369139, 83369131",active,L-006
+6119-8410,SEI-6119,83369139,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369139, 83369131",active,L-006
+6119-8410,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8410,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8410,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8430,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8430,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8430,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8430,SEI-6119,40M16NG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 40M16NS, 40M16NG",active,L-006
+6119-8430,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 40M16NS, 40M16NG",active,L-006
+6119-8430,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8430,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8430,SEI-6119,83369181,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369189, 83369181",active,L-006
+6119-8430,SEI-6119,83369189,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369189, 83369181",active,L-006
+6119-8430,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8430,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8430,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8430-P61,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8430-P61,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8430-P61,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8430-P61,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8430-P61,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8430-P61,SEI-6119,83369189-P,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8430-P61,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8430-P61,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8430-P61,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8440,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8440,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8440,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8440,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 35M10NS, 35M10NG",active,L-006
+6119-8440,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 35M10NS, 35M10NG",active,L-006
+6119-8440,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8440,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8440,SEI-6119,83369281,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369289, 83369281",active,L-006
+6119-8440,SEI-6119,83369289,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369289, 83369281",active,L-006
+6119-8440,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8440,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8440,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8440-P61,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8440-P61,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8440-P61,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8440-P61,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8440-P61,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8440-P61,SEI-6119,83369289,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8440-P61,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8440-P61,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8440-P61,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8450,SEI-6119,320W28GN,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8450,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8450,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8450,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8450,SEI-6119,83070934,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83070934, 83070935",active,L-006
+6119-8450,SEI-6119,83070935,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83070934, 83070935",active,L-006
+6119-8450,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8450,SEI-6119,83338929,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8450,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8450,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8450,SEI-6119,EC3160B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8450,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8460,SEI-6119,310T14ANS,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8460,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8460,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8460,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8460,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8460,SEI-6119,86019721,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8460,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8460,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8460,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8460,SEI-6119,OC3360B,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8470,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8470,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8470,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8470,SEI-6119,40M16NG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 40M16NS, 40M16NG",active,L-006
+6119-8470,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 40M16NS, 40M16NG",active,L-006
+6119-8470,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8470,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8470,SEI-6119,83368901,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83368909, 83368901",active,L-006
+6119-8470,SEI-6119,83368909,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83368909, 83368901",active,L-006
+6119-8470,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8470,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8470,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8480,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8480,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8480,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8480,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8480,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8480,SEI-6119,83368945,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83368945, 83368946, 83368947",active,L-006
+6119-8480,SEI-6119,83368946,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83368945, 83368946, 83368947",active,L-006
+6119-8480,SEI-6119,83368947,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83368945, 83368946, 83368947",active,L-006
+6119-8480,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8480,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8480,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8490,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8490,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8490,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8490,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8490,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8490,SEI-6119,83368944,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83368944, 83368945, 83368946, 83368947",active,L-006
+6119-8490,SEI-6119,83368945,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83368944, 83368945, 83368946, 83368947",active,L-006
+6119-8490,SEI-6119,83368946,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83368944, 83368945, 83368946, 83368947",active,L-006
+6119-8490,SEI-6119,83368947,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83368944, 83368945, 83368946, 83368947",active,L-006
+6119-8490,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8490,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8490,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8500,SEI-6119,310T16ANG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T16ANS, 310T16ANG",active,L-006
+6119-8500,SEI-6119,310T16ANS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T16ANS, 310T16ANG",active,L-006
+6119-8500,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8500,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 35M10NS, 35M10NG",active,L-006
+6119-8500,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 35M10NS, 35M10NG",active,L-006
+6119-8500,SEI-6119,83209951,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8500,SEI-6119,83369091,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369099, 83369091",active,L-006
+6119-8500,SEI-6119,83369099,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369099, 83369091",active,L-006
+6119-8500,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8500,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8506,SEI-6119,310T16ANG,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8506,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8506,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8506,SEI-6119,83209951,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8506,SEI-6119,83369091,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8506,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8506,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8510,SEI-6119,340T06ANG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 340T06ANS, 340T06ANG",active,L-006
+6119-8510,SEI-6119,340T06ANS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 340T06ANS, 340T06ANG",active,L-006
+6119-8510,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8510,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 35M10NS, 35M10NG",active,L-006
+6119-8510,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 35M10NS, 35M10NG",active,L-006
+6119-8510,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8510,SEI-6119,83071781,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83071781, 83071782",active,L-006
+6119-8510,SEI-6119,83071782,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83071781, 83071782",active,L-006
+6119-8510,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8510,SEI-6119,83369491,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369499, 83369491",active,L-006
+6119-8510,SEI-6119,83369499,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369499, 83369491",active,L-006
+6119-8510,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8510,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8510,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8520,SEI-6119,310T16ANG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T16ANS, 310T16ANG",active,L-006
+6119-8520,SEI-6119,310T16ANS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T16ANS, 310T16ANG",active,L-006
+6119-8520,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8520,SEI-6119,35M10NG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 35M10NS, 35M10NG",active,L-006
+6119-8520,SEI-6119,35M10NS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 35M10NS, 35M10NG",active,L-006
+6119-8520,SEI-6119,83109100,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8520,SEI-6119,83209951,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8520,SEI-6119,83369281,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369289, 83369281",active,L-006
+6119-8520,SEI-6119,83369289,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83369289, 83369281",active,L-006
+6119-8520,SEI-6119,884614,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8520,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8530,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8530,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8530,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8530,SEI-6119,40M16NG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 40M16NS, 40M16NG",active,L-006
+6119-8530,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 40M16NS, 40M16NG",active,L-006
+6119-8530,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8530,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8530,SEI-6119,83368901,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83368909, 83368901",active,L-006
+6119-8530,SEI-6119,83368909,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83368909, 83368901",active,L-006
+6119-8530,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8530,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8530,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-006
+6119-8540,SEI-6119,320W10GN00,direct_drop_in,verified_oem,SRC-040,"p.125, printed 320W10GN",active,L-004
+6119-8540,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.125,active,L-004
+6119-8540,SEI-6119,40M26NG,direct_drop_in,verified_oem,SRC-040,"p.125. One of 40M26NS, 40M26NG",active,L-006
+6119-8540,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,"p.125. One of 40M26NS, 40M26NG",active,L-006
+6119-8540,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8540,SEI-6119,83070943,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83070943, 83070945",active,L-006
+6119-8540,SEI-6119,83070945,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83070943, 83070945",active,L-006
+6119-8540,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8540,SEI-6119,83339131,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83339139, 83339131",active,L-006
+6119-8540,SEI-6119,83339139,direct_drop_in,verified_oem,SRC-040,"p.126. One of 83339139, 83339131",active,L-006
+6119-8540,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.126,active,L-006
+6119-8540,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-004
+6119-8540,SEI-6119,EC3160B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-004
+6119-8540,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.125,active,L-004
+6119-8550,SEI-6119,305W12GN,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8550,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8550,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8550,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8550,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8550,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8550,SEI-6119,89998700,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8550,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8550,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-855A,SEI-6119,305W12GM01,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-855A,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-855A,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-855A,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-855A,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-855A,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-855A,SEI-6119,89998700,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-855A,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-855A,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-855B,SEI-6119,305W12GM02,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-855B,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-855B,SEI-6119,40M26NG,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-855B,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-855B,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-855B,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-855B,SEI-6119,89998700,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-855B,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-855B,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8560,SEI-6119,310W28GN,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8560,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8560,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8560,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8560,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8560,SEI-6119,83337639,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8560,SEI-6119,86099851,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8560,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8560,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8560,SEI-6119,EZ2890N,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8560,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8570,SEI-6119,310T32ACS,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8570,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8570,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8570,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8570,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8570,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8570,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8570,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8580,SEI-6119,310W28GN,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8580,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8580,SEI-6119,40M26NG,direct_drop_in,verified_oem,SRC-040,"p.127. One of 40M26NS, 40M26NG",active,L-006
+6119-8580,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,"p.127. One of 40M26NS, 40M26NG",active,L-006
+6119-8580,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8580,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8580,SEI-6119,83337501,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83337509, 83337501",active,L-006
+6119-8580,SEI-6119,83337509,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83337509, 83337501",active,L-006
+6119-8580,SEI-6119,86099851,direct_drop_in,verified_oem,SRC-040,"p.128. One of 86099851, 86099852",active,L-006
+6119-8580,SEI-6119,86099852,direct_drop_in,verified_oem,SRC-040,"p.128. One of 86099851, 86099852",active,L-006
+6119-8580,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8580,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8580,SEI-6119,EZ2890N,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8580,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8590,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,"p.127. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8590,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,"p.127. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8590,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8590,SEI-6119,40M26NG,direct_drop_in,verified_oem,SRC-040,"p.127. One of 40M26NS, 40M26NG",active,L-006
+6119-8590,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,"p.127. One of 40M26NS, 40M26NG",active,L-006
+6119-8590,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8590,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8590,SEI-6119,83368651,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83368659, 83368651",active,L-006
+6119-8590,SEI-6119,83368659,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83368659, 83368651",active,L-006
+6119-8590,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8590,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8590,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8600,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,"p.127. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8600,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,"p.127. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8600,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8600,SEI-6119,40M26NG,direct_drop_in,verified_oem,SRC-040,"p.127. One of 40M26NS, 40M26NG",active,L-006
+6119-8600,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,"p.127. One of 40M26NS, 40M26NG",active,L-006
+6119-8600,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8600,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8600,SEI-6119,83368631,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83368639, 83368631",active,L-006
+6119-8600,SEI-6119,83368639,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83368639, 83368631",active,L-006
+6119-8600,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8600,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8600,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8610,SEI-6119,310T18ANG,direct_drop_in,verified_oem,SRC-040,"p.127. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8610,SEI-6119,310T18ANS,direct_drop_in,verified_oem,SRC-040,"p.127. One of 310T18ANS, 310T18ANG",active,L-006
+6119-8610,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8610,SEI-6119,40M26NG,direct_drop_in,verified_oem,SRC-040,"p.127. One of 40M26NS, 40M26NG",active,L-006
+6119-8610,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,"p.127. One of 40M26NS, 40M26NG",active,L-006
+6119-8610,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8610,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8610,SEI-6119,83368601,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83368609, 83368601",active,L-006
+6119-8610,SEI-6119,83368609,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83368609, 83368601",active,L-006
+6119-8610,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8610,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8610,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8620,SEI-6119,310W32GC,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8620,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8620,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8620,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8620,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8620,SEI-6119,83337431,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83337439, 83337431",active,L-006
+6119-8620,SEI-6119,83337439,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83337439, 83337431",active,L-006
+6119-8620,SEI-6119,86099851,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8620,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8620,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8620,SEI-6119,EZ2890Z,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8620,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8630,SEI-6119,340W18GN,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8630,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8630,SEI-6119,40M26NG,direct_drop_in,verified_oem,SRC-040,"p.127. One of 40M26NS, 40M26NG",active,L-006
+6119-8630,SEI-6119,40M26NS,direct_drop_in,verified_oem,SRC-040,"p.127. One of 40M26NS, 40M26NG",active,L-006
+6119-8630,SEI-6119,81330162,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8630,SEI-6119,83071524,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83071524, 83071525, 83071526",active,L-006
+6119-8630,SEI-6119,83071525,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83071524, 83071525, 83071526",active,L-006
+6119-8630,SEI-6119,83071526,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83071524, 83071525, 83071526",active,L-006
+6119-8630,SEI-6119,83108945,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8630,SEI-6119,83337271,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83337279, 83337271",active,L-006
+6119-8630,SEI-6119,83337279,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83337279, 83337271",active,L-006
+6119-8630,SEI-6119,86099801,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8630,SEI-6119,884611,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-8630,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8630,SEI-6119,EZ3190B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-8630,SEI-6119,FH2980B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-9410,SEI-6119,320T04ANS,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-9410,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-9410,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-9410,SEI-6119,83021993,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-9410,SEI-6119,83209921,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-9410,SEI-6119,884614,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-9410,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-9420,SEI-6119,320T08ANS,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-9420,SEI-6119,354615,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-9420,SEI-6119,40M16NS,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006
+6119-9420,SEI-6119,83021974,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83021974, 83021975, 83021976, 83021977",active,L-006
+6119-9420,SEI-6119,83021975,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83021974, 83021975, 83021976, 83021977",active,L-006
+6119-9420,SEI-6119,83021976,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83021974, 83021975, 83021976, 83021977",active,L-006
+6119-9420,SEI-6119,83021977,direct_drop_in,verified_oem,SRC-040,"p.128. One of 83021974, 83021975, 83021976, 83021977",active,L-006
+6119-9420,SEI-6119,83209921,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-9420,SEI-6119,884614,direct_drop_in,verified_oem,SRC-040,p.128,active,L-006
+6119-9420,SEI-6119,DJ0060B,direct_drop_in,verified_oem,SRC-040,p.127,active,L-006

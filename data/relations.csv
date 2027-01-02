@@ -1,0 +1,14 @@
+movement_id,related_to,relation,source_id,confidence,note,status,batch
+DG-2813,MIY-8215,based_on,SET-A,web_research,,active,L-000
+DG-3804,DG-2813,based_on,SET-A,web_research,,active,L-000
+DG-3804B,DG-2813,based_on,SET-A,web_research,,active,L-000
+HKPT-PT5000,ETA-2824-2,clone_of,SET-A,web_research,,active,L-000
+SEI-6139A,SEI-6106A,base_calibre,GEM-LOG,unverified,"6139A service manual, reported second-hand",active,L-000
+SEI-7005,SEI-7002,shares_parts,SET-C,unverified,"almost identical, per seller or forum",active,L-000
+SEI-7006,SEI-7002,shares_parts,SET-C,unverified,"almost identical, per seller or forum",active,L-000
+SEI-7009,SEI-7002,shares_parts,SET-C,unverified,"almost identical, per seller or forum",active,L-000
+SEL-SW200-1,ETA-2824-2,clone_of,SET-A,web_research,,active,L-000
+SEL-SW300-1,ETA-2892-2,clone_of,SET-A,web_research,,active,L-000
+SG-ST2130,ETA-2824-2,clone_of,SET-A,web_research,,active,L-000
+SG-ST3600,ETA-6497-1,clone_of,SET-A,web_research,,active,L-000
+SOP-A10-2,Seiko 4L25 (no record),licensed_from,SET-A,web_research,,active,L-000

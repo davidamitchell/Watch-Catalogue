@@ -1,0 +1,124 @@
+source_id,source_name,source_type,url_or_location,date_accessed,notes
+CHAT-NZ,NZ price and ST verification chats,chat_research,"private, first load",2026-07-27,Rough estimates
+CHAT-ST,ST3600 / ST2130 listing verification,chat_research,"private, first load",2026-07-27,"Sea-Gull official, Caliber Corner, 17jewels.info"
+GEM-CAL,Original Calibers tab of this workbook,project_doc,this workbook (backup 2026-12-31),2026-12-31,No per-value source was recorded
+GEM-LOG,"Seiko DB notes and DISCOVERY_LOG (lift angle, 6139A base)",project_doc,"private, first load",2026-12-31,Not independently checked
+GEM-PARTS,Original Parts tab of this workbook,project_doc,this workbook (backup 2026-12-31),2026-12-31,No per-value source was recorded; some are named in Parts.notes
+SET-A,movement-dataset.md (20 aftermarket movements),project_doc,"private, first load",2026-07-27,Web research; URLs not all verifiable
+SET-C,Popular movements 1960-1975 research,chat_research,"private, first load",2026-12-31,Search snippets and seller listings
+SRC-001,Seiko 6119A/B/C Technical Guides & Parts Catalogs,factory_pdf,https://myretrowatches.co.uk/seiko-data-sheets/ ; https://www.emmywatch.com/db/,2026-12-31,Covers several documents. New rows cite SRC-038 to SRC-044 instead. Kept because the 49 initial fits cite it. Only the 6106A and part of the 1978 casing list were saved in Sources/; the 6119A extract was not.
+SRC-002,Jules Borel Legacy Database,web_database,http://cgi.julesborel.com,2026-12-28,Cross-reference database for Seiko calibers and OEM part numbers
+SRC-003,Cousins UK & Boley Technical Databases,web_database,https://www.cousinsuk.com / https://www.boley.de/en,2026-12-28,Movement dimensions and Swiss aftermarket mainspring equivalents (Generale Ressorts)
+SRC-004,Klein Vintage Watch / Seiko Case & Crystal Specs,specialist_catalog,https://kleinvintagewatch.com,2026-12-28,Case lists for crystal 320W10GN00. The pages give no mm; the heights in Parts come from SRC-045 and SRC-046. New rows cite SRC-049 or SRC-050 instead.
+SRC-005,ETA SA: Where we are,web_database,https://www.eta.ch/en/enterprise/where-we-are,2027-01-01,Maker's own web page. Names no calibre.
+SRC-006,Sea-Gull: About us,web_database,https://en.seagullwatch.com/pages/about-us,2027-01-01,Maker's own web page. Names no ST3600. Checked from a stored copy dated 2026-12-31.
+SRC-007,17jewels.info: AS maker page,web_database,https://17jewels.info/movements/a/as/,2027-01-01,
+SRC-008,Chinese Watch Wiki: Guangzhou Five Goat Watch Company,web_database,https://chinesewatchwiki.net/Guangzhou_Five_Goat_Watch_Company,2027-01-01,
+SRC-009,SJX: Citizen Calibre 0200,web_database,https://watchesbysjx.com/2021/03/citizen-calibre-0200-movement.html,2027-01-01,
+SRC-010,17jewels.info: ETA 2824-2,web_database,https://17jewels.info/movements/e/eta/eta-2824-2/,2027-01-01,
+SRC-011,Grail Watch Reference: ETA 2824-2,web_database,https://reference.grail-watch.com/movement/eta-2824-2/,2027-01-01,
+SRC-012,Wikipedia: ETA SA,web_database,https://en.wikipedia.org/wiki/ETA_SA,2027-01-01,
+SRC-013,Caliber Corner: ETA 2824-2,web_database,https://calibercorner.com/eta-caliber-2824-2/,2027-01-01,
+SRC-014,Charlie Paris magazine: ETA 2824-2,web_database,https://charlie-paris.com/en/blogs/magazine/mouvement-eta-2824-2-automatique,2027-01-01,
+SRC-015,Teddy Baldassarre: ETA 2824,web_database,https://teddybaldassarre.com/blogs/watches/eta-2824,2027-01-01,
+SRC-016,Monochrome: History of the ETA 2824,web_database,https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/,2027-01-01,
+SRC-017,"Worn & Wound: Caliber Spec, ETA 2824",web_database,https://wornandwound.com/caliber-spec-eta-2824-automatic-people/,2027-01-01,
+SRC-018,17jewels.info: Sea-Gull ST3600,web_database,https://17jewels.info/movements/s/sea-gull/sea-gull-st3600/,2027-01-01,
+SRC-019,Grail Watch Reference: ST36,web_database,https://reference.grail-watch.com/movement/st36/,2027-01-01,
+SRC-020,Caliber Corner: Seagull TY3600,web_database,https://calibercorner.com/seagull-caliber-ty3600/,2027-01-01,
+SRC-021,Ranfft: ST-3600,web_database,https://ranfft.org/caliber/13667-ST-3600,2027-01-01,
+SRC-022,seagull1963.com: Seagull ST36 movement,web_database,https://seagull1963.com/blogs/blog/discovering-the-seagull-st36-movement,2027-01-01,
+SRC-023,Ranfft: AS 1687,web_database,https://ranfft.org/caliber/784-AS-1687,2027-01-01,
+SRC-024,EmmyWatch: A. Schild 1687,web_database,https://www.emmywatch.com/db/movement/a_schild--1687/,2027-01-01,"Describes a 6.75 x 7.75 ligne movement, not the 11.5 ligne one on Ranfft."
+SRC-025,Relojes Especiales forum: Zodiac AS 1687/1688 family,web_database,https://relojes-especiales.com/threads/familia-zodiac-as-1687-1688.187794/,2027-01-01,"Forum post, in Spanish."
+SRC-026,Chrono24 listing: Zodiac ref. 722-921,web_database,https://www.chrono24.com/zodiac/automatic-swiss-ref-722-921--silver-crosshair-whirlpool-dial--textured-bezel--cal-70-72--1960s--id50426864.htm,2027-01-01,Seller listing; likely to vanish. Page not saved.
+SRC-027,17jewels.info: ETA 2783,web_database,https://17jewels.info/movements/e/eta/eta-2783/,2027-01-01,
+SRC-028,Watch Movements Archive: ETA 2783,web_database,https://watch-movements-archive.com/watch-movement/eta-2783/,2027-01-01,
+SRC-029,Watchmender: Garrard Automatic 25,web_database,https://watchmender.wordpress.com/2019/07/20/garrard-automatic-25-eta-2783/,2027-01-01,
+SRC-030,Grail Watch Reference: ETA 2750 family,web_database,https://reference.grail-watch.com/family/eta-2750/,2027-01-01,Checker found this page contradicts itself on ETA 2783 features; only the family years are used.
+SRC-031,Ranfft: ETA 2783-F6,web_database,https://ranfft.org/caliber/4166-ETA-2783-F6,2027-01-01,
+SRC-032,Caliber Corner: ETA 2700 series,web_database,https://calibercorner.com/eta-2700-series/,2027-01-01,
+SRC-033,The Watch Spot: Doxa SUB 300T Sharkhunter,web_database,https://thewatchspotblog.com/doxa-sub-300t-sharkhunter-eta-cal-2783/,2027-01-01,
+SRC-034,Nivada Grenchen: vintage Swiss watches,web_database,https://nivadagrenchenofficial.com/blogs/news/vintage-swiss-watches-nivada-grenchen-timeless-excellence,2027-01-01,
+SRC-035,"Citizen press release, 4 March 2021",web_database,https://www.citizenwatch-global.com/news/2021/20210304-5/index.html,2027-01-01,Maker's own press release.
+SRC-036,Citizen Design: NC1000-51E,web_database,https://www.design.citizenwatch-global.com/en/product/watch/NC1000-51E,2027-01-01,Maker's own web page.
+SRC-037,Caliber Corner: Citizen 0200,web_database,https://calibercorner.com/citizen-caliber-0200/,2027-01-01,
+SRC-038,Seiko 6119A Movement Parts (EmmyWatch copy),factory_pdf,https://www.emmywatch.com/wp-content/plugins/watchsearch/inc/documents/seiko--6119a--movement_parts.pdf,2026-12-31,Read from page images 2027-01-01.
+SRC-039,Seiko 6106A Movement Parts (EmmyWatch copy),factory_pdf,https://www.emmywatch.com/wp-content/plugins/watchsearch/inc/documents/seiko--6106a--movement_parts.pdf,2026-12-30,Read from page images 2027-01-01. Extract saved as SRC-001b.
+SRC-040,"Seiko Casing Parts List 1978 Overseas, 6105 to 9119 (My Retro Watches copy)",factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2023/10/Seiko-Casing-Parts-List-1978-overseas-6105-to-9119-reduced.pdf,2026-12-30,"Calibre 6119 (printed pages 119 to 128) read from page images 2027-01-01. Case numbers and bezels are on facing pages, matched by row. The saved extract SRC-001c stops before 6119."
+SRC-041,Seiko Casing Parts List 1978 Overseas (Scribd copy),factory_pdf,https://www.scribd.com/document/650986150/Seiko-Casing-Parts-List-1978-Overseas-6105-to-9119-Reduced,2026-12-31,"Same document as SRC-040, so the two count as one source. Not opened."
+SRC-042,My Retro Watches: Seiko data sheets index,web_database,https://myretrowatches.co.uk/seiko-data-sheets/,2026-12-31,"Index page with downloads for 6119B/C, 6105B, 6106B/C, 6117B, 6118A, 6138B, 6139B, 63xx and 7S26A/C. Downloads not opened."
+SRC-043,Seiko 6106A Technical Guide (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Seiko-6106A_2-Technical-Guide.pdf,2026-12-31,Not opened.
+SRC-044,Seiko 6139A Service Manual (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2020/09/6139A.pdf,2026-12-31,"Reported to name 6106A as the basic calibre. Seen as a search result, not opened."
+SRC-045,Wrist Sushi: 320W10GN crystal measurements,bench_measurement,https://wristsushi.proboards.com/thread/9966/original-crystal-specs-mystery-unraveled,2026-12-31,"Micrometer heights of 20 unused crystals, types 1 to 4. Seen as a search result, not opened."
+SRC-046,Renou Watch Co.: 320W10GN00 Type 3 crystal,specialist_catalog,https://renouwatchco.com/products/seiko-320w10gn00-type-3-crystal,2026-12-31,"32 mm outer diameter. Seen as a search result, not opened."
+SRC-047,WatchGuy: lift angle table,web_database,https://watchguy.co.uk/cgi-bin/lift_angles,2026-12-31,"Opened 2027-01-01. 54.5 for 6105, 6105B, 6106, 6106C, 6117, 6117A, 6117B, 6119, 6119C, 6138, 6139, 6139A, 6139B. No row for 6106A or 6119A."
+SRC-048,Boley: case parts 6119-8123,specialist_catalog,https://www.boley.de/en/case-parts/seiko/12530.6119-8123,2026-12-31,"Would not open. The search result shows the crystal code cut short, 320W10GN."
+SRC-049,Klein Vintage Watch: 320W10GN00 Type III,specialist_catalog,https://kleinvintagewatch.com/crystals/320w10gn00-type-iii,2026-12-30,Case list only; the page gives no mm. Extract saved as SRC-004.
+SRC-050,Klein Vintage Watch: 320W10GN00 Type I,specialist_catalog,https://kleinvintagewatch.com/crystals/320w10gn00-type-i,2026-12-30,Case list only; the page gives no mm. Extract saved as SRC-004.
+SRC-051,Ranfft: ETA 2472,web_database,https://ranfft.org/caliber/view?id=4048,2027-01-01,
+SRC-052,Ranfft: ETA 2879,web_database,https://ranfft.org/caliber/4219-ETA-2879,2027-01-01,
+SRC-053,Ranfft: ETA 2892,web_database,https://ranfft.org/caliber/4232-ETA-2892,2027-01-01,
+SRC-054,Ranfft: ETA 2788,web_database,https://ranfft.org/caliber/4167-ETA-2788,2027-01-01,
+SRC-055,Caliber Corner: Poljot 3133,web_database,https://calibercorner.com/?p=6577,2027-01-01,
+SRC-056,Ranfft: AS 1700,web_database,https://ranfft.org/caliber/796-AS-1700,2027-01-01,
+SRC-057,Seiko NH35A manual (hosted copy),factory_pdf,https://irp.cdn-website.com/18c7541b/files/uploaded/MANUALE%20SEIKO%20NH35.pdf,2027-01-01,Cover and drawings read from the page images.
+SRC-058,Hands-On: NH35 dimensions,specialist_catalog,https://www.handson.watch/guides/nh35-dimensions,2027-01-01,
+SRC-059,SH Watch Manufacturer: Miyota 9015,specialist_catalog,https://shwatchmanufacturer.com/movements/miyota-9015/,2027-01-01,"Quotes Miyota's casing drawing, SRC-067."
+SRC-060,Sellita SW200-1 technical document (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Selita-SW200-1_DOC_FULL.pdf,2027-01-01,Drawings read from the page images.
+SRC-061,ETA 2824-2 technical sheets (hosted copy),factory_pdf,https://www.javiergutierrezchamorro.com/wp-content/uploads/2022/07/tandorio_62mas_eta_2824-2_especificaciones_tecnicas.pdf,2027-01-01,
+SRC-062,Ranfft: ETA 2824-2,web_database,https://ranfft.org/caliber/4187-ETA-2824-2,2027-01-01,
+SRC-063,Ranfft: Seagull ST2130,web_database,https://ranfft.org/caliber/12557-Seagull-ST2130,2027-01-01,"25.94 mm, 4.80 mm, 28 jewels"
+SRC-064,17jewels: Sea-Gull ST2130,bench_measurement,https://17jewels.info/movements/s/sea-gull/sea-gull-st2130/,2027-01-01,
+SRC-065,Caliber Corner: Seagull TY2130 / ST2130,web_database,https://calibercorner.com/seagull-caliber-ty2130/,2027-01-01,"26 mm, 4.6 mm"
+SRC-066,Perrin: Chinese automatic DG3804B,specialist_catalog,https://perrinwatchparts.com/en-us/products/chinese_automatic_watch_movement_dg3804b,2027-01-01,"26.00 mm, 5.85 mm, hands 200/152/100/17 (24 hour, hour, minute, second). Names no maker"
+SRC-067,Miyota 9015 drawings,factory_pdf,https://miyotamovement.com/jp/uploads/product/product_jxg3YfTkeaItW9GpuM.pdf,2027-01-01,Images only. Read from the page images.
+SRC-068,Seiko 6105A parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2021/12/Seiko-6105A-Parts-List.pdf,2027-01-01,Read from page images
+SRC-069,Seiko 6105B parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Seiko-6105B-Parts-List.pdf,2027-01-01,Read from page images
+SRC-070,Seiko 6106B parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Seiko-6106B-Parts-List.pdf,2027-01-01,Read from page images
+SRC-071,Seiko 6106C parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Seiko-6106C-Parts-List.pdf,2027-01-01,Read from page images
+SRC-072,Seiko 6117A parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Seiko-6117A-Parts-List.pdf,2027-01-01,Read from page images
+SRC-073,Seiko 6117B parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Seiko-6117B-Parts-List.pdf,2027-01-01,Read from page images
+SRC-074,Seiko 6118A parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Seiko-6118A-Parta-List.pdf,2027-01-01,Read from page images
+SRC-075,Seiko 6119B parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Seiko-6119B-Parts-List.pdf,2027-01-01,Read from page images
+SRC-076,Seiko 6119C parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2021/11/Seiko-6119C-Parts-List.pdf,2027-01-01,Read from page images
+SRC-077,Seiko 6138B parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Seiko-6138B-Parts-List.pdf,2027-01-01,Read from page images
+SRC-078,Seiko 6139A technical guide (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Seiko-6139A-Technical-Guide.pdf,2027-01-01,Read from page images
+SRC-079,Seiko 6139B parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2020/09/6139B-Seiko-Parts-List.pdf,2027-01-01,Read from page images
+SRC-080,Seiko 6306A technical guide (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Seiko-6306A-Technical-Guide.pdf,2027-01-01,Read from page images; prints no part numbers except screws
+SRC-081,Seiko 6308A parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Seiko-6308A-Parts-List.pdf,2027-01-01,Read from page images
+SRC-082,Seiko 6309A parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2020/03/6309A.pdf,2027-01-01,Read from page images
+SRC-083,Seiko 6309B parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/03/Seiko-6309B-Parts-List.pdf,2027-01-01,Read from page images
+SRC-084,Seiko 6319A parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/03/Seiko-6319A-Parts-List.pdf,2027-01-01,Read from page images
+SRC-085,Seiko 6347A technical guide (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/03/Seiko-6347A-Technical-Guide.pdf,2027-01-01,Read from page images
+SRC-086,Seiko 6349A parts list (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/03/Seiko-6349A-Parts-List.pdf,2027-01-01,Read from page images
+SRC-087,Seiko 7009A service manual (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2021/11/SEIKO-7009A-SERVICE-MANUAL.pdf,2027-01-01,Read from page images
+SRC-088,Seiko 7S26A technical guide (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2022/05/Seiko-7S26A_7S36A-Technical-Guide.pdf,2027-01-01,Read from page images
+SRC-089,Seiko 7S26C technical guide (My Retro Watches copy),factory_pdf,https://myretrowatches.co.uk/wp-content/uploads/2020/09/7S26C_36C.pdf,2027-01-01,Read from page images
+SRC-090,Sea-Gull ST3600 key drawing (China Watch Company copy),factory_pdf,https://www.chinawatchcompany.com/product-page/seagull-st36-mechanical-movement,2027-01-01,The fifth product picture. Names ST3600. The shop is not the maker.
+SRC-091,Miyota 8215 drawings,factory_pdf,https://miyotamovement.com/uploads/product/product_LGuS8EY5DX03RiBaJH.pdf,2027-01-01,
+SRC-092,Miyota 8215 specification sheet,factory_pdf,https://miyotamovement.com/uploads/product/product_8jT5DEdzRXAsaSN2Bu.pdf,2027-01-01,
+SRC-093,Miyota 82S0 drawings,factory_pdf,https://miyotamovement.com/uploads/product/product_fLUnS0DTbqcoxth1Vw.pdf,2027-01-01,
+SRC-094,Miyota 82S0 specification sheet,factory_pdf,https://miyotamovement.com/uploads/product/product_mCGlRLBZIOVron80fp.pdf,2027-01-01,
+SRC-095,Jewelers Supplies: DG2813,specialist_catalog,http://www.jewelerssupplies.com/DG-2813.html,2027-01-01,
+SRC-096,Esslinger: DG2813,specialist_catalog,https://www.esslinger.com/chinese-mechanical-3-hand-watch-movement-dg2813-date-at-3-00-overall-height-7-5mm/,2027-01-01,
+SRC-097,Ranfft: China 2813,web_database,https://ranfft.org/caliber/1833-China-2813,2027-01-01,
+SRC-098,Cousins: DG3804B,specialist_catalog,https://www.cousinsuk.com/sku/details/chinese-movements1/ch3804bm?skuId=108469&productCategoryId=2911,2027-01-01,
+SRC-099,Time Connection: DG3804-B,specialist_catalog,https://www.timeconnectioninc.com/products/china-dg3804-b-automatic-movement,2027-01-01,
+SRC-100,ETA 2892-2 technical communication (hosted copy),factory_pdf,https://mccawcompany.com/wp-content/uploads/2020/04/eta_2892-2.pdf,2027-01-01,
+SRC-101,ETA 2892A2 manufacturing information (hosted copy),factory_pdf,https://www.uhrenwerkzeuge24.de/media/import/howto/0955bpde.pdf,2027-01-01,
+SRC-102,ETA 6497-1 / 6498-1 technical communication (hosted copy),factory_pdf,https://mccawcompany.com/wp-content/uploads/2020/04/eta_6497-1_6498-1.pdf,2027-01-01,
+SRC-103,ETA 6497-1 / 6498-1 manufacturing information (hosted copy),factory_pdf,https://atelierhorlogerie.com/wp-content/uploads/2013/04/eta6497manufacture.pdf,2027-01-01,
+SRC-104,"ETA 7750 to 7765 technical communication, 2003 (hosted copy)",factory_pdf,https://mccawcompany.com/wp-content/uploads/2020/04/eta_7750-7765.pdf,2027-01-01,
+SRC-105,ETA 7750 / 7760 manufacturing information (Scribd copy),factory_pdf,https://www.scribd.com/document/599668650/ETA-7750-7760-IH-7750-FDE-292318-06,2027-01-01,
+SRC-106,"ETA 7750 technical communication, 2022 (Cousins copy)",factory_pdf,https://www.cousinsuk.com/pdf/products/9880_eta7750_2022.pdf,2027-01-01,
+SRC-107,Ranfft: ETA 2892-2,web_database,https://ranfft.org/caliber/4228-ETA-2892-2,2027-01-01,
+SRC-108,Caliber Corner: HKPT PT5000,web_database,https://calibercorner.com/hk-precision-technology-caliber-pt5000/,2027-01-01,
+SRC-109,Forge & Crown: DG3804,web_database,https://forgeandcrown.com/blogs/reference-library/dg3804-gmt-movement-technical-specifications-compatibility-performance-guide,2027-01-01,A watch builder's article. Gives every size as approximate.
+SRC-110,"Seiko NH36A specification, version 3, 2017 (hosted copy)",factory_pdf,https://cdn.shopify.com/s/files/1/0452/7492/3158/files/NH36_SS.pdf,2027-01-01,The 2011 issue at gleave.london gives the same sizes.
+SRC-111,"Sellita SW300-1 technical documentation, revision 08, 2024 (Cousins copy)",factory_pdf,https://www.cousinsuk.com/pdf/products/9292_doctec_sw300-1_8.pdf,2027-01-01,
+SRC-112,"Cousins: Sellita SW300-1 stem, part 401",specialist_catalog,https://www.cousinsuk.com/sku/details/sellita-sw300-sw3001/3813/sellita-sw300-sw3001-parts-list/10844/sw3001401?skuId=4742932,2027-01-01,
+SRC-113,Boley: Sellita 300-1,specialist_catalog,https://boley.de/en/caliber/watchmovements/300-1/12254.sellita,2027-01-01,"Names the calibre 300-1, not SW300-1."
+SRC-114,Kayleca: Soprod A10-2,specialist_catalog,http://www.kayleca.com/index.php?route=product/product&product_id=572,2027-01-01,
+SRC-115,Grail Watch Reference: Soprod A10 family,web_database,https://reference.grail-watch.com/family/soprod-a10/amp/,2027-01-01,
+SRC-116,Sea-Gull: TY2500 / ST2500 product page,web_database,https://en.seagullwatch.com/products/open-heart-flywheel-movement-ty2500-st2500,2027-01-01,Maker's own web page. Gives every size as approximate.
