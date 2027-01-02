@@ -2,9 +2,9 @@
 
 ## Purpose
 
-This repository is a curated catalogue of watch movements, with their measurements and history, and the cases and parts that fit them. The catalogue is the CSV files in `data/`, and this repository is the only place it is edited. The Google workbook it came from is frozen.
+This repository is a curated catalogue of watch movements, with their measurements and history, and the cases and parts that fit them. The catalogue is the CSV files in `data/`, and this repository is the only place it is edited.
 
-Write repository text as plain statements about the work. Leave out who asked for or said something, and filler. Commit messages and pull request text carry no links to AI chats or sessions, and no AI co-author lines.
+Write repository text as plain statements about the work. Leave out personal information, chat history, who asked for or said something, and filler. Reasons for a decision go in an ADR, and each ADR must make sense to someone who opens only that file. Commit messages and pull request text carry no links to AI chats or sessions, and no AI co-author lines.
 
 ---
 
@@ -21,6 +21,8 @@ Write repository text as plain statements about the work. Leave out who asked fo
 - Nobody checks their own research. Measurements, fits and anything that could lead to a wrong purchase have every source opened by someone else.
 - Data changes only through a pull request, with one batch number and one line in `CHANGELOG.md`. A batch needs no entry in `PROGRESS.md` or `learnings.md`. Never commit `build/`.
 - The repository is public. Link to documents; do not commit them. No links to private chats or files, and nothing personal: not what anyone owns, paid or is looking for.
+
+Each fact about the catalogue lives in one place. Other files point to it.
 
 [`docs/loading.md`](../docs/loading.md) is the path researched data takes, with what each word means. Incoming research goes in `research/<backlog item>/`.
 

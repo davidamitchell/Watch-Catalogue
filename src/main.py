@@ -1,6 +1,7 @@
-"""Format, check and build the catalogue tables.
+"""Format, check, build and look up the catalogue tables.
 
 python -m src.main format|check|build [--data DIR] [--out DIR]
+python -m src.main lookup MOVEMENT_ID | --part PART_NUMBER [--data DIR]
 """
 
 import argparse
@@ -34,6 +35,7 @@ VOCABULARY_COLUMNS = (
     "link_status",
     "state",
     "topic",
+    "stock",
 )
 
 
@@ -47,6 +49,8 @@ SCHEMA = load_yaml("schema.yaml")
 VOCABULARY = load_yaml("vocabulary.yaml")
 WORDS: dict[str, list[str]] = VOCABULARY["words"]
 FIELDS: dict[str, str] = VOCABULARY["fields"]
+WATCH_FIELDS: dict[str, str] = VOCABULARY["watch_fields"]
+CLAIMS = {"facts": ("movement_id", FIELDS), "watch_facts": ("watch_id", WATCH_FIELDS)}
 
 
 def read(path: Path) -> tuple[list[str], list[list[str]]]:
@@ -123,8 +127,8 @@ def check_words(tables: Tables) -> list[str]:
                     errors.append(f"{name}: {column} {row[column]!r} is not an allowed word")
             if row.get("status") == "disputed" and name not in ("compatibility", "case_parts"):
                 errors.append(f"{name}: status 'disputed' is for fits only")
-            if name == "facts" and row["field"] not in FIELDS:
-                errors.append(f"facts: field {row['field']!r} is not an allowed word")
+            if name in CLAIMS and row["field"] not in CLAIMS[name][1]:
+                errors.append(f"{name}: field {row['field']!r} is not an allowed word")
     return errors
 
 
@@ -134,6 +138,7 @@ def check_references(tables: Tables) -> list[str]:
     movements = {r["movement_id"] for r in tables["movements"]}
     parts = {r["part_number"] for r in tables["parts"]}
     families = {r["family"] for r in tables["movements"] if r["family"]}
+    watches = {r["watch_id"] for r in tables["watches"]}
     known = {"movement_id": movements, "part_number": parts}
     for name, rows in tables.items():
         for row in rows:
@@ -145,8 +150,19 @@ def check_references(tables: Tables) -> list[str]:
                     if s not in sources
                 ]
             for column, ids in known.items():
-                if column in row and name not in ("movements", "parts") and row[column] not in ids:
+                # A seller's part number is recorded as printed, and may have no row in parts.
+                if name in ("movements", "parts") or (name, column) == (
+                    "part_offers",
+                    "part_number",
+                ):
+                    continue
+                if column in row and row[column] not in ids:
                     errors.append(f"{name}: {column} {row[column]!r} does not exist")
+            if name == "watch_facts":
+                if row["watch_id"] not in watches:
+                    errors.append(f"watch_facts: watch_id {row['watch_id']!r} does not exist")
+                if row["field"] == "movement" and row["value"] not in movements:
+                    errors.append(f"watch_facts: movement {row['value']!r} does not exist")
             if name == "history" and row["movement_id_or_family"] not in movements | families:
                 errors.append(f"history: {row['movement_id_or_family']!r} is no movement or family")
             if name == "conflicts" and row["record_id"] not in movements | parts:
@@ -160,6 +176,10 @@ def check_shapes(tables: Tables) -> list[str]:
         for row in rows:
             if name == "movements" and not re.fullmatch(r"[A-Z]+-\S+", row["movement_id"]):
                 errors.append(f"movements: movement_id {row['movement_id']!r} is malformed")
+            if name == "watches" and not re.fullmatch(r"WT-\d{4}", row["watch_id"]):
+                errors.append(f"watches: watch_id {row['watch_id']!r} is malformed")
+            if name == "part_offers" and row["price"] and not NUMBER.fullmatch(row["price"]):
+                errors.append(f"part_offers: price {row['price']!r} is not a number")
             if name == "parts" and re.search(r"[.\s]", row["part_number"]):
                 errors.append(f"parts: part_number {row['part_number']!r} has a dot or a space")
             if name == "sources":
@@ -198,14 +218,15 @@ def fits_type(kind: str, value: str) -> bool:
 
 def check_claims(tables: Tables) -> list[str]:
     errors = []
-    for row in tables["facts"]:
-        if row["status"] != "active":
-            continue
-        where = f"facts: {row['movement_id']} {row['field']}"
-        if row["value"].strip().lower() in NO_CLAIM:
-            errors.append(f"{where}: {row['value']!r} is no claim")
-        elif row["field"] in FIELDS and not fits_type(FIELDS[row["field"]], row["value"]):
-            errors.append(f"{where}: {row['value']!r} is not a {FIELDS[row['field']]}")
+    for table, (key, fields) in CLAIMS.items():
+        for row in tables[table]:
+            if row["status"] != "active":
+                continue
+            where = f"{table}: {row[key]} {row['field']}"
+            if row["value"].strip().lower() in NO_CLAIM:
+                errors.append(f"{where}: {row['value']!r} is no claim")
+            elif row["field"] in fields and not fits_type(fields[row["field"]], row["value"]):
+                errors.append(f"{where}: {row['value']!r} is not a {fields[row['field']]}")
     types = {r["source_id"]: r["source_type"] for r in tables["sources"]}
     for name, rows in tables.items():
         for row in rows:
@@ -259,15 +280,14 @@ def check(data: Path) -> tuple[list[str], list[str]]:
 
 def notes(tables: Tables) -> list[str]:
     found = []
-    claims: dict[tuple[str, str, str], set[str]] = defaultdict(set)
-    for row in tables["facts"]:
-        if row["status"] == "active":
-            claims[row["movement_id"], row["field"], row["confidence"]].add(
-                comparable(row["value"])
-            )
-    found += [
-        f"claims disagree: {m} {f} ({c})" for (m, f, c), values in claims.items() if len(values) > 1
-    ]
+    for table, (key, _) in CLAIMS.items():
+        claims: dict[tuple[str, str, str], set[str]] = defaultdict(set)
+        for row in tables[table]:
+            if row["status"] == "active":
+                claims[row[key], row["field"], row["confidence"]].add(comparable(row["value"]))
+        found += [
+            f"claims disagree: {i} {f} ({c})" for (i, f, c), v in claims.items() if len(v) > 1
+        ]
     fits: dict[tuple[str, ...], set[str]] = defaultdict(set)
     for name in ("compatibility", "case_parts"):
         for row in tables[name]:
@@ -290,19 +310,21 @@ def comparable(value: str) -> str:
     return str(float(value)) if NUMBER.fullmatch(value) else value
 
 
-def build(tables: Tables) -> tuple[list[str], list[list[str]]]:
-    """One row per movement: for each field the strongest active claim, CONFLICT if those differ, else unknown."""
+def build(tables: Tables, table: str = "movements") -> tuple[list[str], list[list[str]]]:
+    """One row per movement or watch: each field's strongest active claim, CONFLICT or unknown."""
+    source = {"movements": "facts", "watches": "watch_facts"}[table]
+    key, fields = CLAIMS[source]
     claims: dict[tuple[str, str], list[Row]] = defaultdict(list)
-    for row in tables["facts"]:
+    for row in tables[source]:
         if row["status"] == "active":
-            claims[row["movement_id"], row["field"]].append(row)
+            claims[row[key], row["field"]].append(row)
     rank = {word: i for i, word in enumerate(WORDS["confidence"])}
-    identity = SCHEMA["movements"]["columns"]
+    identity = SCHEMA[table]["columns"]
     out = []
-    for movement in tables["movements"]:
-        cells = [movement[c] for c in identity]
-        for field in FIELDS:
-            found = claims.get((movement["movement_id"], field), [])
+    for item in tables[table]:
+        cells = [item[c] or "unknown" if table == "watches" else item[c] for c in identity]
+        for field in fields:
+            found = claims.get((item[key], field), [])
             if not found:
                 cells.append("unknown")
                 continue
@@ -310,15 +332,36 @@ def build(tables: Tables) -> tuple[list[str], list[list[str]]]:
             values = [c["value"] for c in found if rank[c["confidence"]] == best]
             cells.append(values[0] if len({comparable(v) for v in values}) == 1 else "CONFLICT")
         out.append(cells)
-    return identity + list(FIELDS), out
+    return identity + list(fields), out
+
+
+def lookup(tables: Tables, key: str, by_part: bool = False) -> tuple[list[str], list[list[str]]]:
+    """Parts recorded for a movement, or movements for a part. Withdrawn fits are left out."""
+    fit = ["fit_status", "confidence", "notes", "status"]
+    if by_part:
+        match, shown, about = "part_number", "movement_id", ["family"]
+        other = {r["movement_id"]: r for r in tables["movements"]}
+    else:
+        match, shown, about = "movement_id", "part_number", ["part_type", "description"]
+        other = {r["part_number"]: r for r in tables["parts"]}
+    rows = [
+        [r[shown]] + [other.get(r[shown], {}).get(c, "") for c in about] + [r[c] for c in fit]
+        for r in tables["compatibility"]
+        if r[match].casefold() == key.casefold() and r["status"] != "superseded"
+    ]
+    return [shown, *about, *fit], rows
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=["format", "check", "build"])
+    parser.add_argument("command", choices=["format", "check", "build", "lookup"])
+    parser.add_argument("key", nargs="?", help="movement_id, or part number with --part")
+    parser.add_argument("--part", action="store_true", help="look up the movements for a part")
     parser.add_argument("--data", type=Path, default=Path("data"))
     parser.add_argument("--out", type=Path, default=Path("build"))
     args = parser.parse_args(argv)
+    if (args.command == "lookup") != bool(args.key) or (args.part and args.command != "lookup"):
+        parser.error("lookup takes a movement_id or --part with a part number")
     csv.field_size_limit(10_000_000)
     if args.command != "check":
         tables, errors = load(args.data)
@@ -336,13 +379,23 @@ def main(argv: list[str] | None = None) -> int:
             header, rows = read(path)
             path.write_text(formatted(name, header, rows), encoding="utf-8", newline="")
         return 0
+    if args.command == "lookup":
+        header, rows = lookup(tables, args.key, args.part)
+        if not rows:
+            print("No matches")
+            return 0
+        writer = csv.writer(sys.stdout, lineterminator="\n")
+        writer.writerow(header)
+        writer.writerows(rows)
+        return 0
     if args.command == "build":
-        header, rows = build(tables)
         args.out.mkdir(parents=True, exist_ok=True)
-        with open(args.out / "movements.csv", "w", encoding="utf-8", newline="") as fh:
-            writer = csv.writer(fh, lineterminator="\n")
-            writer.writerow(header)
-            writer.writerows(rows)
+        for table in ("movements", "watches"):
+            header, rows = build(tables, table)
+            with open(args.out / f"{table}.csv", "w", encoding="utf-8", newline="") as fh:
+                writer = csv.writer(fh, lineterminator="\n")
+                writer.writerow(header)
+                writer.writerows(rows)
         return 0
     errors, noted = check(args.data)
     for line in errors:

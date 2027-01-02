@@ -8,15 +8,27 @@ words:
   fit_status: [direct_drop_in, partial, requires_modification, incompatible]
   source_type: [factory_pdf, web_database, specialist_catalog, bench_measurement, project_doc, chat_research]
   part_type: [barrel_complete, barrel_arbor, mainspring, crystal, gasket, retaining_ring, stem, balance_staff,
-    balance_complete, crown, bezel, dial_holding_ring, rotating_dial_ring, case_ring, spring, bridge_or_cock,
-    jewel, wheel, rotating_ring, dial_ring, snap_ring, gasket_holding_ring]
+    balance_complete, balance_wheel, crown, bezel, dial_holding_ring, rotating_dial_ring, case_ring, spring, bridge_or_cock,
+    jewel, wheel, rotating_ring, dial_ring, snap_ring, gasket_holding_ring, rotor]
   record_level: [family, calibre, revision]
   relation: [clone_of, based_on, base_calibre, licensed_from, shares_parts]
   alias_type: [same calibre, maker alternate marking, short name, listing name, earlier designation, later designation, case-brand label]
   price_basis: [listing price (NZD), NZ landed estimate]
   link_status: [not checked, live, gone, search page]
   state: [open, resolved]
+  stock: [in stock, out of stock, not stated]
   topic: [maker, place, years, reason, use, variant]
+
+# Claim fields of a watch (watch_facts.field) in the order the built table shows them.
+watch_fields:
+  movement: movement_id
+  case_maker: text
+  number_called: text      # what a page calls a number on the watch, such as a reference or a serial
+  dated: text              # the date or period a page gives for the watch, as printed
+  year_from: year
+  year_to: year_or_present
+  diameter_mm: number      # case diameter
+  depth_m: number          # stated water resistance
 
 # Claim fields (facts.field) in the order the built table shows them.
 fields:

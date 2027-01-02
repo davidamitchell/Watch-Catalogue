@@ -120,8 +120,19 @@ CHOSEN |= {
     ("Sources", "GEM-LOG", "source_name"): (
         "Seiko DB notes and DISCOVERY_LOG (lift angle, 6139A base)"
     ),
-    ("Conflicts", "SEI-6119A", "value_b"): "PDFs for several calibres not inspected; audit open",
+    ("Conflicts", "SEI-6119A", "value_b"): "PDFs for several calibres not inspected",
     ("Relations", "SEI-6139A", "note"): "6139A service manual, reported second-hand",
+}
+CHOSEN |= {
+    ("Sources", "GEM-CAL", "source_name"): "Calibre list from the first load",
+    ("Sources", "GEM-CAL", "url_or_location"): "private, first load",
+    ("Sources", "GEM-PARTS", "source_name"): "Parts list from the first load",
+    ("Sources", "GEM-PARTS", "url_or_location"): "private, first load",
+    (
+        "Sources",
+        "SRC-001",
+        "notes",
+    ): "Covers several documents. New rows cite SRC-038 to SRC-044 instead. Kept because the 49 initial fits cite it. Saved copies exist for the 6106A and part of the 1978 casing list, not for the 6119A.",
 }
 
 

@@ -1,12 +1,12 @@
 source_id,source_name,source_type,url_or_location,date_accessed,notes
 CHAT-NZ,NZ price and ST verification chats,chat_research,"private, first load",2026-07-27,Rough estimates
 CHAT-ST,ST3600 / ST2130 listing verification,chat_research,"private, first load",2026-07-27,"Sea-Gull official, Caliber Corner, 17jewels.info"
-GEM-CAL,Original Calibers tab of this workbook,project_doc,this workbook (backup 2026-12-31),2026-12-31,No per-value source was recorded
+GEM-CAL,Calibre list from the first load,project_doc,"private, first load",2026-12-31,No per-value source was recorded
 GEM-LOG,"Seiko DB notes and DISCOVERY_LOG (lift angle, 6139A base)",project_doc,"private, first load",2026-12-31,Not independently checked
-GEM-PARTS,Original Parts tab of this workbook,project_doc,this workbook (backup 2026-12-31),2026-12-31,No per-value source was recorded; some are named in Parts.notes
+GEM-PARTS,Parts list from the first load,project_doc,"private, first load",2026-12-31,No per-value source was recorded; some are named in Parts.notes
 SET-A,movement-dataset.md (20 aftermarket movements),project_doc,"private, first load",2026-07-27,Web research; URLs not all verifiable
 SET-C,Popular movements 1960-1975 research,chat_research,"private, first load",2026-12-31,Search snippets and seller listings
-SRC-001,Seiko 6119A/B/C Technical Guides & Parts Catalogs,factory_pdf,https://myretrowatches.co.uk/seiko-data-sheets/ ; https://www.emmywatch.com/db/,2026-12-31,Covers several documents. New rows cite SRC-038 to SRC-044 instead. Kept because the 49 initial fits cite it. Only the 6106A and part of the 1978 casing list were saved in Sources/; the 6119A extract was not.
+SRC-001,Seiko 6119A/B/C Technical Guides & Parts Catalogs,factory_pdf,https://myretrowatches.co.uk/seiko-data-sheets/ ; https://www.emmywatch.com/db/,2026-12-31,"Covers several documents. New rows cite SRC-038 to SRC-044 instead. Kept because the 49 initial fits cite it. Saved copies exist for the 6106A and part of the 1978 casing list, not for the 6119A."
 SRC-002,Jules Borel Legacy Database,web_database,http://cgi.julesborel.com,2026-12-28,Cross-reference database for Seiko calibers and OEM part numbers
 SRC-003,Cousins UK & Boley Technical Databases,web_database,https://www.cousinsuk.com / https://www.boley.de/en,2026-12-28,Movement dimensions and Swiss aftermarket mainspring equivalents (Generale Ressorts)
 SRC-004,Klein Vintage Watch / Seiko Case & Crystal Specs,specialist_catalog,https://kleinvintagewatch.com,2026-12-28,Case lists for crystal 320W10GN00. The pages give no mm; the heights in Parts come from SRC-045 and SRC-046. New rows cite SRC-049 or SRC-050 instead.
@@ -122,3 +122,90 @@ SRC-113,Boley: Sellita 300-1,specialist_catalog,https://boley.de/en/caliber/watc
 SRC-114,Kayleca: Soprod A10-2,specialist_catalog,http://www.kayleca.com/index.php?route=product/product&product_id=572,2027-01-01,
 SRC-115,Grail Watch Reference: Soprod A10 family,web_database,https://reference.grail-watch.com/family/soprod-a10/amp/,2027-01-01,
 SRC-116,Sea-Gull: TY2500 / ST2500 product page,web_database,https://en.seagullwatch.com/products/open-heart-flywheel-movement-ty2500-st2500,2027-01-01,Maker's own web page. Gives every size as approximate.
+SRC-117,The Watch Preserve: Aquadive 10470/1,specialist_catalog,https://thewatchpreserve.com/products/vintage-aquadive-dato-exotic-dial-10470-1,2027-01-02,Read through a page reader; the site refused a direct re-read.
+SRC-118,Craft and Tailored: Aquadive 10870,specialist_catalog,https://www.craftandtailored.com/products/1970s-aquadive-20-atm-diver-ref-10870,2027-01-02,Read through a page reader; the site refused a direct re-read.
+SRC-119,Craft and Tailored: Aquadive 10839,specialist_catalog,https://craftandtailored.com/products/1970s-aquadive-automatic-day-date-diver-ref-10839-black-dial,2027-01-02,Read through a page reader; the site refused a direct re-read.
+SRC-120,Craft and Tailored: Aquadive 503.305,specialist_catalog,https://craftandtailored.com/products/1970s-aquadive-automatic-ref-503-305-monnin-case,2027-01-02,Read through a page reader; the site refused a direct re-read.
+SRC-121,Fratello: Zodiac Sea Wolf 1781W,web_database,https://www.fratellowatches.com/tbt-a-new-old-stock-zodiac-sea-wolf-automatic-with-shovel-hands/,2027-01-02,
+SRC-122,Ottuhr: Zodiac Sea Wolf 722-946B,web_database,https://ottuhr.com/index/zodiac/sea-wolf/zodiac-sea-wolf-722-946b/,2027-01-02,
+SRC-123,Chronopedia: Zodiac Sea Wolf,web_database,https://chronopedia.club/Zodiac_SeaWolf,2027-01-02,
+SRC-124,Vintage Zodiacs: Sea Wolf gallery,web_database,https://www.vintagezodiacs.com/gallery/SeaWolf.php,2027-01-02,
+SRC-125,Timeline: Andre Pailet Skin Diver,specialist_catalog,https://www.timeline.watch/watch/1970-andre-pailet-skin-diver/,2027-01-02,
+SRC-126,Analog/Shift: Nivada Grenchen Depthmaster,specialist_catalog,https://www.analogshift.com/products/nivada-grenchen-depthmaster-as01905,2027-01-02,
+SRC-127,Shuck the Oyster: Technos Sky Diver,web_database,https://www.shucktheoyster.com/portfolio/technos-sky-diver-vintage-diver-2472/,2027-01-02,
+SRC-128,Chronopedia: Technos Sky Diver,web_database,https://chronopedia.club/Technos_Sky_Diver,2027-01-02,
+SRC-129,Bold Timepieces: Accurist Marin Graf,specialist_catalog,https://www.boldtimepieces.co.uk/product-page/1960s-accurist-marin-graf-600-feet-black-dial-compressor-diver-watch-eta-2452,2027-01-02,
+SRC-130,justtime.be: ETA 2783 mainspring,specialist_catalog,https://justtime.be/en/eta-m-/35894-eta-mainspring-with-slide-att-2783.html,2027-01-02,
+SRC-131,Watch Material: ETA 2871/2873/2879 mainspring,specialist_catalog,https://www.watchmaterial.com/eta-2871-2873-2879-automatic-mainspring/,2027-01-02,
+SRC-132,Swiss WH: ETA 2783 mainspring,specialist_catalog,https://swisswh.com/product/eta-mainspring-for-automatic-swiss-movement-2783/,2027-01-02,
+SRC-133,Watch Spares Parts: ETA 2783,specialist_catalog,https://watchsparesparts.com/watch-parts-branded/eta-calibre-movement-and-spare-parts/eta-2783/,2027-01-02,
+SRC-134,Boley: ETA 2873,specialist_catalog,https://boley.de/en/caliber/watchmovements/eta/4565.2873,2027-01-02,
+SRC-135,Passion Chrono: Zodiac 70-72 rotor,specialist_catalog,https://www.passionchrono.com/en/10203-zodiac-70-72-rotor,2027-01-02,
+SRC-136,Stem and Staff: ETA balance staffs,specialist_catalog,https://www.stemandstaff.com/ETA-balance-staffs.YC.htm,2027-01-02,
+SRC-137,Passion Chrono: ETA 2452-721 balance,specialist_catalog,https://www.passionchrono.com/en/eta-2452-721-balancier-balance,2027-01-02,
+SRC-138,Watch-spare: ETA 2450 balance staff 723,specialist_catalog,https://en.watch-spare.com/eta-cal-2450-balance-staff-723-eta-2450-723.html,2027-01-02,
+SRC-139,Passion Chrono: ETA 2452 and 2472 parts,specialist_catalog,https://www.passionchrono.com/en/watch-movement-parts/eta/calibre-2452-2472/,2027-01-02,
+SRC-140,Ranfft: ETA 2452,web_database,https://ranfft.org/caliber/4037-ETA-2452,2027-01-02,
+SRC-141,Urdelar: Zodiac 70-724 balance staff,specialist_catalog,https://urdelar.se/products/zodiac-70-724-balance-staff,2027-01-02,
+SRC-142,watchguy.co.uk: Accurist Marin Graf,web_database,https://watchguy.co.uk/service-accurist-marin-graf-eta-2452/,2027-01-02,
+SRC-143,wannabuyawatch.com: Baylor Diver Date,specialist_catalog,https://wannabuyawatch.com/product/baylor-diver-date-stainless-steel-circa-1970/,2027-01-02,
+SRC-144,thewatchpreserve.com: Baylor Diver Date,specialist_catalog,https://thewatchpreserve.com/products/vintage-baylor-10466-diver-date-mens-automatic-wristwatch-as-1903-swiss-steel,2027-01-02,
+SRC-145,gerbil-chimes-mrbk.squarespace.com: Lucerne Automatic diver,specialist_catalog,https://gerbil-chimes-mrbk.squarespace.com/lucerne/p/lc-020-1960s-lucerne-automatic-divers-watch-original-dial-as-schilds-170001-movement,2027-01-02,
+SRC-146,thewatchpreserve.com: Baridex Skin Diver,specialist_catalog,https://thewatchpreserve.com/products/vintage-37mm-baridex-skin-diver-mens-mechanical-wristwatch-8800-swiss-chrome,2027-01-02,
+SRC-147,thewatchpreserve.com: Waltham Rally/Exotic Style Diver,specialist_catalog,https://thewatchpreserve.com/products/vintage-waltham-b-383-rally-exotic-style-diver-25-jewel-men-automatic-wristwatch,2027-01-02,
+SRC-148,thepartspreserve.com: Sheffield AllSport Skin Diver Date,specialist_catalog,https://thepartspreserve.com/products/vintage-sheffield-allsport-skin-diver-date-mens-wristwatch-rl-1215-swiss-steel,2027-01-02,
+SRC-149,classicwatch.com: Vulcain Nautique,web_database,https://www.classicwatch.com/research/watch?ref=rxvi0472,2027-01-02,
+SRC-150,everywatch.com: Vulcain Nautique Skindiver,web_database,https://everywatch.com/vulcain/nautical/watch-14425980,2027-01-02,
+SRC-151,"shucktheoyster.com: Yema Superman (530016 dial, 241117 case)",web_database,https://www.shucktheoyster.com/portfolio/yema-superman-vintage-bakelite-diver/,2027-01-02,
+SRC-152,watchpool24.com: Yema Superman,specialist_catalog,https://www.watchpool24.com/en/30735347/yema-superman-530016,2027-01-02,
+SRC-153,vintagetime.online: Chateau Divers day/date,specialist_catalog,https://www.vintagetime.online/chateau/p/cu-107-1960s-chateau-divers-watch-w-daydate-rotating-bezel,2027-01-02,
+SRC-154,itm.ebaydesc.com: Josmar Skin Diver,web_database,https://itm.ebaydesc.com/itmdesc/336828737533,2027-01-02,
+SRC-155,vintagetime.online: Vantage Skin Diver,specialist_catalog,https://www.vintagetime.online/vantage/p/vg-002-c-1960s-vantage-divers-watch-w-standard-time-st-92-movement,2027-01-02,
+SRC-156,watch-repair-part.net: Vantage Skin Diver,web_database,https://watch-repair-part.net/2021/09/25/vintage-vantage-diver-watch-withall-ss-case-st-173-mvmt-runs-for-partsrepair/,2027-01-02,
+SRC-157,thewatchspotblog.com: Scubapro 500,web_database,https://thewatchspotblog.com/scubapro-500-eta-cal-2784/,2027-01-02,
+SRC-158,catalog.antiquorum.swiss: Scubapro 500,specialist_catalog,https://catalog.antiquorum.swiss/en/lots/scubapro-ref-67155-500-lot-379-95,2027-01-02,
+SRC-159,watchprosite.com: Scubapro 500,web_database,https://www.watchprosite.com/horological-meandering/1970-s-scubapro-500/17.1146501.15243226/,2027-01-02,
+SRC-160,omegaforums.net: Sears Tradition Skin Diver,web_database,https://omegaforums.net/threads/sears-tradition-skin-divers-chronographs-by-heuer-mondia.188801/,2027-01-02,
+SRC-161,watch-repair-part.net: Sears Sicura diver,web_database,https://watch-repair-part.net/2025/03/07/vintage-sears-sicura-diver-withpatina-baumgartner-158-317-mvmt-for-partsrepair/,2027-01-02,
+SRC-162,dcvintagewatches.com: Sears Mechanical sport dive watch,specialist_catalog,https://www.dcvintagewatches.com/product-page/1970s-sears-mechanical-sport-dive-watch,2027-01-02,
+SRC-163,db1983.com: Voit Diver,specialist_catalog,https://www.db1983.com/product-page/amf-voit-diver-1573-666-1963,2027-01-02,
+SRC-164,shucktheoyster.com: Aqua-Lung U.S. Divers Co. diver,web_database,https://www.shucktheoyster.com/portfolio/aqualung-vintage-diver-u-s-divers-2/,2027-01-02,
+SRC-165,analogshift.com: Aqua-Lung U.S. Divers Co. Dive Watch,specialist_catalog,https://www.analogshift.com/products/aqualung-u-s-divers-co-dive-watch-as08314,2027-01-02,
+SRC-166,shinyhappyobjects.com: Voit 666 Skin Diver,web_database,https://shinyhappyobjects.com/watchesportfolio/voitdiver2,2027-01-02,
+SRC-167,shinyhappyobjects.com: 1960s Skin Diver Collection,web_database,https://shinyhappyobjects.com/watchesportfolio/60sskindiver,2027-01-02,
+SRC-168,joseph-watches.com: Orator Sportsman,specialist_catalog,https://www.joseph-watches.com/all-products/orator-sdw-1-sportsman-automatic-1960s/,2027-01-02,
+SRC-169,xamlam.com: Squale Squale master 1000m vintage,specialist_catalog,https://www.xamlam.com/product-page/squale-master-1000m-vintage?lang=en,2027-01-02,
+SRC-170,rkwatchservice.com: Squale Medium,specialist_catalog,https://rkwatchservice.com/news/fs-vintage-squale-dive-watch-darris-swiss-made/,2027-01-02,
+SRC-171,watches83.com: Tressa chronograph 20 ATM 200 M DIVER,specialist_catalog,https://watches83.com/en/vintage-tressa-watches/1823-tressa-vintage-swiss-chronograph-hand-winding-watch-20-atm-200-m-landeron-248-diver.html,2027-01-02,
+SRC-172,usauctionbrokers.com: Tressa Sea Tempest 200 M,specialist_catalog,https://usauctionbrokers.com/auctions/948/lot/3806959-collectors-vintage-tressa-sea-tempest-38mm-hand-winding-chronograph,2027-01-02,
+SRC-173,cartermarsh.com: Orator Globemaster Diver,specialist_catalog,https://cartermarsh.com/product/vintage-orator-globemaster-38mm-automatic-date-100m-diver-1962/,2027-01-02,
+SRC-174,classicwatch.com: Wittnauer Wittnauer diver's watch,web_database,https://www.classicwatch.com/research/watch?ref=mpta3116,2027-01-02,
+SRC-175,buyingontime.com: Elgin Elgin Day-Date skin diver,web_database,https://www.buyingontime.com/bot-archives/elgin-day-date-skin-diver-c1972,2027-01-02,
+SRC-176,chronopedia.club: Elgin Elgin 600 Diver,web_database,https://chronopedia.club/Elgin_600_Diver,2027-01-02,
+SRC-177,buyingontime.com: Helbros World Time Skin Diver,web_database,https://www.buyingontime.com/bot-archives/helbros-world-time-skin-diver-c1970,2027-01-02,
+SRC-178,wannabuyawatch.com: Benrus Diver's,specialist_catalog,https://wannabuyawatch.com/product/benrus-automatic-divers-circa-1960s-pristine/,2027-01-02,
+SRC-179,wornandwound.com: Benrus Type I and Type II MIL-W-50717,web_database,https://wornandwound.com/benrus-type-i-and-type-ii-mil-w-50717-military-dive-watches/,2027-01-02,
+SRC-180,gearpatrol.com: Benrus Benrus Ultra-Deep Super Compressor,web_database,https://www.gearpatrol.com/watches/a601005/found-benrus-vintage-dive-watches/,2027-01-02,
+SRC-181,buyingontime.com: Caravelle Sea Hunter,web_database,https://www.buyingontime.com/bot-archives/1970-caravelle-sea-hunter-666ft,2027-01-02,
+SRC-182,"hubcityvintage.com: Caravelle Sea Hunter 666ft ""Devil Diver""",specialist_catalog,https://www.hubcityvintage.com/archive2/1970-caravelle-sea-hunter-666ft-sport-diver-devil-diver-17j-hand-wind,2027-01-02,
+SRC-183,"ottuhr.com: Caravelle Devil Diver ""666 Feet""",web_database,https://ottuhr.com/caravelle-devil-diver-666-feet-3286-dp/,2027-01-02,
+SRC-184,"hubcityvintage.com: Caravelle Set-O-Matic 666ft ""Devil Diver""",specialist_catalog,https://www.hubcityvintage.com/archive-iii/1978-caravelle-automatic-eta-2879-set-o-matic-666ft-devil-diver,2027-01-02,
+SRC-185,chronopedia.club: Aquastar Aquastar 63,web_database,https://chronopedia.club/Aquastar_63,2027-01-02,
+SRC-186,aquastar.ch: Aquastar Deepstar Chronograph (dive chronograph),web_database,https://aquastar.ch/stories/vintage-aquastar-models/,2027-01-02,
+SRC-187,1stdibs.com: Mondaine Mondaine diver's model,specialist_catalog,https://www.1stdibs.com/jewelry/watches/wrist-watches/mondaine-swiss-divers-automatic-wristwatch-circa-1960s/id-j_2936673/,2027-01-02,
+SRC-188,watchguy.co.uk: Accurist Marinograf,web_database,https://watchguy.co.uk/cgi-bin/library?action=show_photos&wat_id=1212,2027-01-02,
+SRC-189,berners.com: Webster diver,specialist_catalog,https://www.berners.com/auction-lot/vintage-men-s-webster-diver-s-watch_faf15022a7,2027-01-02,
+SRC-190,spareparts-watches.com: ETA 2784 balance complete,specialist_catalog,https://www.spareparts-watches.com/product/20667438/721-balance-complete-eta-2751-eta-2764-eta-2771-eta-2774-eta-2784-eta-2790-eta-2790-1-eta-2791,2027-01-02,
+SRC-191,oldswisswatches.com: ETA 2784 balance complete,specialist_catalog,https://oldswisswatches.com/watch-parts-branded/watch-spare-parts-new-old-stock/eta-calibre-watch-spare-parts-nos/eta-calibre-2784-part-no-721-balance-complete/,2027-01-02,
+SRC-192,urdelar.se: AS 1700 balance complete,specialist_catalog,https://urdelar.se/products/as-1700-balance-complete-no-721n-fab-renata,2027-01-02,
+SRC-193,swisswh.com: AS 1700 mainspring,specialist_catalog,https://swisswh.com/product/as-1700-01-mainspring-770/,2027-01-02,
+SRC-194,watchmaterial.com: AS 1700 mainspring,specialist_catalog,https://www.watchmaterial.com/as-1700-1580-1701-mainspring/,2027-01-02,
+SRC-195,spareparts-watches.com: AS 1700 mainspring,specialist_catalog,https://www.spareparts-watches.com/product/886228/as-as-1700-as-1701,2027-01-02,
+SRC-196,spareparts-watches.com: AS 1902 mainspring,specialist_catalog,https://www.spareparts-watches.com/product/899903/as-as-1902,2027-01-02,
+SRC-197,gleave.london: AS 1902 mainspring,specialist_catalog,https://gleave.london/mainspring-1-45-x-0-115-x-360-x-10-00-automatic-as-1902-1913-2066-gr3998-1x/,2027-01-02,
+SRC-198,spareparts-watches.com: AS 1903 mainspring,specialist_catalog,https://www.spareparts-watches.com/product/899924/as-as-1903,2027-01-02,
+SRC-199,speedtimerkollektion.com: AS 1902 balance wheel,specialist_catalog,https://speedtimerkollektion.com/product/193014,2027-01-02,
+SRC-200,speedtimerkollektion.com: AS 1902 balance wheel,specialist_catalog,https://speedtimerkollektion.com/product/168801,2027-01-02,
+SRC-201,spareparts-watches.com: Felsa 4004 balance complete,specialist_catalog,https://www.spareparts-watches.com/product/5574122/721-balance-complete-felsa-4000-felsa-4000n-felsa-4002-felsa-4004-felsa-4005-felsa-4005n-felsa-4006n-felsa-4007-felsa-4007n-felsa-4008-felsa-4009-felsa-4010-felsa-4010n-felsa-4012-felsa-4014-felsa-4015-felsa,2027-01-02,
+SRC-202,swisswh.com: FE 5611 balance complete,specialist_catalog,https://swisswh.com/product/fe-5611-complete-balance-part-721/,2027-01-02,
+SRC-203,swisswh.com: FE 5611 mainspring,specialist_catalog,https://swisswh.com/product/fe-5611-mainspring-swiss-made/,2027-01-02,

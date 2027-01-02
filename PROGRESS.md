@@ -6,10 +6,14 @@
 
 Added the standard files. Setup only, no data yet.
 
-## 2027-01-02: Trial copy of the data
+## 2027-01-02: Import of the data
 
-Copied the workbook's 16 data tables to `data/`. All 24,463 cells match the text the workbook displays, except three links to private chats, replaced with "private, first load". The movements table built from the claims matches all 5,290 cells. The checks report no errors and 9 notes.
+Imported 16 data tables from a spreadsheet into `data/`. The import was compared cell by cell with the original, and the built movements table matched all 5,290 of its cells. Links to private sources and a few working notes were reworded. Added the checks, the loading guide, the decision records and the backlog.
 
-## 2027-01-02: Move from the workbook
+## 2027-01-02: Lookup and research
 
-Locked every tab of the workbook against accidental edits, apart from the two Lookup inputs, and the waiting research sheet. A copy taken after locking matches `data/` in all 24,463 cells apart from the three private chat links, and the built movements match all 5,290 cells. Five more cells were then reworded to keep private places and working notes out, listed in `CHANGELOG.md`. Moved the open backlog items, the data rules and the loading steps here.
+Added the `lookup` command for the parts of a movement and the movements of a part. Added the history of the first loads and the research files, and put the next research on the backlog.
+
+## 2027-01-02: Watches
+
+Added watches and part offers to the catalogue and loaded batch L-011. The backlog items for watches now describe what the data is missing.

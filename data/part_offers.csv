@@ -1,0 +1,41 @@
+movement_id,part_type,part_number,source_id,price,currency,stock,note,as_of,status,batch
+AS-1687,balance_staff,U2922/U2839,SRC-023,,,not stated,calibre database; no stock found,2027-01-02,active,L-011
+AS-1687,mainspring,Zf774,SRC-023,,,not stated,calibre database; no stock found,2027-01-02,active,L-011
+AS-1687,stem,W2837,SRC-023,,,not stated,calibre database; no stock found,2027-01-02,active,L-011
+AS-1700,balance_complete,721,SRC-192,358,SEK,out of stock,"page words: cal: 1700, 1767 (11.5''') Incabloc.",2027-01-02,active,L-015
+AS-1700,mainspring,,SRC-193,11.99,USD,in stock,"page words: Compatible Movement Calibres: AS 1700 / AS 1701; 1 in stock; shipping: worldwide stated; NZ not named; the page gives the size as 118 x 11.25 x 335 mm, which looks wrong; check before buying",2027-01-02,active,L-015
+AS-1700,mainspring,,SRC-194,25.00,USD,out of stock,"page words: Original Swiss made Mainspring to fit A. Schild AS 1580, 1700, 1701",2027-01-02,active,L-015
+AS-1700,mainspring,,SRC-195,17.50,EUR,not stated,page words: AS - AS 1700 / AS 1701; option in dropdown; stock for this option unknown; shipping: worldwide stated on seller home page; NZ not named,2027-01-02,active,L-015
+AS-1701,mainspring,,SRC-193,11.99,USD,in stock,"page words: Compatible Movement Calibres: AS 1700 / AS 1701; 1 in stock; shipping: worldwide stated; NZ not named; the page gives the size as 118 x 11.25 x 335 mm, which looks wrong; check before buying",2027-01-02,active,L-015
+AS-1701,mainspring,,SRC-194,25.00,USD,out of stock,"page words: Original Swiss made Mainspring to fit A. Schild AS 1580, 1700, 1701",2027-01-02,active,L-015
+AS-1701,mainspring,,SRC-195,17.50,EUR,not stated,page words: AS - AS 1700 / AS 1701; option in dropdown; stock for this option unknown; shipping: worldwide stated on seller home page; NZ not named,2027-01-02,active,L-015
+AS-1902,balance_wheel,,SRC-199,14.95,EUR,out of stock,page words: AS 1902/​03 (17 jewels) balance wheel,2027-01-02,active,L-015
+AS-1902,balance_wheel,,SRC-200,16.95,EUR,out of stock,page words: Rado AS 1902/​1903 (25 jewels) balance wheel,2027-01-02,active,L-015
+AS-1902,mainspring,,SRC-196,15.00,EUR,not stated,page words: AS - AS 1902; option in dropdown; stock for this option unknown; shipping: worldwide stated on seller home page; NZ not named,2027-01-02,active,L-015
+AS-1902,mainspring,,SRC-197,10.95,GBP,in stock,"page words: Mainspring, 1.45 x 0.115 x 360 x 10.00, AUTOMATIC, AS 1902, 1913, 2066 [GR3998-1X]; Add to Cart; page data instock; quantity unknown",2027-01-02,active,L-015
+AS-1903,balance_wheel,,SRC-200,16.95,EUR,out of stock,page words: Rado AS 1902/​1903 (25 jewels) balance wheel,2027-01-02,active,L-015
+AS-1903,mainspring,,SRC-198,15.00,EUR,not stated,page words: Our selection of spare parts for this calibre: AS 1903; option in dropdown; stock for this option unknown; shipping: worldwide stated on seller home page; NZ not named,2027-01-02,active,L-015
+ETA-2452,balance_complete,2450-721,SRC-137,50,EUR,in stock,"new old stock; one; for 2450, 2452 and 2472",2027-01-02,active,L-011
+ETA-2452,balance_staff,724,SRC-136,6.90,EUR,not stated,"new old stock, for 2390 to 2474; for Incabloc, where 723 does not fit",2027-01-02,active,L-011
+ETA-2452,balance_staff,723,SRC-138,108,CHF,not stated,never used; for movements without Incabloc,2027-01-02,active,L-011
+ETA-2452,balance_staff,U2226/U3136,SRC-140,,,not stated,"calibre database: U2226 with screws, U3136 without; no stock",2027-01-02,active,L-011
+ETA-2472,balance_complete,2450-721,SRC-137,50,EUR,in stock,"new old stock; one; for 2450, 2452 and 2472",2027-01-02,active,L-011
+ETA-2472,balance_staff,724,SRC-136,6.90,EUR,not stated,"new old stock, for 2390 to 2474; for Incabloc, where 723 does not fit",2027-01-02,active,L-011
+ETA-2472,balance_staff,723,SRC-138,108,CHF,not stated,never used; for movements without Incabloc,2027-01-02,active,L-011
+ETA-2472,balance_staff,U2226/U3136,SRC-140,,,not stated,"calibre database: U2226 with screws, U3136 without; no stock",2027-01-02,active,L-011
+ETA-2472,mainspring,,SRC-139,20,EUR,in stock,printed as barrel spring,2027-01-02,active,L-011
+ETA-2472,stem,401,SRC-139,15,EUR,in stock,,2027-01-02,active,L-011
+ETA-2783,balance_complete,721,SRC-133,,,not stated,listed as the complete balance,2027-01-02,active,L-011
+ETA-2783,balance_staff,728/723,SRC-136,6.90,EUR,not stated,"original, new old stock, in a 2750 to 2789 listing",2027-01-02,active,L-011
+ETA-2783,mainspring,,SRC-130,16.88,EUR,in stock,5 left,2027-01-02,active,L-011
+ETA-2783,mainspring,,SRC-132,19.00,USD,out of stock,"listed for 2783, 2770, 2789 and 2790",2027-01-02,active,L-011
+ETA-2784,balance_complete,721,SRC-190,75.00,EUR,in stock,"page words: 721 Balance complete, ETA 2751, ETA 2764, ETA 2771, ETA, 2774, ETA 2784; Add to cart shown; quantity unknown; shop closed until 4 Jan; shipping: worldwide stated on seller home page; NZ not named",2027-01-02,active,L-015
+ETA-2784,balance_complete,721,SRC-191,,,not stated,page words: ETA Calibre 2784 – Part No.721 Balance Complete,2027-01-02,active,L-015
+ETA-2873,balance_complete,721,SRC-134,,,not stated,listed as the complete balance,2027-01-02,active,L-011
+ETA-2873,balance_staff,728/723,SRC-136,7.90,EUR,not stated,"original, new old stock, in a 2850 to 2879 listing",2027-01-02,active,L-011
+ETA-2873,mainspring,,SRC-131,18.00,USD,in stock,"listed for 2871, 2873 and 2879; no count or size given",2027-01-02,active,L-011
+FE-5611,balance_complete,721,SRC-202,22.99,USD,in stock,page words: Compatible Calibre FE 5611; 3 in stock; shipping: worldwide stated; NZ not named,2027-01-02,active,L-015
+FE-5611,mainspring,,SRC-203,8.99,USD,in stock,page words: Compatible Calibre FE 5611; 3 in stock; shipping: worldwide stated; NZ not named,2027-01-02,active,L-015
+FEL-4004,balance_complete,721,SRC-201,20.00,EUR,in stock,"page words: Felsa 4002, Felsa 4004, Felsa 4005; Add to cart shown; page code max quantity 3; shop closed until 4 Jan; shipping: worldwide stated on seller home page; NZ not named; the price shown is with Incabloc; without it 22.50 EUR",2027-01-02,active,L-015
+ZOD-70-72,balance_staff,70-724,SRC-141,314,SEK,in stock,"new old stock; one left; for 70, 72, 74, 75, 76, 78, 86 and 88",2027-01-02,active,L-012
+ZOD-70-72,rotor,,SRC-135,55,EUR,in stock,used; one,2027-01-02,active,L-011

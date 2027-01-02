@@ -5,17 +5,17 @@
 
 ## Context
 
-Calibre numbers repeat across makers.
+The Watch Catalogue holds movements from many makers. A calibre number alone does not identify a movement, because different makers use the same numbers.
 
 ## Decision
 
-`movement_id` is a maker prefix and the calibre, with no spaces, such as `ETA-2824-2`.
+A movement's identifier is a short prefix for its maker, a hyphen, and the calibre with any spaces removed: `ETA-2824-2` is ETA's calibre 2824-2. Where the maker has a row in `data/makers.csv`, the prefix is its identifier there.
 
 ## Alternatives
 
-- Calibre alone: not unique.
-- A serial number: unique, but unreadable in a pull request.
+- The calibre number alone: not unique.
+- An arbitrary serial number: unique, but a reader of a changed row cannot tell which movement it is.
 
 ## Consequences
 
-A new maker needs a new prefix.
+Each new maker needs a prefix of its own.

@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from src.main import SCHEMA, build, check, formatted, load, main
+from src.main import SCHEMA, build, check, formatted, load, lookup, main
 
 Data = dict[str, list[dict[str, str]]]
 
@@ -68,6 +68,43 @@ def valid() -> Data:
         )
     ]
     return data
+
+
+def watch_claim(value: str, source: str = "SRC-001", watch: str = "WT-0001") -> dict[str, str]:
+    return row(
+        "watch_facts",
+        watch_id=watch,
+        field="movement",
+        value=value,
+        source_id=source,
+        confidence="web_research",
+        status="active",
+        batch="L-001",
+    )
+
+
+def test_watch_claim_must_name_a_known_watch_and_movement(tmp_path: Path) -> None:
+    data = valid()
+    data["watches"] = [row("watches", watch_id="WT-0001", brand="Made Up")]
+    data["watch_facts"] = [watch_claim("XYZ-9", watch="WT-0002")]
+    errors = check(write(tmp_path, data))[0]
+    assert any("WT-0002" in e for e in errors)
+    assert any("XYZ-9" in e for e in errors)
+
+
+def test_built_watches_show_conflict_and_unknown(tmp_path: Path) -> None:
+    data = valid()
+    data["movements"].append(row("movements", movement_id="ABC-2"))
+    data["watches"] = [row("watches", watch_id="WT-0001", brand="Made Up")]
+    data["watch_facts"] = [watch_claim("ABC-1"), watch_claim("ABC-2", "SRC-002")]
+    tables, _ = load(write(tmp_path, data))
+    header, rows = build(tables, "watches")
+    built = dict(zip(header, rows[0], strict=True))
+    assert (built["movement"], built["model"], built["case_maker"]) == (
+        "CONFLICT",
+        "unknown",
+        "unknown",
+    )
 
 
 def claim(
@@ -361,3 +398,70 @@ def test_unreadable_or_missing_files_are_errors_not_crashes(tmp_path: Path) -> N
     assert main(["format", "--data", str(tmp_path)]) == 1
     assert main(["build", "--data", str(tmp_path), "--out", str(tmp_path / "out")]) == 1
     assert not (tmp_path / "out").exists()
+
+
+def test_lookup_by_movement_lists_live_fits_with_the_part(tmp_path: Path) -> None:
+    data = valid()
+    data["parts"] = [row("parts", part_number="011503", part_type="stem", description="Stem")]
+    data["compatibility"] = [
+        row("compatibility", movement_id="ABC-1", part_number="011503", status="active"),
+        row("compatibility", movement_id="ABC-1", part_number="011503", status="superseded"),
+    ]
+    header, rows = lookup(load(write(tmp_path, data))[0], "ABC-1")
+    assert header[:3] == ["part_number", "part_type", "description"]
+    assert [r[:3] for r in rows] == [["011503", "stem", "Stem"]]
+    assert rows[0][-1] == "active"
+
+
+def test_lookup_by_part_lists_disputed_fits_with_the_family(tmp_path: Path) -> None:
+    data = valid()
+    data["movements"][0]["family"] = "1x"
+    data["compatibility"] = [
+        row("compatibility", movement_id="ABC-1", part_number="011503", status="disputed")
+    ]
+    header, rows = lookup(load(write(tmp_path, data))[0], "011503", by_part=True)
+    assert header[:2] == ["movement_id", "family"]
+    assert [r[:2] for r in rows] == [["ABC-1", "1x"]]
+    assert rows[0][-1] == "disputed"
+
+
+def test_lookup_command_says_when_nothing_matches(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    write(tmp_path, valid())
+    assert main(["lookup", "ABC-404", "--data", str(tmp_path)]) == 0
+    assert capsys.readouterr().out == "No matches\n"
+
+
+def test_lookup_ignores_case_and_leaves_out_withdrawn_fits_by_part(tmp_path: Path) -> None:
+    data = valid()
+    data["compatibility"] = [
+        row("compatibility", movement_id="ABC-1", part_number="AB1", status="active"),
+        row("compatibility", movement_id="ABC-2", part_number="AB1", status="superseded"),
+    ]
+    tables = load(write(tmp_path, data))[0]
+    assert [r[0] for r in lookup(tables, "ab1", by_part=True)[1]] == ["ABC-1"]
+    assert [r[0] for r in lookup(tables, "abc-1")[1]] == ["AB1"]
+
+
+def test_lookup_command_prints_csv(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    data = valid()
+    data["compatibility"] = [
+        row("compatibility", movement_id="ABC-1", part_number="7", status="active", notes="a, b")
+    ]
+    write(tmp_path, data)
+    assert main(["lookup", "--part", "7", "--data", str(tmp_path)]) == 0
+    assert capsys.readouterr().out.splitlines() == [
+        "movement_id,family,fit_status,confidence,notes,status",
+        'ABC-1,1x,,,"a, b",active',
+    ]
+
+
+@pytest.mark.parametrize("args", [["lookup"], ["check", "--part"], ["check", "ABC-1"]])
+def test_lookup_arguments_are_checked(args: list[str]) -> None:
+    with pytest.raises(SystemExit):
+        main(args)
+
+
+def test_lookup_stops_on_unreadable_data(tmp_path: Path) -> None:
+    assert main(["lookup", "ABC-1", "--data", str(tmp_path)]) == 1
