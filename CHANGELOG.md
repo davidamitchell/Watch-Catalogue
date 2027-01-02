@@ -23,3 +23,4 @@ Batches L-000 to L-010 are described in [`docs/load-history.md`](docs/load-histo
 - Batch L-012: one offer for a Zodiac 70-72 balance staff.
 - Batch L-013: 12 watches, 47 watch claims and the movements they name, and a `dated` field for the date a page gives a watch. Not loaded: entries with no page, two dates whose page words were not read, and the movement of the Chateau day date, whose page gives a signature and jewel count but no calibre.
 - Batch L-014: the Aqua-Lung and Orator Sportsman 1573-666, and a `number_called` field. One page calls 1573-666 a serial and others call it a reference.
+- Batch L-015: 19 watches, 56 watch claims, 18 part offers and the movements they name. Not loaded: the hand-wound Benrus listing, which gives nothing to claim, and movements named without a calibre.

@@ -30,6 +30,9 @@ WT-0017,movement,AS-1903,SRC-143,web_research,active,page words: the automatic C
 WT-0018,dated,1960s,SRC-145,web_research,active,date the page gives,L-013
 WT-0018,movement,AS-1700,SRC-145,web_research,active,page words: The AS Schilds 1700/01 movement is running strong,L-013
 WT-0019,movement,UNK-8800,SRC-146,web_research,active,page words: Caliber: 8800,L-013
+WT-0020,dated,60s,SRC-171,web_research,active,,L-015
+WT-0020,depth_m,200,SRC-171,web_research,active,,L-015
+WT-0020,movement,LAN-248,SRC-171,web_research,active,page words: TRESSA Vintage swiss chronograph hand winding watch 20 ATM 200 M Landeron 248 DIVER. / Caliber Landeron 248,L-015
 WT-0022,movement,UNK-RL1215,SRC-148,web_research,active,page words: Caliber: RL 1215,L-013
 WT-0023,movement,UNK-1686,SRC-149,web_research,active,page words: Movement: Caliber 1686 17 jewel movement,L-013
 WT-0027,dated,late 1960s-1970s,SRC-154,web_research,active,date the page gives,L-013
@@ -45,6 +48,17 @@ WT-0032,movement,ETA-2784,SRC-157,web_research,active,page words: Removing the c
 WT-0033,case_maker,A. Schild,SRC-165,web_research,active,,L-013
 WT-0033,dated,1960s,SRC-165,web_research,active,date the page gives,L-013
 WT-0033,movement,FEL-4004,SRC-165,web_research,active,page words: A. Schild/Felsa Calibre 4004 / contract case from A. Schild,L-013
+WT-0036,depth_m,60,SRC-189,web_research,active,printed as 60 Meters 200 Feet,L-015
+WT-0040,dated,1970,SRC-181,web_research,active,,L-015
+WT-0040,dated,1970,SRC-182,web_research,active,,L-015
+WT-0040,depth_m,203,SRC-181,web_research,active,,L-015
+WT-0040,depth_m,203,SRC-182,web_research,active,,L-015
+WT-0040,movement,CAR-11DP,SRC-181,web_research,active,"printed as Caravelle 11DP (Citizen 0241); the page dates it c.1970 and also calls it a 69 variant; page words: Caravelle Sea Hunter c.1970 / Movement: Caravelle 11DP (Citizen 0241) - 17 jewels, 18,000bph",L-015
+WT-0040,movement,CAR-11DP,SRC-182,web_research,active,printed as 11DP (Citizen 0241); page words: 1970 Caravelle Sea Hunter 666ft Sport Diver / Caravelle’s 11DP hand winder. A reliable and robust calibre built by Citizen (0241),L-015
+WT-0042,dated,1960s,SRC-174,web_research,active,,L-015
+WT-0042,movement,WIT-C11KSS,SRC-174,web_research,active,page words: Movement: 17 jewel signed manual wind movement (cal. C11 KS/S) / Classification,L-015
+WT-0050,dated,circa 1960's,SRC-187,web_research,active,,L-015
+WT-0050,movement,ETA-2783,SRC-187,web_research,active,page words: Vintage Mondaine diver’s model circa 1960’s. / Powered by self winding ETA caliber 2783 movement,L-015
 WT-0062,movement,ETA-2452,SRC-142,web_research,active,page words: The ETA 2452 is also in good condition.,L-013
 WT-0063,movement,AS-1903,SRC-144,web_research,active,page words: Caliber: AS 1903,L-013
 WT-0064,movement,FHF-908,SRC-147,web_research,active,page words: Caliber: FHF 908,L-013
@@ -77,3 +91,45 @@ WT-0074,number_called,serial 1573-666,SRC-164,web_research,active,,L-014
 WT-0075,dated,1960s,SRC-168,web_research,active,date the page gives,L-014
 WT-0075,movement,FEL-4004,SRC-168,web_research,active,page words: Felsa Automatic Cal. 4004,L-014
 WT-0075,number_called,reference 1573-666,SRC-168,web_research,active,,L-014
+WT-0076,dated,end of the 70s,SRC-169,web_research,active,,L-015
+WT-0076,depth_m,1000,SRC-169,web_research,active,,L-015
+WT-0076,movement,ETA-2872,SRC-169,web_research,active,page words: Squale master 1000m vintage / Produced at the end of the 70s / ETA2872 automatic movement,L-015
+WT-0077,depth_m,300,SRC-170,web_research,active,,L-015
+WT-0077,movement,ETA-2472,SRC-170,web_research,active,"the page title and text also name Darris; page words: Vintage ""Squale"" Medium watch / movement, ETA 2472 caliber.",L-015
+WT-0078,dated,1960s,SRC-172,web_research,active,,L-015
+WT-0078,depth_m,200,SRC-172,web_research,active,,L-015
+WT-0078,movement,VAL-7733,SRC-172,web_research,active,"page words: Tressa ""Sea Tempest 200 M"" Hand-Winding Chronograph from the 1960s / Inside, the watch is powered by the Swiss mechanical Caliber Valjoux 7733",L-015
+WT-0079,dated,1962,SRC-173,web_research,active,,L-015
+WT-0079,depth_m,100,SRC-173,web_research,active,,L-015
+WT-0080,dated,c.1972,SRC-175,web_research,active,,L-015
+WT-0080,movement,AS-1906,SRC-175,web_research,active,"printed as Elgin 996 (AS 1906); page words: Elgin Day-Date skin diver c.1972 / Movement: Elgin 996 (AS 1906), 17 jewels, 21,600 bph",L-015
+WT-0081,dated,Early '70s,SRC-176,web_research,active,,L-015
+WT-0081,depth_m,183,SRC-176,web_research,active,,L-015
+WT-0081,movement,ETA-2783,SRC-176,web_research,active,"page words: Movement: ETA 2783, 17 jewel automatic. / Vintage: Early '70s",L-015
+WT-0082,dated,c.1970,SRC-177,web_research,active,,L-015
+WT-0082,movement,AS-1901,SRC-177,web_research,active,"page words: Helbros World Time Skin Diver c.1970 / Movement: AS 1901, 17 jewels, 21,600 bph",L-015
+WT-0083,dated,1960s,SRC-178,web_research,active,,L-015
+WT-0083,movement,AS-GS1,SRC-178,web_research,active,page words: 7165 GSD / AS GS1,L-015
+WT-0084,movement,BEN-GS1D2,SRC-179,web_research,active,printed as Benrus GS1D2; the page calls it a Benrus-modified ETA 2620; page words: automatic Benrus GS1D2 movement – a 17-jewel automatic Benrus-modified ETA 2620 / from 1972 to 1980,L-015
+WT-0084,year_from,1972,SRC-179,web_research,active,,L-015
+WT-0084,year_to,1980,SRC-179,web_research,active,,L-015
+WT-0085,dated,1960s,SRC-180,web_research,active,,L-015
+WT-0085,movement,ETA-2472,SRC-180,web_research,active,page words: Benrus Ultra-Deep Super Compressor / Inside this example is an ETA 2472 automatic movement,L-015
+WT-0086,dated,1960s,SRC-180,web_research,active,,L-015
+WT-0087,dated,1970s,SRC-183,web_research,active,,L-015
+WT-0087,movement,CAR-11DP,SRC-183,web_research,active,page words: Ref. 3286 DP Manual Wind Cal. 11DP / 1970s tool watch,L-015
+WT-0088,dated,1978,SRC-184,web_research,active,,L-015
+WT-0088,movement,ETA-2879,SRC-184,web_research,active,printed as 1133.50 (ETA 2879); page words: 1978 Caravelle Automatic (ETA 2879) / Caravelle’s 1133.50 (ETA 2879),L-015
+WT-0089,dated,early to mid-1960's,SRC-185,web_research,active,,L-015
+WT-0089,movement,AS-1713,SRC-185,web_research,active,page words: Ref 1701 / Movement: A.Schild 1713 automatic / early to mid-1960’s,L-015
+WT-0090,movement,VAL-23,SRC-186,web_research,active,page words: Aquastar Deepstar Chronograph (1962 to 1974) / Valjoux 23 (Deepstar Chrono),L-015
+WT-0090,year_from,1962,SRC-186,web_research,active,,L-015
+WT-0090,year_to,1974,SRC-186,web_research,active,,L-015
+WT-0091,movement,FHF-96,SRC-186,web_research,active,printed as FHF 96/97; page words: The Model 60 (1957) was the cushion-case skindiver / FHF 96/97 (early Model 60),L-015
+WT-0091,year_from,1957,SRC-186,web_research,active,,L-015
+WT-0092,movement,AS-1700,SRC-186,web_research,active,page words: AS-1700 (later Model 60),L-015
+WT-0093,depth_m,500,SRC-186,web_research,active,,L-015
+WT-0093,movement,ETA-2789,SRC-186,web_research,active,page words: Aquastar Benthos 500 (1970 to 1980) / Reference 110.0 (the original Benthos 500) / ETA 2789 (Benthos 500),L-015
+WT-0093,year_from,1970,SRC-186,web_research,active,,L-015
+WT-0093,year_to,1980,SRC-186,web_research,active,,L-015
+WT-0094,movement,ETA-2452,SRC-188,web_research,active,page words: Accurist Marinograf 15691 Calibre ETA 2452,L-015

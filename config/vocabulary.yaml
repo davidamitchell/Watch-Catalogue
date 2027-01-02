@@ -8,7 +8,7 @@ words:
   fit_status: [direct_drop_in, partial, requires_modification, incompatible]
   source_type: [factory_pdf, web_database, specialist_catalog, bench_measurement, project_doc, chat_research]
   part_type: [barrel_complete, barrel_arbor, mainspring, crystal, gasket, retaining_ring, stem, balance_staff,
-    balance_complete, crown, bezel, dial_holding_ring, rotating_dial_ring, case_ring, spring, bridge_or_cock,
+    balance_complete, balance_wheel, crown, bezel, dial_holding_ring, rotating_dial_ring, case_ring, spring, bridge_or_cock,
     jewel, wheel, rotating_ring, dial_ring, snap_ring, gasket_holding_ring, rotor]
   record_level: [family, calibre, revision]
   relation: [clone_of, based_on, base_calibre, licensed_from, shares_parts]
