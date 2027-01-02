@@ -18,3 +18,5 @@ Batches L-000 to L-010 are described in [`docs/load-history.md`](docs/load-histo
 ### Changed
 - Reworded the names and locations of first-load sources, one conflict's second value and one base calibre note.
 - `check` rejects `disputed` on anything but a fit.
+- Watches (`watches.csv`, `watch_facts.csv`) and part offers (`part_offers.csv`), and `build` writes a watches table.
+- Batch L-011: 61 watches, claims for those with an opened page, part offers for six movements, and movements ZOD-70-72 and ZOD-72B. Not loaded: movements seen only in search results or with no page, listed in `research/watch-leads.csv`.

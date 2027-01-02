@@ -22,7 +22,7 @@ A load has worked when `python -m src.main check` reports no errors, every passi
    - Keep `part_number` and `known_aliases` as text, so leading zeros stay.
    - Check scanned PDFs against the page image.
    - If a parts list points to a base calibre, note it. Do not copy its parts across.
-6. **Add the rows.** Only what passed. Each gets status `active` and the next batch number, such as `L-011` (`movements.csv` and `sources.csv` have neither column). The batch number is given at loading and is not the research folder's name.
+6. **Add the rows.** Only what passed. Each gets status `active` and the next batch number, such as `L-011` (`movements.csv`, `watches.csv` and `sources.csv` have neither column). The batch number is given at loading and is not the research folder's name.
 7. **Check.** Run `python -m src.main format`, then `python -m src.main check`. Fix every error and read every note.
 8. **Record and open a pull request.** One line in `CHANGELOG.md`: batch number, rows loaded, rows refused and why.
 9. **Compare.** Someone compares the added rows with the research file before the merge.
@@ -59,7 +59,9 @@ Find every row with the batch number, set its status to `superseded` and give th
 | A company: name, country, city, founding | `makers.csv` |
 | What ties a movement to its maker or place, why it was made, dates and events | `history.csv` |
 | The first or last year of production | `facts.csv` (`year_from`, `year_to`) and `history.csv` |
-| A watch that used it | `used_in.csv` |
+| A watch | `watches.csv`, identity columns only |
+| A watch's movement, case maker, years, diameter or water resistance | `watch_facts.csv` |
+| Where a part is offered, its price and stock | `part_offers.csv` |
 | Another name for it | `aliases.csv` |
 | A clone, base or licence link | `relations.csv` |
 | A price | `prices.csv` |

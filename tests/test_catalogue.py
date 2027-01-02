@@ -70,6 +70,43 @@ def valid() -> Data:
     return data
 
 
+def watch_claim(value: str, source: str = "SRC-001", watch: str = "WT-0001") -> dict[str, str]:
+    return row(
+        "watch_facts",
+        watch_id=watch,
+        field="movement",
+        value=value,
+        source_id=source,
+        confidence="web_research",
+        status="active",
+        batch="L-001",
+    )
+
+
+def test_watch_claim_must_name_a_known_watch_and_movement(tmp_path: Path) -> None:
+    data = valid()
+    data["watches"] = [row("watches", watch_id="WT-0001", brand="Made Up")]
+    data["watch_facts"] = [watch_claim("XYZ-9", watch="WT-0002")]
+    errors = check(write(tmp_path, data))[0]
+    assert any("WT-0002" in e for e in errors)
+    assert any("XYZ-9" in e for e in errors)
+
+
+def test_built_watches_show_conflict_and_unknown(tmp_path: Path) -> None:
+    data = valid()
+    data["movements"].append(row("movements", movement_id="ABC-2"))
+    data["watches"] = [row("watches", watch_id="WT-0001", brand="Made Up")]
+    data["watch_facts"] = [watch_claim("ABC-1"), watch_claim("ABC-2", "SRC-002")]
+    tables, _ = load(write(tmp_path, data))
+    header, rows = build(tables, "watches")
+    built = dict(zip(header, rows[0], strict=True))
+    assert (built["movement"], built["model"], built["case_maker"]) == (
+        "CONFLICT",
+        "unknown",
+        "unknown",
+    )
+
+
 def claim(
     field: str,
     value: str,

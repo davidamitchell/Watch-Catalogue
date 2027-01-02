@@ -9,7 +9,7 @@ The Watch Catalogue holds movements from many makers. A calibre number alone doe
 
 ## Decision
 
-A movement's identifier is a short prefix for its maker, a hyphen, and the calibre with any spaces removed: `ETA-2824-2` is ETA's calibre 2824-2. The prefix is the maker's identifier in `data/makers.csv`.
+A movement's identifier is a short prefix for its maker, a hyphen, and the calibre with any spaces removed: `ETA-2824-2` is ETA's calibre 2824-2. Where the maker has a row in `data/makers.csv`, the prefix is its identifier there.
 
 ## Alternatives
 

@@ -1,0 +1,23 @@
+watch_id,field,value,source_id,confidence,status,note,batch
+WT-0001,movement,ETA-2783,SRC-117,web_research,active,,L-011
+WT-0002,depth_m,200,SRC-118,web_research,active,printed as 20 ATM,L-011
+WT-0002,movement,ETA-2873,SRC-118,web_research,active,,L-011
+WT-0003,diameter_mm,38,SRC-119,web_research,active,the seller calls the case Monnin style; its maker is not stated,L-011
+WT-0004,diameter_mm,42,SRC-120,web_research,active,the seller calls the case Monnin style; its maker is not stated,L-011
+WT-0005,movement,ZOD-70-72,SRC-121,web_research,active,,L-011
+WT-0006,movement,ZOD-72B,SRC-122,web_research,active,"cases probably from several suppliers, none named",L-011
+WT-0006,year_from,1964,SRC-122,web_research,active,,L-011
+WT-0006,year_to,1971,SRC-122,web_research,active,,L-011
+WT-0007,movement,ZOD-70-72,SRC-123,web_research,active,,L-011
+WT-0008,movement,ZOD-70-72,SRC-123,web_research,active,,L-011
+WT-0009,depth_m,200,SRC-124,web_research,active,printed as 20 ATM,L-011
+WT-0009,movement,ETA-2783,SRC-124,web_research,active,"39 x 41 mm, 20 ATM, signed ETA 2783",L-011
+WT-0010,diameter_mm,38,SRC-125,web_research,active,about 38 mm,L-011
+WT-0010,movement,ETA-2472,SRC-125,web_research,active,,L-011
+WT-0011,depth_m,1000,SRC-126,web_research,active,,L-011
+WT-0011,diameter_mm,37.5,SRC-126,web_research,active,,L-011
+WT-0011,movement,ETA-2472,SRC-126,web_research,active,,L-011
+WT-0012,movement,AS-1700,SRC-128,web_research,active,printed as AS 1700/01,L-011
+WT-0012,movement,ETA-2472,SRC-127,web_research,active,,L-011
+WT-0013,depth_m,183,SRC-129,web_research,active,printed as 600 ft,L-011
+WT-0013,movement,ETA-2452,SRC-129,web_research,active,described as Incabloc,L-011

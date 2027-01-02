@@ -15,3 +15,6 @@ vintage_signals: {columns: [movement_id, signal, confidence, source_id, status, 
 conflicts: {columns: [record_id, attribute, value_a, value_b, source_id, state, note, batch], key: [record_id, attribute, value_a, value_b]}
 relations: {columns: [movement_id, related_to, relation, source_id, confidence, note, status, batch], key: [movement_id, related_to, relation, source_id]}
 aliases: {columns: [alias, movement_id, source_id, status, alias_type, batch], key: [alias, movement_id]}
+watches: {columns: [watch_id, brand, model, reference], key: [watch_id], one_row_per_key: true}
+watch_facts: {columns: [watch_id, field, value, source_id, confidence, status, note, batch], key: [watch_id, field, value, source_id]}
+part_offers: {columns: [movement_id, part_type, part_number, source_id, price, currency, stock, note, as_of, status, batch], key: [movement_id, part_type, source_id]}

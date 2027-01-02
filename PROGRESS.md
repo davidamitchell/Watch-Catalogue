@@ -13,3 +13,7 @@ Imported 16 data tables from a spreadsheet into `data/`. The import was compared
 ## 2027-01-02: Lookup and research
 
 Added the `lookup` command for the parts of a movement and the movements of a part. Added the history of the first loads and the research files, and put the next research on the backlog.
+
+## 2027-01-02: Watches
+
+Added watches and part offers to the catalogue and loaded batch L-011. The backlog items for watches now describe what the data is missing.

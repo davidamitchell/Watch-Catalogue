@@ -22,11 +22,10 @@
 
 **Order**:
 
-- W-0018
-- W-0019
-- W-0020
-- W-0021
-- W-0022
+- W-0023
+- W-0024
+- W-0025
+- W-0027
 - W-0002
 - W-0003
 - W-0004
@@ -36,6 +35,7 @@
 - W-0013
 - W-0008
 - W-0009
+- W-0026
 
 ---
 
@@ -348,17 +348,13 @@ The instructions say each fact lives in one place, and the README's purpose incl
 
 ## W-0018
 
-status: ready
+status: archived
 created: 2027-01-02
 updated: 2027-01-02
 
 ### Outcome
 
-The Aquadive and Zodiac Sea Wolf watches, their movements, cases and parts are in `data/` with a registered source for each claim, through a pull request that follows `docs/loading.md`. Disagreements show both sides and anything unsupported is unknown.
-
-### Context
-
-Seller and collector pages only; no maker's document found. Aquadive: ref 10470/1 has ETA 2783 and ref 10870 has ETA 2873; refs 10839 and 503.305 name no movement. Zodiac Sea Wolf: most references found use the 70-72 or 72B, built on AS 1687/1688, and one cushion-case example is signed ETA 2783. No case maker is named for either. Mainsprings are offered for ETA 2783 and 2873, a balance staff (728 / 723) for both, and a used rotor for the 70-72. No complete balance was found in stock. `data/` has no column for where a part can be bought or its price; settling that is part of this item. Pages, disagreements and pages not to use are in `research/W-0018/checks.md`.
+Replaced by W-0023 to W-0025.
 
 ### Notes
 
@@ -366,19 +362,13 @@ Seller and collector pages only; no maker's document found. Aquadive: ref 10470/
 
 ## W-0019
 
-status: ready
+status: archived
 created: 2027-01-02
 updated: 2027-01-02
 
 ### Outcome
 
-The checked ETA 2452 and 2472 divers, their movements, cases and parts are in `data/` with a registered source for each claim.
-
-The same applies to every diver item (W-0018 to W-0022): each watch records its movement, the parts that can be bought, the asking price where one was seen, the case maker and a source for each; anything unsupported is unknown, disagreements show both sides, and no watch is left off.
-
-### Context
-
-Supported by a page: Andre Pailet Skin Diver, Nivada Grenchen Depthmaster 1000 and Technos Sky Diver (ETA 2472), and Accurist Marin Graf case ref 155 (ETA 2452). One database gives AS 1700/01 for a Technos Sky Diver, so not every one has the 2472. A complete balance (2450-721) is offered for the 2450, 2452 and 2472. Balance staff 724 fits the Incabloc versions and 723 those without. A 2472 barrel spring and winding stem 401 are offered. The Nivada page says Sandoz, Alpha, Le Phare and Vetta used the same case, which is a lead to more watches. Pages are in `research/W-0019/checks.md`.
+Replaced by W-0023 to W-0025.
 
 ### Notes
 
@@ -386,27 +376,13 @@ Supported by a page: Andre Pailet Skin Diver, Nivada Grenchen Depthmaster 1000 a
 
 ## W-0020
 
-status: ready
+status: archived
 created: 2027-01-02
 updated: 2027-01-02
 
 ### Outcome
 
-Each of these divers has a page showing it with its named movement, checked by a second reader, and the parts that can be bought.
-
-### Context
-
-- ETA 2452: Accurist Marinograf Calypsomatic ref 9090 and Ascot Olimpico 20 ATM (search results only so far; the pages did not open)
-- ETA 2789: a Technos diver
-- AS 1903: Baylor Diver Date
-- AS 1700/01: Lucerne
-- Movement given as 8800, maker unknown: Baridex
-- Landeron 248: Tressa chronograph diver
-- Waltham 140-1A: Waltham Rally Racing
-- Bettlach EB 8810, RL 1215, Lapanouse, Saxony: Sheffield All Sport Skin Diver
-- 1686: Vulcain Nautique (one source lists a 1686 made by AS)
-
-Record a case maker wherever a source names one, and use makers that recur to find more watches. EPSA is reported to have supplied many brands.
+Replaced by W-0023 to W-0025.
 
 ### Notes
 
@@ -414,17 +390,13 @@ Record a case maker wherever a source names one, and use makers that recur to fi
 
 ## W-0021
 
-status: ready
+status: archived
 created: 2027-01-02
 updated: 2027-01-02
 
 ### Outcome
 
-Each of these divers has a movement with a source, or a record of what was searched.
-
-### Context
-
-Sentinel 20 Atmosphere and Centenary, Squale, Jawsmere or Josmar, Chateau 5 Atmosphere day date, Yema, Vantage, Sears diver, Scubapro 500, Aqua-Lung, Voit, Orator Sportsman, Webster, Kronatron, Imperial, Caravelle (1061.50, Sea Hunter, Devil Diver), Wittnauer, Elgin, Waltham, Helbros, Stowa, Benrus, Marc Nicolet, Aquastar, Mondaine.
+Replaced by W-0023 to W-0025.
 
 ### Notes
 
@@ -432,16 +404,102 @@ Sentinel 20 Atmosphere and Centenary, Squale, Jawsmere or Josmar, Chateau 5 Atmo
 
 ## W-0022
 
+status: archived
+created: 2027-01-02
+updated: 2027-01-02
+
+### Outcome
+
+Replaced by W-0023 to W-0025.
+
+### Notes
+
+---
+
+## W-0023
+
 status: ready
 created: 2027-01-02
 updated: 2027-01-02
 
 ### Outcome
 
-Each of these divers has its movement and parts recorded with sources, or what was searched.
+Every watch in `data/watches.csv` has a movement claim from an opened page, or a record of what was searched.
 
 ### Context
 
-Checked after the others, as they have pin-lever or pin-pallet movements or come from large makers: Douglas Walbrook, Doxa, Enicar Seapearl, Orient King Diver and Super King Diver, Citizen Challenge Diver, Bulova (Snorkel, Nautilus, Oceanographer), Seiko 5 Sports divers (6106, 6119).
+Most watches have none. `research/watch-leads.csv` holds unchecked statements to start from. No page found names the movement of an Aquadive day-date model. These two pages describe other movements and are not to be used: https://www.emmywatch.com/db/movement/eta--2873/ and https://www.emmywatch.com/db/movement/zodiac--72/.
+
+### Notes
+
+---
+
+## W-0024
+
+status: ready
+created: 2027-01-02
+updated: 2027-01-02
+
+### Outcome
+
+Every movement named for a watch has an offer or a recorded search for its mainspring, balance and stem.
+
+### Context
+
+Offers are in `data/part_offers.csv`. Searched and not found in stock: a complete balance for the ETA 2783, ETA 2873 and Zodiac 70-72, and a balance staff for the Zodiac 70-72.
+
+### Notes
+
+---
+
+## W-0025
+
+status: ready
+created: 2027-01-02
+updated: 2027-01-02
+
+### Outcome
+
+Every watch has a case maker claim from an opened page, or a record of what was searched.
+
+### Context
+
+No watch has one yet. A design name such as "Monnin style" does not say who made a case. A case maker found for one watch is a way to find other watches that used it. EPSA is reported to have supplied many brands.
+
+### Notes
+
+---
+
+## W-0026
+
+status: ready
+created: 2027-01-02
+updated: 2027-01-02
+
+### Outcome
+
+The watches named in `data/used_in.csv` are in `watches.csv` and `watch_facts.csv` with the same sources, and `used_in.csv` is removed.
+
+### Context
+
+Both record which movement a watch uses, and each fact belongs in one place.
+
+### Notes
+
+---
+
+## W-0027
+
+status: needing_refinement
+created: 2027-01-02
+updated: 2027-01-02
+
+### Outcome
+
+An asking price seen for a watch can be recorded with its currency, date and source.
+
+### Context
+
+`data/` has prices for movements and offers for parts, and nothing for watches.
 
 ### Notes

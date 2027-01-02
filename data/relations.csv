@@ -12,3 +12,7 @@ SEL-SW300-1,ETA-2892-2,clone_of,SET-A,web_research,,active,L-000
 SG-ST2130,ETA-2824-2,clone_of,SET-A,web_research,,active,L-000
 SG-ST3600,ETA-6497-1,clone_of,SET-A,web_research,,active,L-000
 SOP-A10-2,Seiko 4L25 (no record),licensed_from,SET-A,web_research,,active,L-000
+ZOD-70-72,AS-1687,based_on,SRC-121,web_research,with an added automatic winding module,active,L-011
+ZOD-70-72,AS-1688,based_on,SRC-121,web_research,with an added automatic winding module,active,L-011
+ZOD-72B,AS-1687,based_on,SRC-122,web_research,,active,L-011
+ZOD-72B,AS-1688,based_on,SRC-122,web_research,,active,L-011
