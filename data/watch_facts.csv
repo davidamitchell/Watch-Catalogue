@@ -43,9 +43,7 @@ WT-0030,movement,UNK-ST173,SRC-156,web_research,active,page words: The 17 jewels
 WT-0032,dated,about 1980,SRC-157,web_research,active,date the page gives,L-013
 WT-0032,movement,ETA-2784,SRC-157,web_research,active,page words: Removing the caseback revealed an ETA cal. 2784,L-013
 WT-0033,case_maker,A. Schild,SRC-165,web_research,active,,L-013
-WT-0033,dated,1960s,SRC-164,web_research,active,date the page gives,L-013
 WT-0033,dated,1960s,SRC-165,web_research,active,date the page gives,L-013
-WT-0033,movement,FEL-4004,SRC-164,web_research,active,page words: calibre Felsa 4004 signed Schild & Co.,L-013
 WT-0033,movement,FEL-4004,SRC-165,web_research,active,page words: A. Schild/Felsa Calibre 4004 / contract case from A. Schild,L-013
 WT-0062,movement,ETA-2452,SRC-142,web_research,active,page words: The ETA 2452 is also in good condition.,L-013
 WT-0063,movement,AS-1903,SRC-144,web_research,active,page words: Caliber: AS 1903,L-013
@@ -68,3 +66,14 @@ WT-0072,movement,ING-EB8810,SRC-162,web_research,active,page words: Manual-windi
 WT-0073,case_maker,Schild & Co,SRC-163,web_research,active,signature inside case back,L-013
 WT-0073,dated,circa 1963,SRC-163,web_research,active,date the page gives,L-013
 WT-0073,movement,FEL-4004,SRC-163,web_research,active,"page words: MOVEMENT: Felsa 4004, automatic, 17 jewels (rotor signed Schild & Co) / Schild Co Swiss",L-013
+WT-0073,movement,FEL-4004,SRC-166,web_research,active,page words: Felsa 4004 17 jewel automatic movement,L-014
+WT-0073,number_called,reference 1573-666,SRC-163,web_research,active,,L-014
+WT-0073,number_called,reference 1573-666,SRC-166,web_research,active,,L-014
+WT-0074,dated,1960s,SRC-164,web_research,active,date the page gives,L-013
+WT-0074,movement,FEL-4004,SRC-164,web_research,active,page words: calibre Felsa 4004 signed Schild & Co.,L-013
+WT-0074,movement,FEL-4004,SRC-167,web_research,active,page words: Felsa/A. Schild 4004 17 jewel automatic movement,L-014
+WT-0074,number_called,reference 1573-666,SRC-167,web_research,active,"one page for Aqua-Lung, Voit, Orator and Schild watches",L-014
+WT-0074,number_called,serial 1573-666,SRC-164,web_research,active,,L-014
+WT-0075,dated,1960s,SRC-168,web_research,active,date the page gives,L-014
+WT-0075,movement,FEL-4004,SRC-168,web_research,active,page words: Felsa Automatic Cal. 4004,L-014
+WT-0075,number_called,reference 1573-666,SRC-168,web_research,active,,L-014

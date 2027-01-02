@@ -23,6 +23,7 @@ words:
 watch_fields:
   movement: movement_id
   case_maker: text
+  number_called: text      # what a page calls a number on the watch, such as a reference or a serial
   dated: text              # the date or period a page gives for the watch, as printed
   year_from: year
   year_to: year_or_present

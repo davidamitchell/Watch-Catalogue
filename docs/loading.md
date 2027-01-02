@@ -60,7 +60,7 @@ Find every row with the batch number, set its status to `superseded` and give th
 | What ties a movement to its maker or place, why it was made, dates and events | `history.csv` |
 | The first or last year of production | `facts.csv` (`year_from`, `year_to`) and `history.csv` |
 | A watch | `watches.csv`, identity columns only |
-| A watch's movement, case maker, production years, dating, diameter or water resistance | `watch_facts.csv` |
+| A watch's movement, case maker, production years, dating, diameter, water resistance or what its number is called | `watch_facts.csv` |
 | Where a part is offered, its price and stock | `part_offers.csv` |
 | Another name for it | `aliases.csv` |
 | A clone, base or licence link | `relations.csv` |
