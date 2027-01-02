@@ -114,7 +114,14 @@ PRIVATE_LINK = re.compile(
 # The chosen differences: (tab, value of the first column, column) -> what the CSV must hold instead.
 CHOSEN = {
     ("Sources", s, "url_or_location"): "private, first load"
-    for s in ("SET-C", "CHAT-NZ", "CHAT-ST")
+    for s in ("SET-C", "CHAT-NZ", "CHAT-ST", "GEM-LOG", "SET-A")
+}
+CHOSEN |= {
+    ("Sources", "GEM-LOG", "source_name"): (
+        "Seiko DB notes and DISCOVERY_LOG (lift angle, 6139A base)"
+    ),
+    ("Conflicts", "SEI-6119A", "value_b"): "PDFs for several calibres not inspected; audit open",
+    ("Relations", "SEI-6139A", "note"): "6139A service manual, reported second-hand",
 }
 
 
@@ -230,7 +237,7 @@ def main(source, data):
             + ", ".join(f"{t}.{c}" for (t, c), w in LEFT_OUT_COLUMNS.items() if w == why)
         )
     print(
-        f"Chosen differences ({len(chosen)}), because the link is to a private chat:",
+        f"Chosen differences ({len(chosen)}), to keep private places and working notes out:",
         *chosen,
         sep="\n  ",
     )

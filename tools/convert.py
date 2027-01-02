@@ -39,8 +39,17 @@ MOVEMENTS = [
     "calibre_group",
     "legacy_id",
 ]
-PRIVATE_SOURCES = {"SET-C", "CHAT-NZ", "CHAT-ST"}  # their location is a link to a private chat
+# Their location is a private chat, sheet or project.
+PRIVATE_SOURCES = {"SET-A", "SET-C", "CHAT-NZ", "CHAT-ST", "GEM-LOG"}
 REDACTED = "private, first load"
+# Working notes in the workbook, reworded: (tab, first column, column) -> text.
+REWORDED = {
+    ("Sources", "GEM-LOG", "source_name"): (
+        "Seiko DB notes and DISCOVERY_LOG (lift angle, 6139A base)"
+    ),
+    ("Conflicts", "SEI-6119A", "value_b"): "PDFs for several calibres not inspected; audit open",
+    ("Relations", "SEI-6139A", "note"): "6139A service manual, reported second-hand",
+}
 
 
 def text(cell):
@@ -96,6 +105,10 @@ def main(source, out):
                     continue
                 if tab == "Sources" and values[0] in PRIVATE_SOURCES:
                     values[columns.index("url_or_location")] = REDACTED
+                values = [
+                    REWORDED.get((tab, values[0], c), v)
+                    for c, v in zip(columns, values, strict=True)
+                ]
                 w.writerow(values)
 
 

@@ -39,7 +39,7 @@ Read a CSV file as text. A spreadsheet program can turn `011503` into `11503` or
 
 ## When a batch is wrong
 
-Find every row with the batch number, set its status to `superseded` and give the reason in `CHANGELOG.md`. Load the corrected rows as a new batch. A movement, source or part row that cannot be superseded is listed in the changelog entry. An unused source does no harm and can stay.
+Find every row with the batch number, set its status to `superseded` and give the reason in `CHANGELOG.md`. Load the corrected rows as a new batch. A movement, source, part or maker row that cannot be superseded is listed in the changelog entry. An unused source does no harm and can stay.
 
 ## Reporting and bigger changes
 

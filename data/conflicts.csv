@@ -10,7 +10,7 @@ ETA-2824-2,year_to,"2002 for volume production, small quantities since (Teddy Ba
 ETA-2824-2,year_to,"still made in limited or Group-only form (Teddy Baldassarre, Grail Watch)",phased out by ETA (Monochrome),SRC-015; SRC-011; SRC-016,open,,L-001
 MIY-82S0,jewels,24 (construction field),21 (quality field),SET-A,resolved,Miyota's specification sheet (SRC-094) prints 21,L-000
 MIY-9015,price_nzd,60-95 estimate,139-267 landed,SET-A; CHAT-NZ,open,,L-000
-SEI-6119A,compatibility confidence,marked verified_oem,handover: PDFs for several calibres not inspected; audit open,GEM-LOG,resolved,"All 49 initial fits checked or marked unverified, L-004 and L-007",L-000
+SEI-6119A,compatibility confidence,marked verified_oem,PDFs for several calibres not inspected; audit open,GEM-LOG,resolved,"All 49 initial fits checked or marked unverified, L-004 and L-007",L-000
 SEI-6138A,mainspring,401615 (Jules Borel),"0.12 mm, 11 mm barrel (caliper checks)",SRC-002,open,,L-000
 SEI-6138B,mainspring,401615 (Jules Borel),"0.12 mm, 11 mm barrel (caliper checks)",SRC-002,resolved,"Seiko's 6138B sheet (SRC-078) prints mainspring 401616, not 401615",L-000
 SEI-NH35,price_nzd,25-50 listing,79-138 landed,SET-A; CHAT-NZ,resolved,not a conflict: different price bases,L-000

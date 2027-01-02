@@ -16,7 +16,7 @@
 
 1. Every row in every data tab of the frozen workbook is in `data/` with the same values, and `python -m src.main build` matches its Movements tab, with each difference listed with its reason.
 2. Every open item in the workbook's backlog is here with its old number, or dropped with a reason.
-3. Anyone who opens the old folder, workbook, message sheet or project sees first that it has moved, and cannot edit it by accident.
+3. Anyone who opens the old folder, workbook, request sheet or project sees first that it has moved, and cannot edit it by accident.
 4. One new batch of research has gone in through a pull request here.
 5. A new session with only this repository has finished one backlog item.
 
@@ -28,14 +28,12 @@
 - W-0001
 - W-0003
 - W-0004
-- W-0006
 - W-0007
+- W-0006
 - W-0005
 - W-0013
 - W-0008
 - W-0009
-- Waiting
-- W-0010
 
 ---
 
@@ -51,7 +49,7 @@ The catalogue and its backlog have moved here: the workbook is locked, a copy ta
 
 ### Notes
 
-Was B-39. Workbook locked and compared on 2027-01-02: 24,463 cells match apart from three links to private chats, and the 5,290 built cells match. Marked done once the pull request is merged and the workbook's Backlog tab is closed. If the change is not merged, the workbook is unlocked and stays the live copy.
+Was B-39. Workbook locked and compared on 2027-01-02: 24,463 cells match apart from three links to private chats, and the 5,290 built cells match. Five more cells were reworded afterwards, listed in `CHANGELOG.md`. Marked done once the pull request is merged and the workbook's Backlog tab is closed. If the change is not merged, the workbook is unlocked and stays the live copy.
 
 ---
 
@@ -83,15 +81,15 @@ updated: 2027-01-02
 
 ### Outcome
 
-Anyone who opens the old Drive folder ("Seiko Compatibility DB"), the "Watch Movement Database" workbook, the RUNBOOK, the DISCOVERY_LOG, a research sheet, the message sheet or the old Claude project sees first that the catalogue has moved here, and when. Nothing there can be edited by accident, the instructions of the Watch Catalogue project no longer point to the workbook, and findings in the discovery log that still matter are claims, notes or backlog items here.
+Anyone who opens the old Drive folder ("Seiko Compatibility DB"), the "Watch Movement Database" workbook, the RUNBOOK, the DISCOVERY_LOG, a research sheet, the sheet used to send work requests or the earlier chat project sees first that the catalogue has moved here, and when. Nothing there can be edited by accident, the instructions of the Watch Catalogue project no longer point to the workbook, and findings in the discovery log that still matter are claims, notes or backlog items here.
 
 ### Context
 
-Nothing is deleted from Drive, and scanned evidence stays there. The two Lookup input cells stay usable, marked with the date the workbook was frozen. The catalogue-research message sheet stays as the place Grok is given work, with a line saying the catalogue is here.
+Nothing is deleted from Drive, and scanned evidence stays there. The two Lookup input cells stay usable, marked with the date the workbook was frozen. The sheet used to send work requests stays, with a line saying the catalogue is here.
 
 ### Notes
 
-Was B-40, which now includes B-20. Starts once W-0001 is done. Manual steps: remove the workbook paragraph from the project instructions, give the Drive folder a name starting MOVED, turn off Gemini's scheduled check.
+Was B-40, which now includes B-20. Starts once W-0001 is done. Manual steps: remove the workbook paragraph from the project instructions, give the Drive folder a name starting MOVED, turn off the scheduled check on that sheet.
 
 ---
 
@@ -103,11 +101,7 @@ updated: 2027-01-02
 
 ### Outcome
 
-A new session that has only this repository has finished one backlog item without needing anything from the old project, and the project coordinator has finished one backlog item.
-
-### Context
-
-The older chats stay where they are, because some sources link to them and moving a chat deletes the original.
+A new session that has only this repository has finished one backlog item without needing anything from the earlier project, and so has the session that plans the project's work.
 
 ### Notes
 
@@ -194,7 +188,7 @@ Each claim citing SET-A, SET-C or GEM-CAL cites a registered page instead, or is
 
 ### Context
 
-450 active claims cite one of the three data sets. Replacing them through new research may be cheaper than tracing them.
+450 active rows in `data/facts.csv` cite one of the three data sets. Rows in other files that cite them are outside this item. Replacing them through new research may be cheaper than tracing them.
 
 ### Notes
 
@@ -210,11 +204,11 @@ updated: 2027-01-02
 
 ### Outcome
 
-Grok has sent one piece of research through this repository, or the reason it cannot is written here and it keeps using the message sheet.
+One piece of research from an outside researcher has arrived as a pull request here, or the reason it cannot is written here and the researcher keeps using the shared sheet.
 
 ### Context
 
-Grok has said it would hand in research as a pull request; this is not tested. Watching the message sheet for work is tested.
+Submitting research as a pull request is not tested. Sending it through the shared sheet is.
 
 ### Notes
 
@@ -224,21 +218,17 @@ Was B-42.
 
 ## W-0010
 
-status: needing_refinement
+status: archived
 created: 2027-01-02
 updated: 2027-01-02
 
 ### Outcome
 
-The cause of two earlier items being marked done before their checks were made is written down here.
-
-### Context
-
-The two items were the audit of the project's documents and the column definitions. Both were later checked and completed.
+The cause of two earlier items being marked done before their checks is recorded.
 
 ### Notes
 
-Was B-18. Waits on an explanation from the coordinator of the previous project, which cannot be reached from this one.
+Was B-18. Dropped at the move: it concerns how earlier work was run, not the catalogue.
 
 ---
 
@@ -266,11 +256,11 @@ updated: 2027-01-02
 
 ### Outcome
 
-Gemini picks up message sheet rows without being opened.
+Rows on the request sheet are picked up without anyone prompting.
 
 ### Notes
 
-Was B-34. Dropped at the move: Gemini has no part in the repository's process, and no work depends on it.
+Was B-34. Dropped at the move: nothing in the repository's process depends on it.
 
 ---
 
