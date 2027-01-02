@@ -1,7 +1,9 @@
 watch_id,field,value,source_id,confidence,status,note,batch
 WT-0001,movement,ETA-2783,SRC-117,web_research,active,,L-011
+WT-0002,dated,1970s,SRC-118,web_research,active,date the page gives,L-013
 WT-0002,depth_m,200,SRC-118,web_research,active,printed as 20 ATM,L-011
 WT-0002,movement,ETA-2873,SRC-118,web_research,active,,L-011
+WT-0003,dated,1970s,SRC-119,web_research,active,date the page gives,L-013
 WT-0003,diameter_mm,38,SRC-119,web_research,active,the seller calls the case Monnin style; its maker is not stated,L-011
 WT-0004,diameter_mm,42,SRC-120,web_research,active,the seller calls the case Monnin style; its maker is not stated,L-011
 WT-0005,movement,ZOD-70-72,SRC-121,web_research,active,,L-011
@@ -12,6 +14,7 @@ WT-0007,movement,ZOD-70-72,SRC-123,web_research,active,,L-011
 WT-0008,movement,ZOD-70-72,SRC-123,web_research,active,,L-011
 WT-0009,depth_m,200,SRC-124,web_research,active,printed as 20 ATM,L-011
 WT-0009,movement,ETA-2783,SRC-124,web_research,active,"39 x 41 mm, 20 ATM, signed ETA 2783",L-011
+WT-0010,dated,1970,SRC-125,web_research,active,date the page gives,L-013
 WT-0010,diameter_mm,38,SRC-125,web_research,active,about 38 mm,L-011
 WT-0010,movement,ETA-2472,SRC-125,web_research,active,,L-011
 WT-0011,depth_m,1000,SRC-126,web_research,active,,L-011
@@ -19,5 +22,49 @@ WT-0011,diameter_mm,37.5,SRC-126,web_research,active,,L-011
 WT-0011,movement,ETA-2472,SRC-126,web_research,active,,L-011
 WT-0012,movement,AS-1700,SRC-128,web_research,active,printed as AS 1700/01,L-011
 WT-0012,movement,ETA-2472,SRC-127,web_research,active,,L-011
+WT-0013,dated,1960s,SRC-129,web_research,active,date the page gives,L-013
 WT-0013,depth_m,183,SRC-129,web_research,active,printed as 600 ft,L-011
 WT-0013,movement,ETA-2452,SRC-129,web_research,active,described as Incabloc,L-011
+WT-0017,dated,circa 1970,SRC-143,web_research,active,date the page gives,L-013
+WT-0017,movement,AS-1903,SRC-143,web_research,active,page words: the automatic Caliber AS1903 features a date window,L-013
+WT-0018,dated,1960s,SRC-145,web_research,active,date the page gives,L-013
+WT-0018,movement,AS-1700,SRC-145,web_research,active,page words: The AS Schilds 1700/01 movement is running strong,L-013
+WT-0019,movement,UNK-8800,SRC-146,web_research,active,page words: Caliber: 8800,L-013
+WT-0022,movement,UNK-RL1215,SRC-148,web_research,active,page words: Caliber: RL 1215,L-013
+WT-0023,movement,UNK-1686,SRC-149,web_research,active,page words: Movement: Caliber 1686 17 jewel movement,L-013
+WT-0027,dated,late 1960s-1970s,SRC-154,web_research,active,date the page gives,L-013
+WT-0028,case_maker,"Hung Kee Metal, Hong Kong",SRC-153,web_research,active,"movement signed RO Time, 1 jewel, no calibre; page words: RO TIME LTD | 1 JEWEL | UNADJUSTED | SWISS PARTS | HONG KONG ASSEMBLED / HONG KONG CASE | MANUFACTURED BY HUNG KEE METAL",L-013
+WT-0028,dated,1960s,SRC-153,web_research,active,date the page gives,L-013
+WT-0030,case_maker,"Conde Co., Hong Kong",SRC-155,web_research,active,,L-013
+WT-0030,case_maker,"Conde Co., Hong Kong",SRC-156,web_research,active,,L-013
+WT-0030,dated,1970s,SRC-156,web_research,active,date the page gives,L-013
+WT-0030,movement,STD-ST92,SRC-155,web_research,active,page words: STANDARD TIME | ST 92 | SEVENTEEN 17 JEWELS / CONDE CO. | CASE MADE IN HONG KONG,L-013
+WT-0030,movement,UNK-ST173,SRC-156,web_research,active,page words: The 17 jewels ST 173 automatic movement / CONDE CO. CASE MADE IN HONG KONG,L-013
+WT-0032,dated,about 1980,SRC-157,web_research,active,date the page gives,L-013
+WT-0032,movement,ETA-2784,SRC-157,web_research,active,page words: Removing the caseback revealed an ETA cal. 2784,L-013
+WT-0033,case_maker,A. Schild,SRC-165,web_research,active,,L-013
+WT-0033,dated,1960s,SRC-164,web_research,active,date the page gives,L-013
+WT-0033,dated,1960s,SRC-165,web_research,active,date the page gives,L-013
+WT-0033,movement,FEL-4004,SRC-164,web_research,active,page words: calibre Felsa 4004 signed Schild & Co.,L-013
+WT-0033,movement,FEL-4004,SRC-165,web_research,active,page words: A. Schild/Felsa Calibre 4004 / contract case from A. Schild,L-013
+WT-0062,movement,ETA-2452,SRC-142,web_research,active,page words: The ETA 2452 is also in good condition.,L-013
+WT-0063,movement,AS-1903,SRC-144,web_research,active,page words: Caliber: AS 1903,L-013
+WT-0064,movement,FHF-908,SRC-147,web_research,active,page words: Caliber: FHF 908,L-013
+WT-0065,dated,1960,SRC-150,web_research,active,date the page gives,L-013
+WT-0065,movement,UNK-2472,SRC-150,web_research,active,"page words: signed, self-winding caliber 2472, 17 jewels",L-013
+WT-0066,dated,1960s,SRC-151,web_research,active,"dial and hands from 530016, case and bezel from 241117",L-013
+WT-0066,movement,ETA-46.11,SRC-151,web_research,active,"page words: Automatic movement, calibre 46.11 (ETA); the watch has a 530016 dial and hands in a 241117 case, and the page does not say which the movement belongs to",L-013
+WT-0067,dated,1965,SRC-152,web_research,active,date the page gives,L-013
+WT-0067,movement,FE-5611,SRC-152,web_research,active,page words: automatic caliber FE 5611 with date quickset,L-013
+WT-0068,dated,1970s,SRC-158,web_research,active,date the page gives,L-013
+WT-0068,movement,ETA-2784,SRC-158,web_research,active,"page words: Caliber Eta 2784, 25 jewels",L-013
+WT-0069,movement,ETA-2784,SRC-159,web_research,active,"page words: ""SCUBAPRO"" stamped ETA 2784 automatic",L-013
+WT-0070,dated,circa 1970,SRC-160,web_research,active,date the page gives,L-013
+WT-0070,movement,AS-1902,SRC-160,web_research,active,page words: powered by A. Schild cal. 1902/03 Swiss automatic movement,L-013
+WT-0071,dated,1970s,SRC-161,web_research,active,date the page gives,L-013
+WT-0071,movement,BAU-158,SRC-161,web_research,active,page words: Stamped Baumgartner 158 31/7 automatic movement,L-013
+WT-0072,dated,1970s,SRC-162,web_research,active,date the page gives,L-013
+WT-0072,movement,ING-EB8810,SRC-162,web_research,active,page words: Manual-winding Swiss Ingraham EB 8810 manual-wound mechanical movement.,L-013
+WT-0073,case_maker,Schild & Co,SRC-163,web_research,active,signature inside case back,L-013
+WT-0073,dated,circa 1963,SRC-163,web_research,active,date the page gives,L-013
+WT-0073,movement,FEL-4004,SRC-163,web_research,active,"page words: MOVEMENT: Felsa 4004, automatic, 17 jewels (rotor signed Schild & Co) / Schild Co Swiss",L-013

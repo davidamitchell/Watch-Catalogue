@@ -23,6 +23,7 @@ words:
 watch_fields:
   movement: movement_id
   case_maker: text
+  dated: text              # the date or period a page gives for the watch, as printed
   year_from: year
   year_to: year_or_present
   diameter_mm: number      # case diameter

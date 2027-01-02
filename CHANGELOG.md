@@ -21,3 +21,4 @@ Batches L-000 to L-010 are described in [`docs/load-history.md`](docs/load-histo
 - Watches (`watches.csv`, `watch_facts.csv`) and part offers (`part_offers.csv`), and `build` writes a watches table.
 - Batch L-011: 61 watches, claims for those with an opened page, part offers for six movements, and movements ZOD-70-72 and ZOD-72B. Not loaded: movements seen only in search results or with no page, listed in `research/watch-leads.csv`.
 - Batch L-012: one offer for a Zodiac 70-72 balance staff.
+- Batch L-013: 12 watches, 47 watch claims and the movements they name, and a `dated` field for the date a page gives a watch. Not loaded: entries with no page, two dates whose page words were not read, and the movement of the Chateau day date, whose page gives a signature and jewel count but no calibre.
