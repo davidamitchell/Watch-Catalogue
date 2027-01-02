@@ -11,11 +11,11 @@ The Watch Catalogue records measurements and other facts about watch movements. 
 
 Each value is stored as a claim: one row in `data/facts.csv` giving the movement, the field, the value and its source. It also has a confidence, set by whoever adds the row from the kind of evidence behind it. From strongest to weakest these are: the maker's own document, a measurement, a parts supplier's cross-reference, another web page, an earlier AI chat with no page opened, and no page at all.
 
-A claim's status is `active`, `superseded` or `disputed`. A claim is never overwritten: to correct one, mark it `superseded` and add a new row. Claims that disagree both stay `active`.
+A claim's status is `active` or `superseded`. A claim is never overwritten: to correct one, mark it `superseded` and add a new row. Claims that disagree both stay `active`.
 
 A second table, one row per movement with one column per field, is built from the claims and is not stored. Each cell shows the value of the strongest active claim, `CONFLICT` when the strongest claims disagree, or `unknown` when there is no active claim.
 
-Because only active claims are shown, marking a claim `disputed` would hide it, so `disputed` is not used on claims. It is used for fits (a statement that a part does or does not fit a movement), which are listed with their status shown. A separate hand-written file, `data/conflicts.csv`, records disagreements that the built table would not reveal, such as a weaker claim that differs from a stronger one.
+A third status, `disputed`, is only for fits (statements that a part does or does not fit a movement), which are listed with their status shown. On a claim it would hide the value from the built table. A separate hand-written file, `data/conflicts.csv`, records disagreements that the built table would not reveal, such as a weaker claim that differs from a stronger one.
 
 Data is added in batches, and each added row of claims, fits and other findings carries its batch number. Rows that register a movement or a source do not.
 

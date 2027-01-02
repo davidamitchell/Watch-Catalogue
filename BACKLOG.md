@@ -446,7 +446,7 @@ Every movement named for a watch has an offer or a recorded search for its mains
 
 ### Context
 
-Offers are in `data/part_offers.csv`. Searched and not found in stock: a complete balance for the ETA 2783, ETA 2873 and Zodiac 70-72, and a balance staff for the Zodiac 70-72.
+Offers are in `data/part_offers.csv`. Searched and not found in stock: a complete balance for the ETA 2873 and the Zodiac 70-72. A complete balance for the ETA 2783 on https://www.ebay.com/itm/124924539777 is unconfirmed.
 
 ### Notes
 

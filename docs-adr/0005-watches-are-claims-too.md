@@ -9,7 +9,7 @@ The Watch Catalogue records watch movements and the parts that fit them. It also
 
 ## Decision
 
-`data/watches.csv` holds one row per watch: a number such as `WT-0001`, the brand, the model and the maker's reference. The number is never changed or reused. A different reference is a different watch. A model or reference that is not known is left empty and shown as unknown.
+`data/watches.csv` holds one row per watch: a number such as `WT-0001`, the brand, the model and the maker's reference. The number is never changed or reused. A different reference is a different watch. A model or reference that is not known is left empty and shown as unknown. Where the name itself is uncertain, both readings go in the field, joined by "or".
 
 Everything else about a watch is a claim in `data/watch_facts.csv`, with its source: its movement, case maker, years, case diameter and water resistance. The claim rules are those for movements: nothing is overwritten, claims that disagree both stay, and a table built from the claims shows the strongest one, `CONFLICT` when the strongest disagree, or `unknown` when there is none. A movement claim names a movement listed in `data/movements.csv`.
 

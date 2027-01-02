@@ -12,11 +12,12 @@ ETA-2472,balance_staff,723,SRC-138,108,CHF,not stated,never used; for movements 
 ETA-2472,balance_staff,U2226/U3136,SRC-140,,,not stated,"calibre database: U2226 with screws, U3136 without; no stock",2027-01-02,active,L-011
 ETA-2472,mainspring,,SRC-139,20,EUR,in stock,printed as barrel spring,2027-01-02,active,L-011
 ETA-2472,stem,401,SRC-139,15,EUR,in stock,,2027-01-02,active,L-011
-ETA-2783,balance_complete,721,SRC-133,,,not stated,the research gives this number for the ETA 2783 and 2873 pages together,2027-01-02,active,L-011
+ETA-2783,balance_complete,721,SRC-133,,,not stated,listed as the complete balance,2027-01-02,active,L-011
 ETA-2783,balance_staff,728/723,SRC-136,6.90,EUR,not stated,"original, new old stock, in a 2750 to 2789 listing",2027-01-02,active,L-011
 ETA-2783,mainspring,,SRC-130,16.88,EUR,in stock,5 left,2027-01-02,active,L-011
 ETA-2783,mainspring,,SRC-132,19.00,USD,out of stock,"listed for 2783, 2770, 2789 and 2790",2027-01-02,active,L-011
-ETA-2873,balance_complete,721,SRC-134,,,not stated,the research gives this number for the ETA 2783 and 2873 pages together,2027-01-02,active,L-011
+ETA-2873,balance_complete,721,SRC-134,,,not stated,listed as the complete balance,2027-01-02,active,L-011
 ETA-2873,balance_staff,728/723,SRC-136,7.90,EUR,not stated,"original, new old stock, in a 2850 to 2879 listing",2027-01-02,active,L-011
 ETA-2873,mainspring,,SRC-131,18.00,USD,in stock,"listed for 2871, 2873 and 2879; no count or size given",2027-01-02,active,L-011
+ZOD-70-72,balance_staff,70-724,SRC-141,314,SEK,in stock,"new old stock; one left; for 70, 72, 74, 75, 76, 78, 86 and 88",2027-01-02,active,L-012
 ZOD-70-72,rotor,,SRC-135,55,EUR,in stock,used; one,2027-01-02,active,L-011

@@ -25,6 +25,7 @@ A claim is one value for one movement, such as its height or the year it first a
 python -m src.main check    # errors and notes, also run on every pull request
 python -m src.main build    # writes build/movements.csv and build/watches.csv
 python -m src.main format   # sorts the rows of each file
+# lookup covers movement parts only; case parts are in data/case_parts.csv
 python -m src.main lookup SEI-6119C        # parts recorded for a movement
 python -m src.main lookup --part 401615    # movements recorded for a part
 ```
