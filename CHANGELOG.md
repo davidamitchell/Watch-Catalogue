@@ -17,3 +17,5 @@ Batches L-000 to L-010 were loaded in the workbook. Its CHANGELOG tab holds the 
 
 ### Changed
 - The catalogue is now edited here. The Google workbook is frozen.
+- Rewritten in `data/`, where they differ from the workbook: the locations of sources GEM-LOG and SET-A (now "private, first load"), the name of GEM-LOG, the SEI-6119A compatibility conflict's second value and the SEI-6139A base calibre note.
+- `check` rejects `disputed` on anything but a fit.

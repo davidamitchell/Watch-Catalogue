@@ -124,6 +124,11 @@ def test_valid_data_has_no_errors(tmp_path: Path) -> None:
         ),
         ("vocabulary", lambda d: d["facts"][0].update(confidence="sure"), "not an allowed word"),
         ("empty vocabulary", lambda d: d["parts"][0].update(status=""), "not an allowed word"),
+        (
+            "disputed is for fits",
+            lambda d: d["facts"][0].update(status="disputed"),
+            "for fits only",
+        ),
         ("claim field", lambda d: d["facts"][0].update(field="colour"), "not an allowed word"),
         ("source exists", lambda d: d["facts"][0].update(source_id="SRC-999"), "does not exist"),
         (

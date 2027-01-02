@@ -121,6 +121,8 @@ def check_words(tables: Tables) -> list[str]:
             for column in VOCABULARY_COLUMNS:
                 if column in row and row[column] not in WORDS[column]:
                     errors.append(f"{name}: {column} {row[column]!r} is not an allowed word")
+            if row.get("status") == "disputed" and name not in ("compatibility", "case_parts"):
+                errors.append(f"{name}: status 'disputed' is for fits only")
             if name == "facts" and row["field"] not in FIELDS:
                 errors.append(f"facts: field {row['field']!r} is not an allowed word")
     return errors

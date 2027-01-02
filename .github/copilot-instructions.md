@@ -4,7 +4,7 @@
 
 This repository is a curated catalogue of watch movements, with their measurements and history, and the cases and parts that fit them. The catalogue is the CSV files in `data/`, and this repository is the only place it is edited. The Google workbook it came from is frozen.
 
-Write repository text as plain statements about the work. Leave out who asked for or said something, and filler.
+Write repository text as plain statements about the work. Leave out who asked for or said something, and filler. Commit messages and pull request text carry no links to AI chats or sessions, and no AI co-author lines.
 
 ---
 
@@ -28,7 +28,7 @@ Write repository text as plain statements about the work. Leave out who asked fo
 
 ## Session Start and End
 
-Read `BACKLOG.md` first. At the end of every task, update `BACKLOG.md`, `PROGRESS.md`, and `learnings.md`.
+Read `BACKLOG.md` first. At the end of every task except loading a batch, update `BACKLOG.md`, `PROGRESS.md`, and `learnings.md`.
 
 ---
 
