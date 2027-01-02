@@ -2,7 +2,7 @@
 
 A curated catalogue of watch movements, with their measurements and history, and the cases and parts that fit them.
 
-**Status:** this repository is the live catalogue. The Google workbook it came from is frozen. How data gets in is in [`docs/loading.md`](docs/loading.md).
+**Status:** this repository is the live catalogue. The Google workbook it came from is frozen. How data gets in is in [`docs/loading.md`](docs/loading.md). Looking up parts by movement, or movements by part, is still only in the workbook's Lookup tab, which does not see anything added here.
 
 ## Setup
 

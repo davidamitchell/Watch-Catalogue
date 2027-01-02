@@ -15,14 +15,14 @@ A load has worked when `python -m src.main check` reports no errors, every passi
    - `could not open`: the page does not load.
 
    Every page is opened for measurements, fits and anything else that could lead to a wrong purchase. For history, use and reputation, one page in five is opened, spread across the movements, and the rest are marked `not opened, sample passed`. If any fails, open them all. Opinions and reviews are weighed, not checked.
-4. **Register sources.** Look for the page in `data/sources.csv` first. If it is not there, add it with the next free `SRC-` number. Evidence files (PDFs, saved listings) are other people's documents and stay outside the repository, named `SRC-XXX_short-name`. If a page cannot be saved, the exact words in the research file are the record.
+4. **Register sources.** Look for the page in `data/sources.csv` first. If it is not there, add it with the next free `SRC-` number. Evidence files (PDFs, saved listings) are other people's documents and stay outside the repository, in the `Sources` folder of the old Drive folder, named `SRC-XXX_short-name` and never altered once they have a `source_id`. If a page cannot be saved, the exact words in the research file are the record.
 5. **Convert.** Write statements in your own words. Use at most two sources for one claim. Sizes are in mm and beat rate in vph. Set confidence from the meanings below. If a value was converted, keep the printed one in the note.
    - Split grouped case references: `6119-6020/6023` is two rows.
    - Check `aliases.csv` and `parts.known_aliases` before adding a movement or part.
    - Keep `part_number` and `known_aliases` as text, so leading zeros stay.
    - Check scanned PDFs against the page image.
    - If a parts list points to a base calibre, note it. Do not copy its parts across.
-6. **Add the rows.** Only what passed. Each gets status `active` and the next batch number, such as `L-011`. The batch number is given at loading and is not the research folder's name.
+6. **Add the rows.** Only what passed. Each gets status `active` and the next batch number, such as `L-011` (`movements.csv` and `sources.csv` have neither column). The batch number is given at loading and is not the research folder's name.
 7. **Check.** Run `python -m src.main format`, then `python -m src.main check`. Fix every error and read every note.
 8. **Record and open a pull request.** One line in `CHANGELOG.md`: batch number, rows loaded, rows refused and why.
 9. **Compare.** Someone compares the added rows with the research file before the merge.
@@ -40,6 +40,12 @@ Read a CSV file as text. A spreadsheet program can turn `011503` into `11503` or
 ## When a batch is wrong
 
 Find every row with the batch number, set its status to `superseded` and give the reason in `CHANGELOG.md`. Load the corrected rows as a new batch. A movement, source or part row that cannot be superseded is listed in the changelog entry. An unused source does no harm and can stay.
+
+## Reporting and bigger changes
+
+- "Ran it", "opened it" and "checked it" mean exactly that. Say what was not done.
+- After a research job, note in the backlog item how many checked rows held up. If more than one in ten fail in two jobs running, give that kind of work to someone else.
+- A change to layout or process, or to more than 50 rows, is challenged by a second reviewer before it is made.
 
 ## Where things go
 
@@ -84,7 +90,7 @@ Identity:
 Values:
 
 - A range is one value, written `low to high`.
-- Years are `1982`, or `1950s` for a decade. `date_position` and `crown_position` are a clock number, 1 to 12.
+- Years are `1982`, or `1950s` for a decade. `year_to` may also be `present`. `date_position` and `crown_position` are a clock number, 1 to 12.
 - Yes or no fields take `yes` or `no`, `winding` takes `automatic` or `manual`, and exceptions go in the note.
 - `diameter_mm`: casing diameter as the maker prints it, with the overall or bare diameter in the note (an NH35 is measured with its dial holding spacer on). `height_mm`: total height. `stem_height_mm`: from the dial seat down to the centre of the stem.
 - `hand_hole_sizes`: hour/minute/second in mm.

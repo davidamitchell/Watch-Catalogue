@@ -7,6 +7,8 @@ New entries go under `## [Unreleased]` at the top. On release, move them to a da
 
 ## [Unreleased]
 
+Batches L-000 to L-010 were loaded in the workbook. Its CHANGELOG tab holds the reasons for rows they marked `superseded`.
+
 ### Added
 - Repository setup: standard files only, no data yet.
 - Trial copy of the catalogue data in `data/`.
