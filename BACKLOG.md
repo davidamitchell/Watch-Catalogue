@@ -326,11 +326,11 @@ updated: 2027-01-02
 
 ### Outcome
 
-The research files behind the loaded batches are in `research/`.
+The research sheets behind batches L-001, L-005, L-006, L-008, L-009 and L-010 are in `research/B-4/` and `research/B-21/`.
 
 ### Notes
 
-`research/B-21/` and `research/B-4/`. The later check results are summarised in `docs/load-history.md`.
+No sheet was made for the other batches.
 
 ---
 
@@ -360,7 +360,7 @@ The Aquadive and Zodiac Sea Wolf watches, their movements, cases and parts are i
 
 ### Context
 
-Seller and collector pages only; no maker's document found. Aquadive: ref 10470/1 has ETA 2783 and ref 10870 has ETA 2873; refs 10839 and 503.305 name no movement. Zodiac Sea Wolf: most references found use the 70-72 or 72B, built on AS 1687/1688, and one cushion-case example is signed ETA 2783. No case maker is named for either. Mainsprings are offered for ETA 2783 and 2873, a balance staff (728 / 723) for both, and a used rotor for the 70-72. No complete balance was found in stock. `data/` has no column for where a part can be bought or its price; settling that is part of this item.
+Seller and collector pages only; no maker's document found. Aquadive: ref 10470/1 has ETA 2783 and ref 10870 has ETA 2873; refs 10839 and 503.305 name no movement. Zodiac Sea Wolf: most references found use the 70-72 or 72B, built on AS 1687/1688, and one cushion-case example is signed ETA 2783. No case maker is named for either. Mainsprings are offered for ETA 2783 and 2873, a balance staff (728 / 723) for both, and a used rotor for the 70-72. No complete balance was found in stock. `data/` has no column for where a part can be bought or its price; settling that is part of this item. Pages, disagreements and pages not to use are in `research/W-0018/checks.md`.
 
 ### Notes
 
@@ -374,11 +374,13 @@ updated: 2027-01-02
 
 ### Outcome
 
-The checked ETA 2452 and 2472 divers, their movements and parts are in `data/` with a registered source for each claim.
+The checked ETA 2452 and 2472 divers, their movements, cases and parts are in `data/` with a registered source for each claim.
+
+The same applies to every diver item (W-0018 to W-0022): each watch records its movement, the parts that can be bought, the asking price where one was seen, the case maker and a source for each; anything unsupported is unknown, disagreements show both sides, and no watch is left off.
 
 ### Context
 
-Supported by a page: Andre Pailet Skin Diver, Nivada Grenchen Depthmaster 1000 and Technos Sky Diver (ETA 2472), and Accurist Marin Graf case ref 155 (ETA 2452). One database gives AS 1700/01 for a Technos Sky Diver, so not every one has the 2472. A complete balance (2450-721) is offered for the 2450, 2452 and 2472. Balance staff 724 fits the Incabloc versions and 723 those without.
+Supported by a page: Andre Pailet Skin Diver, Nivada Grenchen Depthmaster 1000 and Technos Sky Diver (ETA 2472), and Accurist Marin Graf case ref 155 (ETA 2452). One database gives AS 1700/01 for a Technos Sky Diver, so not every one has the 2472. A complete balance (2450-721) is offered for the 2450, 2452 and 2472. Balance staff 724 fits the Incabloc versions and 723 those without. A 2472 barrel spring and winding stem 401 are offered. The Nivada page says Sandoz, Alpha, Le Phare and Vetta used the same case, which is a lead to more watches. Pages are in `research/W-0019/checks.md`.
 
 ### Notes
 

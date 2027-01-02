@@ -14,6 +14,8 @@ Batches L-000 to L-010 were loaded before the catalogue came to this repository.
 - 58 history rows, 16 used-in rows, 5 makers, 8 conflicts and 33 sources (SRC-005 to SRC-037), for six movements.
 - 54 of 127 research rows not loaded: 23 failed, 12 could not be opened, 6 held no claim, and 13 were repeats or covered a sibling calibre only.
 
+Between batches, SRC-038 to SRC-050 were added as sources and the notes on SRC-001 and SRC-004 corrected.
+
 ## L-002, 2027-01-01: names and disputes
 
 - 20 claims and 1 alias added. 6 first-load claims superseded.

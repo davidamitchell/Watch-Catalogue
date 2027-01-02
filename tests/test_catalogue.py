@@ -394,3 +394,37 @@ def test_lookup_command_says_when_nothing_matches(
     write(tmp_path, valid())
     assert main(["lookup", "ABC-404", "--data", str(tmp_path)]) == 0
     assert capsys.readouterr().out == "No matches\n"
+
+
+def test_lookup_ignores_case_and_leaves_out_withdrawn_fits_by_part(tmp_path: Path) -> None:
+    data = valid()
+    data["compatibility"] = [
+        row("compatibility", movement_id="ABC-1", part_number="AB1", status="active"),
+        row("compatibility", movement_id="ABC-2", part_number="AB1", status="superseded"),
+    ]
+    tables = load(write(tmp_path, data))[0]
+    assert [r[0] for r in lookup(tables, "ab1", by_part=True)[1]] == ["ABC-1"]
+    assert [r[0] for r in lookup(tables, "abc-1")[1]] == ["AB1"]
+
+
+def test_lookup_command_prints_csv(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    data = valid()
+    data["compatibility"] = [
+        row("compatibility", movement_id="ABC-1", part_number="7", status="active", notes="a, b")
+    ]
+    write(tmp_path, data)
+    assert main(["lookup", "--part", "7", "--data", str(tmp_path)]) == 0
+    assert capsys.readouterr().out.splitlines() == [
+        "movement_id,family,fit_status,confidence,notes,status",
+        'ABC-1,1x,,,"a, b",active',
+    ]
+
+
+@pytest.mark.parametrize("args", [["lookup"], ["check", "--part"], ["check", "ABC-1"]])
+def test_lookup_arguments_are_checked(args: list[str]) -> None:
+    with pytest.raises(SystemExit):
+        main(args)
+
+
+def test_lookup_stops_on_unreadable_data(tmp_path: Path) -> None:
+    assert main(["lookup", "ABC-1", "--data", str(tmp_path)]) == 1

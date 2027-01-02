@@ -326,7 +326,7 @@ def lookup(tables: Tables, key: str, by_part: bool = False) -> tuple[list[str], 
     rows = [
         [r[shown]] + [other.get(r[shown], {}).get(c, "") for c in about] + [r[c] for c in fit]
         for r in tables["compatibility"]
-        if r[match] == key and r["status"] != "superseded"
+        if r[match].casefold() == key.casefold() and r["status"] != "superseded"
     ]
     return [shown, *about, *fit], rows
 
