@@ -1,8 +1,8 @@
 # Watch Catalogue
 
-A curated catalogue of watch movements, with their measurements and history, and the cases and parts that fit them.
+A curated catalogue of watch movements, with their measurements and history, and the cases and parts that fit them. It is for judging what fits what, and for checking listings, starting with vintage divers from smaller makers that use widely used movements.
 
-**Status:** this repository is the live catalogue. The Google workbook it came from is frozen. How data gets in is in [`docs/loading.md`](docs/loading.md). Looking up parts by movement, or movements by part, is still only in the workbook's Lookup tab, which does not see anything added here.
+**Status:** this repository is the live catalogue. The Google workbook it came from is frozen. How data gets in is in [`docs/loading.md`](docs/loading.md).
 
 ## Setup
 
@@ -25,6 +25,8 @@ A claim is one value for one movement, such as its height or the year it first a
 python -m src.main check    # errors and notes, also run on every pull request
 python -m src.main build    # writes build/movements.csv, one row per movement
 python -m src.main format   # sorts the rows of each file
+python -m src.main lookup SEI-6119C        # parts recorded for a movement
+python -m src.main lookup --part 401615    # movements recorded for a part
 ```
 
 In the built table a value comes from the claim with the strongest confidence. `CONFLICT` means the strongest claims disagree, and `unknown` means there is no claim.
@@ -32,8 +34,8 @@ In the built table a value comes from the claim with the strongest confidence. `
 ## Layout
 
 - `data/`: one CSV file per table
-- `docs/`: how data is loaded
-- `research/`: research waiting to be checked and loaded, one folder per backlog item
+- `docs/`: how data is loaded, and the load history before the move
+- `research/`: research as received, before checking, one folder per backlog item
 - `config/`: table columns and allowed words
 - `src/`: sorts, checks and builds the tables
 - `tools/`: one-off scripts that copy the workbook and compare the copy with it

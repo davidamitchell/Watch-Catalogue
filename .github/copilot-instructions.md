@@ -22,6 +22,8 @@ Write repository text as plain statements about the work. Leave out who asked fo
 - Data changes only through a pull request, with one batch number and one line in `CHANGELOG.md`. A batch needs no entry in `PROGRESS.md` or `learnings.md`. Never commit `build/`.
 - The repository is public. Link to documents; do not commit them. No links to private chats or files, and nothing personal: not what anyone owns, paid or is looking for.
 
+Each fact about the catalogue lives in one place. Other files point to it.
+
 [`docs/loading.md`](../docs/loading.md) is the path researched data takes, with what each word means. Incoming research goes in `research/<backlog item>/`.
 
 ---

@@ -1,6 +1,7 @@
-"""Format, check and build the catalogue tables.
+"""Format, check, build and look up the catalogue tables.
 
 python -m src.main format|check|build [--data DIR] [--out DIR]
+python -m src.main lookup MOVEMENT_ID | --part PART_NUMBER [--data DIR]
 """
 
 import argparse
@@ -313,12 +314,33 @@ def build(tables: Tables) -> tuple[list[str], list[list[str]]]:
     return identity + list(FIELDS), out
 
 
+def lookup(tables: Tables, key: str, by_part: bool = False) -> tuple[list[str], list[list[str]]]:
+    """Parts recorded for a movement, or movements for a part. Withdrawn fits are left out."""
+    fit = ["fit_status", "confidence", "notes", "status"]
+    if by_part:
+        match, shown, about = "part_number", "movement_id", ["family"]
+        other = {r["movement_id"]: r for r in tables["movements"]}
+    else:
+        match, shown, about = "movement_id", "part_number", ["part_type", "description"]
+        other = {r["part_number"]: r for r in tables["parts"]}
+    rows = [
+        [r[shown]] + [other.get(r[shown], {}).get(c, "") for c in about] + [r[c] for c in fit]
+        for r in tables["compatibility"]
+        if r[match] == key and r["status"] != "superseded"
+    ]
+    return [shown, *about, *fit], rows
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=["format", "check", "build"])
+    parser.add_argument("command", choices=["format", "check", "build", "lookup"])
+    parser.add_argument("key", nargs="?", help="movement_id, or part number with --part")
+    parser.add_argument("--part", action="store_true", help="look up the movements for a part")
     parser.add_argument("--data", type=Path, default=Path("data"))
     parser.add_argument("--out", type=Path, default=Path("build"))
     args = parser.parse_args(argv)
+    if (args.command == "lookup") != bool(args.key) or (args.part and args.command != "lookup"):
+        parser.error("lookup takes a movement_id or --part with a part number")
     csv.field_size_limit(10_000_000)
     if args.command != "check":
         tables, errors = load(args.data)
@@ -335,6 +357,15 @@ def main(argv: list[str] | None = None) -> int:
             path = args.data / f"{name}.csv"
             header, rows = read(path)
             path.write_text(formatted(name, header, rows), encoding="utf-8", newline="")
+        return 0
+    if args.command == "lookup":
+        header, rows = lookup(tables, args.key, args.part)
+        if not rows:
+            print("No matches")
+            return 0
+        writer = csv.writer(sys.stdout, lineterminator="\n")
+        writer.writerow(header)
+        writer.writerows(rows)
         return 0
     if args.command == "build":
         header, rows = build(tables)

@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from src.main import SCHEMA, build, check, formatted, load, main
+from src.main import SCHEMA, build, check, formatted, load, lookup, main
 
 Data = dict[str, list[dict[str, str]]]
 
@@ -361,3 +361,36 @@ def test_unreadable_or_missing_files_are_errors_not_crashes(tmp_path: Path) -> N
     assert main(["format", "--data", str(tmp_path)]) == 1
     assert main(["build", "--data", str(tmp_path), "--out", str(tmp_path / "out")]) == 1
     assert not (tmp_path / "out").exists()
+
+
+def test_lookup_by_movement_lists_live_fits_with_the_part(tmp_path: Path) -> None:
+    data = valid()
+    data["parts"] = [row("parts", part_number="011503", part_type="stem", description="Stem")]
+    data["compatibility"] = [
+        row("compatibility", movement_id="ABC-1", part_number="011503", status="active"),
+        row("compatibility", movement_id="ABC-1", part_number="011503", status="superseded"),
+    ]
+    header, rows = lookup(load(write(tmp_path, data))[0], "ABC-1")
+    assert header[:3] == ["part_number", "part_type", "description"]
+    assert [r[:3] for r in rows] == [["011503", "stem", "Stem"]]
+    assert rows[0][-1] == "active"
+
+
+def test_lookup_by_part_lists_disputed_fits_with_the_family(tmp_path: Path) -> None:
+    data = valid()
+    data["movements"][0]["family"] = "1x"
+    data["compatibility"] = [
+        row("compatibility", movement_id="ABC-1", part_number="011503", status="disputed")
+    ]
+    header, rows = lookup(load(write(tmp_path, data))[0], "011503", by_part=True)
+    assert header[:2] == ["movement_id", "family"]
+    assert [r[:2] for r in rows] == [["ABC-1", "1x"]]
+    assert rows[0][-1] == "disputed"
+
+
+def test_lookup_command_says_when_nothing_matches(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    write(tmp_path, valid())
+    assert main(["lookup", "ABC-404", "--data", str(tmp_path)]) == 0
+    assert capsys.readouterr().out == "No matches\n"
